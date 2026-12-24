@@ -1,0 +1,1627 @@
+7D0A7B4B|Trading cards|Aimie|Aimie - Deep Red|VICE CITY
+FC687176|Trading cards|Aimie|Aimie - Pink|VICE CITY
+9117BD52|Trading cards|Aimie|Aimie - Purple|VICE CITY
+B81C40F6|Trading cards|Alexander Avain|Alexander Avain - Bright Orange|LIBERTY CITY PENETRATORS · ALEXANDER AVAIN · LIBERTY CITY PENETRATORS · PPG 20.9 · 3P% 39.8 · BLK 0.5 · REB 6.8 · POSITION: PF · NUMBER: 8 · OFFICIAL PARTNERS OF LOB PRIMO
+32F7896B|Trading cards|Alexander Avain|Alexander Avain - Navy Blue|LIBERTY CITY PENETRATORS · ALEXANDER AVAIN · LIBERTY CITY PENETRATORS · PPG 20.9 · 3P% 39.8 · BLK 0.5 · REB 6.8 · POSITION: PF · NUMBER: 8 · OFFICIAL PARTNERS OF LOB PRIMO
+2600AB73|Trading cards|Alexander Avain|Alexander Avain - Silver|LIBERTY CITY PENETRATORS · ALEXANDER AVAIN · LIBERTY CITY PENETRATORS · PPG 20.9 · 3P% 39.8 · BLK 0.5 · REB 6.8 · POSITION: PF · NUMBER: 8 · OFFICIAL PARTNERS OF LOB PRIMO
+2EB02A13|Trading cards|Ali Zeidan|Ali Zeidan - Standard|VICE CITY · ALI ZEIDAN · VICE CITY MANATEES · FGM 40 · FGA 43 · LNG 62 · FG 93% · POSITION: K · NUMBER: 7 · OFFICIAL PARTNERS OF AFF PRIMO
+729A71CB|Trading cards|Alvin Orlowski|Alvin Orlowski - Standard|LIBERTY CITY WRATH · CMP 175 · ATT 368 · YDS 1,023 · TD 16 · POSITION: QB · NUMBER: 31 · OFFICIAL PARTNERS OF AFF PRIMO
+38845506|Trading cards|Amber|Amber - Standard|CABARET
+DCD90830|Trading cards|Andre Stevenson|Andre Stevenson - Standard|NARCOS · VICE CITY · ANDRE STEVENSON · VICE CITY NARCOS · PPG 25.9 · 3P% 33 · BLK 0.3 · REB 5.2 · POSITION: SG · NUMBER: 11 · OFFICIAL PARTNERS OF LOB PRIMO
+2E5BE598|Trading cards|Angel|Angel - Bronze|WINNER '09 · BODY COUNT: 1,291 · STD'S CONTRACTED: 934 · ARRESTS: 86 · CONVICTIONS: 9 · SEASONS 17 DECK HEDZ
+BAFAA5D3|Trading cards|Angel|Angel - Gold|WINNER '09 · BODY COUNT: 1,291 · STD'S CONTRACTED: 934 · ARRESTS: 86 · CONVICTIONS: 9 · SEASONS 17 DECK HEDZ
+15B72301|Trading cards|Angel|Angel - Silver|WINNER '09 · BODY COUNT: 1,291 · STD'S CONTRACTED: 934 · ARRESTS: 86 · CONVICTIONS: 9 · SEASONS 17 DECK HEDZ
+D938D3A2|Trading cards|Angel Cienfuegos|Angel Cienfuegos - Light Blue|VICE CITY FLAMINGOS · AVG .333 · HR 34 · RBI 83 · SB 34 · CF 21 · OFFICIAL PARTNERS OF PBL STAKS
+07E515BD|Trading cards|Angel Cienfuegos|Angel Cienfuegos - Pink|VICE CITY FLAMINGOS · AVG .333 · HR 34 · RBI 83 · SB 34 · CF 21 · OFFICIAL PARTNERS OF PBL STAKS
+AE17F614|Trading cards|Angel Cienfuegos|Angel Cienfuegos - Silver|VICE CITY FLAMINGOS · AVG .333 · HR 34 · RBI 83 · SB 34 · CF 21 · OFFICIAL PARTNERS OF PBL STAKS
+39950F98|Trading cards|Anne Florence|Anne Florence - Dusty Pink|VICE CITY CLUB DE FÚTBOL · GP 28 · G 2 · A 7 · SHT 10 · RB 11 · OFFICIAL PARTNERS OF ASS STAKS
+A29C60AB|Trading cards|Anne Florence|Anne Florence - Silver|VICE CITY CLUB DE FÚTBOL · GP 28 · G 2 · A 7 · SHT 10 · RB 11 · OFFICIAL PARTNERS OF ASS STAKS
+978BD9D5|Trading cards|Anne Florence|Anne Florence - Teal|VICE CITY CLUB DE FÚTBOL · GP 28 · G 2 · A 7 · SHT 10 · RB 11 · OFFICIAL PARTNERS OF ASS STAKS
+06BFC6F2|Trading cards|Anthony Herndon|Anthony Herndon - Bronze|LOS SANTOS CORKERS · AVG .323 · HR 61 · RBI 668 · SB 156 · C 48 · OFFICIAL PARTNERS OF PBL STAKS
+0F5BC280|Trading cards|Anthony Herndon|Anthony Herndon - Gold|LOS SANTOS CORKERS · AVG .323 · HR 61 · RBI 668 · SB 156 · C 48 · OFFICIAL PARTNERS OF PBL STAKS
+78830409|Trading cards|Anthony Herndon|Anthony Herndon - Silver|LOS SANTOS CORKERS · AVG .323 · HR 61 · RBI 668 · SB 156 · C 48 · OFFICIAL PARTNERS OF PBL STAKS
+63B264B3|Trading cards|Anthony Poke II|Anthony Poke II - Deep Red|LIBERTY CITY WRATH · REC 1,019 · YDS 14,251 · AVG 13.9 · TD 131 · POSITION: WR · NUMBER: 86 · OFFICIAL PARTNERS OF AFF PRIMO
+5911609B|Trading cards|Anthony Poke II|Anthony Poke II - Navy Blue|LIBERTY CITY WRATH · REC 1,019 · YDS 14,251 · AVG 13.9 · TD 131 · POSITION: WR · NUMBER: 86 · OFFICIAL PARTNERS OF AFF PRIMO
+5467B2D2|Trading cards|Anthony Poke II|Anthony Poke II - Silver|LIBERTY CITY WRATH · REC 1,019 · YDS 14,251 · AVG 13.9 · TD 131 · POSITION: WR · NUMBER: 86 · OFFICIAL PARTNERS OF AFF PRIMO
+5072080E|Trading cards|Anthony Ross|Anthony Ross - Dusty Pink|VICE CITY · ANTHONY ROSS · VICE CITY MANATEES · TCK 51 · INT 9 · SCK 1 · TD 2 · POSITION: CB · NUMBER: 47 · OFFICIAL PARTNERS OF AFF PRIMO
+515304C0|Trading cards|Anthony Ross|Anthony Ross - Green|VICE CITY · ANTHONY ROSS · VICE CITY MANATEES · TCK 51 · INT 9 · SCK 1 · TD 2 · POSITION: CB · NUMBER: 47 · OFFICIAL PARTNERS OF AFF PRIMO
+3CE7154A|Trading cards|Anthony Ross|Anthony Ross - Silver|VICE CITY · ANTHONY ROSS · VICE CITY MANATEES · TCK 51 · INT 9 · SCK 1 · TD 2 · POSITION: CB · NUMBER: 47 · OFFICIAL PARTNERS OF AFF PRIMO
+EB004D72|Trading cards|Antoine Bello|Antoine Bello - Standard|NARCOS · VICE CITY · ANTOINE BELLO · VICE CITY NARCOS · PPG 25.1 · 3P% 32.7 · BLK 0.5 · REB 6.6 · POSITION: SF · NUMBER: 37 · OFFICIAL PARTNERS OF LOB PRIMO
+F889D215|Trading cards|Aoi Watanabe|Aoi Watanabe - Standard|LOS SANTOS CORKERS · AVG .275 · HR 9 · RBI 38 · SB 11 · 2B 34 · OFFICIAL PARTNERS OF PBL STAKS
+686F8544|Trading cards|Armando Ibarra JR.|Armando Ibarra JR. - Standard|LIBERTY CITY WRATH · TCK 47 · INT 3 · SCK 1 · TD 1 · POSITION: CB · NUMBER: 34 · OFFICIAL PARTNERS OF AFF PRIMO
+226A0304|Trading cards|Asher Rodriguez|Asher Rodriguez - Standard|LIBERTY CITY PENETRATORS · ASHER RODRIGUEZ · LIBERTY CITY PENETRATORS · PPG 20.2 · 3P% 40.2 · BLK 0.1 · REB 3.4 · POSITION: PG · NUMBER: 17 · OFFICIAL PARTNERS OF LOB PRIMO
+67EFACB0|Trading cards|Atonga Alaalatoa|Atonga Alaalatoa - Standard|LIBERTY CITY WRATH · TCK 28 · TFL 10 · FF 2 · SCK 3.5 · POSITION: DT · NUMBER: 46 · OFFICIAL PARTNERS OF AFF PRIMO
+6AE549E5|Trading cards|Axel Hughes|Axel Hughes - Standard|BACKYARD AMERICAN MANIA · Matches: 668 · Wins: 600 · Losses: 68 · Championships Won: 17
+26C82620|Trading cards|Ayokunumi Kasimu|Ayokunumi Kasimu - Standard|VICE CITY CLUB DE FÚTBOL · GP 93 · G 11 · A 20 · SHT 47 · MD 27 · OFFICIAL PARTNERS OF ASS STAKS
+A0A753BE|Trading cards|B'ryan Barnett|B'ryan Barnett - Bronze|LIBERTY CITY WRATH · REC 80 · YDS 1,202 · AVG 15 · TD 8 · POSITION: TE · NUMBER: 85 · OFFICIAL PARTNERS OF AFF PRIMO
+1DFBAD65|Trading cards|B'ryan Barnett|B'ryan Barnett - Gold|LIBERTY CITY WRATH · REC 80 · YDS 1,202 · AVG 15 · TD 8 · POSITION: TE · NUMBER: 85 · OFFICIAL PARTNERS OF AFF PRIMO
+533D7D4A|Trading cards|B'ryan Barnett|B'ryan Barnett - Silver|LIBERTY CITY WRATH · REC 80 · YDS 1,202 · AVG 15 · TD 8 · POSITION: TE · NUMBER: 85 · OFFICIAL PARTNERS OF AFF PRIMO
+26446C84|Trading cards|Badge|Badge - Bronze|CLUB OVERALL STATS · Wins 58 · Draws 40 · Lost 12 · Cups 1 · OFFICIAL PARTNERS OF ASS STAKS
+635EBD15|Trading cards|Badge|Badge - Dusty Pink|CLUB OVERALL STATS · Wins 58 · Draws 40 · Lost 12 · Cups 1 · OFFICIAL PARTNERS OF ASS STAKS
+A901CA35|Trading cards|Badge|Badge - Gold|CLUB OVERALL STATS · Wins 58 · Draws 40 · Lost 12 · Cups 1 · OFFICIAL PARTNERS OF ASS STAKS
+7206C01A|Trading cards|Badge|Badge - Silver|CLUB OVERALL STATS · Wins 58 · Draws 40 · Lost 12 · Cups 1 · OFFICIAL PARTNERS OF ASS STAKS
+CCA7728F|Trading cards|Badge|Badge - Teal|CLUB OVERALL STATS · Wins 58 · Draws 40 · Lost 12 · Cups 1 · OFFICIAL PARTNERS OF ASS STAKS
+D288A1A2|Trading cards|Bambi|Bambi - Standard|WINNER '11 · BODY COUNT: 1,498 · STD'S CONTRACTED: 764 · ARRESTS: 9 · CONVICTIONS: 2 · SEASON 19 DECK HEDZ
+2CEB1D4E|Trading cards|Beck R. Heffer|Beck R. Heffer - Orange|NARCOS · VICE CITY · BECK R. HEFFER · VICE CITY NARCOS · PPG 27.1 · 3P% 36.5 · BLK 0.7 · REB 8.1 · POSITION: SF · NUMBER: 44 · OFFICIAL PARTNERS OF LOB PRIMO
+4D05C6D9|Trading cards|Beck R. Heffer|Beck R. Heffer - Silver|NARCOS · VICE CITY · BECK R. HEFFER · VICE CITY NARCOS · PPG 27.1 · 3P% 36.5 · BLK 0.7 · REB 8.1 · POSITION: SF · NUMBER: 44 · OFFICIAL PARTNERS OF LOB PRIMO
+4E2E7190|Trading cards|Beck R. Heffer|Beck R. Heffer - Teal|NARCOS · VICE CITY · BECK R. HEFFER · VICE CITY NARCOS · PPG 27.1 · 3P% 36.5 · BLK 0.7 · REB 8.1 · POSITION: SF · NUMBER: 44 · OFFICIAL PARTNERS OF LOB PRIMO
+55F89860|Trading cards|Benjamin Quintana|Benjamin Quintana - Standard|BENJAMIN QUINTANA · LOS SANTOS POUNDERS · FGM 38 · FGA 43 · LNG 57 · FG 88.4% · POSITION: K · NUMBER: 49 · OFFICIAL PARTNERS OF AFF PRIMO
+5B425BA6|Trading cards|Beverly|Beverly - Bronze|WINNER '14 · BODY COUNT: 1,776 · STD'S CONTRACTED: 704 · ARRESTS: 5 · CONVICTIONS: 1 · SEASONS 22 DECK HEDZ
+91FB76BE|Trading cards|Beverly|Beverly - Gold|WINNER '14 · BODY COUNT: 1,776 · STD'S CONTRACTED: 704 · ARRESTS: 5 · CONVICTIONS: 1 · SEASONS 22 DECK HEDZ
+7183C8B1|Trading cards|Beverly|Beverly - Silver|WINNER '14 · BODY COUNT: 1,776 · STD'S CONTRACTED: 704 · ARRESTS: 5 · CONVICTIONS: 1 · SEASONS 22 DECK HEDZ
+4F917321|Trading cards|Bill Norton|Bill Norton - Standard|VICE CITY FLAMINGOS · AVG .315 · HR 14 · RBI 51 · SB 1 · 1B 4 · OFFICIAL PARTNERS OF PBL STAKS
+C705B52D|Trading cards|Bingo Johnson|Bingo Johnson - Standard|BINGO JOHNSON · LOS SANTOS POUNDERS · ATT 2,909 · YDS 15,316 · AVG 5.2 · TD 101 · POSITION: RB · NUMBER: 22 · OFFICIAL PARTNERS OF AFF PRIMO
+9BA7C25E|Trading cards|Blake Balls|Blake Balls - Bronze|LIBERTY CITY SWINGERS · AVG .312 · HR 10 · RBI 30 · SB 22 · SS 5 · OFFICIAL PARTNERS OF PBL STAKS
+3D233130|Trading cards|Blake Balls|Blake Balls - Gold|LIBERTY CITY SWINGERS · AVG .312 · HR 10 · RBI 30 · SB 22 · SS 5 · OFFICIAL PARTNERS OF PBL STAKS
+5C01FDA8|Trading cards|Blake Balls|Blake Balls - Silver|LIBERTY CITY SWINGERS · AVG .312 · HR 10 · RBI 30 · SB 22 · SS 5 · OFFICIAL PARTNERS OF PBL STAKS
+BF864E03|Trading cards|Blood Smith|Blood Smith - Standard|BACKYARD AMERICAN MANIA · Matches: 2,113 · Wins: 1,875 · Losses: 238 · Championships Won: 34
+CABB9C7F|Trading cards|Boris|Boris - Bronze|WINNER '17 · BODY COUNT: 456 · STD'S CONTRACTED: 179 · ARRESTS: 78 · CONVICTIONS: 57 · SEASONS 25 DECK HEDZ
+AF9B613E|Trading cards|Boris|Boris - Gold|WINNER '17 · BODY COUNT: 456 · STD'S CONTRACTED: 179 · ARRESTS: 78 · CONVICTIONS: 57 · SEASONS 25 DECK HEDZ
+C9ECE599|Trading cards|Boris|Boris - Silver|WINNER '17 · BODY COUNT: 456 · STD'S CONTRACTED: 179 · ARRESTS: 78 · CONVICTIONS: 57 · SEASONS 25 DECK HEDZ
+D74B0660|Trading cards|Braelynn|Braelynn - Deep Red|VICE CITY
+E7296178|Trading cards|Braelynn|Braelynn - Pink|VICE CITY
+B928A048|Trading cards|Braelynn|Braelynn - Purple|VICE CITY
+E719B664|Trading cards|Branko Roncevic|Branko Roncevic - Standard|NARCOS · VICE CITY · BRANKO RONCEVIC · VICE CITY NARCOS · PPG 28.7 · 3P% 38.3 · BLK 0.6 · REB 12.9 · POSITION: C · NUMBER: 47 · OFFICIAL PARTNERS OF LOB PRIMO
+3EBDEDF4|Trading cards|Brianna Blue|Brianna Blue - Deep Red|JACK OF HEARTS
+75DF15B2|Trading cards|Brianna Blue|Brianna Blue - Pink|JACK OF HEARTS
+ADB39921|Trading cards|Brianna Blue|Brianna Blue - Purple|JACK OF HEARTS
+4E2CE494|Trading cards|Bruce Goosen|Bruce Goosen - Standard|LIBERTY CITY WRATH · TCK 30 · TFL 8 · FF 0 · SCK 2 · POSITION: DT · NUMBER: 63 · OFFICIAL PARTNERS OF AFF PRIMO
+7D4A0AD6|Trading cards|Bryson Powers|Bryson Powers - Standard|NARCOS · VICE CITY · BRYSON POWERS · VICE CITY NARCOS · PPG 33.6 · 3P% 40 · BLK 1.0 · REB 5.5 · POSITION: PG · NUMBER: 22 · OFFICIAL PARTNERS OF LOB PRIMO
+3871B82A|Trading cards|Capsule|Capsule - Light Blue|CAPSULE · RX-MEN · SUPERHERO · ED COMICS
+6114195B|Trading cards|Capsule|Capsule - Orange|CAPSULE · RX-MEN · SUPERHERO · ED COMICS
+5294F00F|Trading cards|Capsule|Capsule - Pink|CAPSULE · RX-MEN · SUPERHERO · ED COMICS
+00AC5F01|Trading cards|Captain Kreuks|Captain Kreuks - Blue|1998 ED COMICS
+91BD8F82|Trading cards|Captain Kreuks|Captain Kreuks - Maroon|1998 ED COMICS
+4BF746C0|Trading cards|Captain Kreuks|Captain Kreuks - Purple|1998 ED COMICS
+63628E7A|Trading cards|Carl Camp|Carl Camp - Standard|LOS SANTOS PANIC · CARL CAMP · LOS SANTOS PANIC · PPG 18.2 · 3P% 33.3 · BLK 0.1 · REB 5.1 · POSITION: G · NUMBER: 6 · OFFICIAL PARTNERS OF LOB PRIMO
+B9E6E094|Trading cards|Carl Kasey|Carl Kasey - Standard|NARCOS · VICE CITY · CARL KASEY · VICE CITY NARCOS · PPG 22.2 · 3P% 35 · BLK 0.7 · REB 5.9 · POSITION: SG · NUMBER: 33 · OFFICIAL PARTNERS OF LOB PRIMO
+852EBB34|Trading cards|Carlos Larios|Carlos Larios - Bronze|LOS SANTOS CORKERS · AVG .336 · HR 37 · RBI 89 · SB 17 · RF 1 · OFFICIAL PARTNERS OF PBL STAKS
+05D3D9B1|Trading cards|Carlos Larios|Carlos Larios - Gold|LOS SANTOS CORKERS · AVG .336 · HR 37 · RBI 89 · SB 17 · RF 1 · OFFICIAL PARTNERS OF PBL STAKS
+9B4B59B8|Trading cards|Carlos Larios|Carlos Larios - Silver|LOS SANTOS CORKERS · AVG .336 · HR 37 · RBI 89 · SB 17 · RF 1 · OFFICIAL PARTNERS OF PBL STAKS
+47356C6C|Trading cards|Charlie Spears|Charlie Spears - Standard|VICE CITY FLAMINGOS · AVG .266 · HR 9 · RBI 52 · SB 4 · 3B 33 · OFFICIAL PARTNERS OF PBL STAKS
+31148AAA|Trading cards|Chastity|Chastity - Standard|WINNER '15 · BODY COUNT: 4,401 · STD'S CONTRACTED: 366 · ARRESTS: 36 · CONVICTIONS: 27 · SEASON 23 DECK HEDZ
+E9DB31F9|Trading cards|Cherry O' Glade|Cherry O' Glade - Standard|BACKYARD AMERICAN MANIA · Matches: 781 · Wins: 493 · Losses: 288 · Championships Won: 7
+759873B6|Trading cards|Chibuike Bello|Chibuike Bello - Bronze|LOS SANTOS PANIC · CHIBUIKE BELLO · LOS SANTOS PANIC · PPG 29.1 · 3P% 36.3 · BLK 0.7 · REB 7.1 · POSITION: PG · NUMBER: 30 · OFFICIAL PARTNERS OF LOB PRIMO
+DBF1AF3F|Trading cards|Chibuike Bello|Chibuike Bello - Gold|LOS SANTOS PANIC · CHIBUIKE BELLO · LOS SANTOS PANIC · PPG 29.1 · 3P% 36.3 · BLK 0.7 · REB 7.1 · POSITION: PG · NUMBER: 30 · OFFICIAL PARTNERS OF LOB PRIMO
+1C1F8026|Trading cards|Chibuike Bello|Chibuike Bello - Silver|LOS SANTOS PANIC · CHIBUIKE BELLO · LOS SANTOS PANIC · PPG 29.1 · 3P% 36.3 · BLK 0.7 · REB 7.1 · POSITION: PG · NUMBER: 30 · OFFICIAL PARTNERS OF LOB PRIMO
+46186C24|Trading cards|Chico Bonez|Chico Bonez - Standard|BACKYARD AMERICAN MANIA · Matches: 627 · Wins: 589 · Losses: 38 · Championships Won: 9
+D91C0B2B|Trading cards|Chip|Chip - Standard|The Full Package
+65A0FDD0|Trading cards|Chrissie|Chrissie - Deep Red|VICE CITY
+2F5D221E|Trading cards|Chrissie|Chrissie - Pink|VICE CITY
+1BAC2D4E|Trading cards|Chrissie|Chrissie - Purple|VICE CITY
+1CBB2946|Trading cards|Chrissy Deangelo|Chrissy Deangelo - Standard|BACKYARD AMERICAN MANIA · Matches: 351 · Wins: 279 · Losses: 72 · Championships Won: 13
+439CB022|Trading cards|Christel|Christel - Deep Red|JACK OF HEARTS
+36C0C54D|Trading cards|Christel|Christel - Pink|JACK OF HEARTS
+53C6C6C5|Trading cards|Christel|Christel - Purple|JACK OF HEARTS
+DAB99F75|Trading cards|Christian Delgado|Christian Delgado - Standard|LIBERTY CITY SWINGERS · AVG .286 · HR 16 · RBI 67 · SB 0 · SS 10 · OFFICIAL PARTNERS OF PBL STAKS
+838C8CF1|Trading cards|Christian Freeman|Christian Freeman - Deep Red|LIBERTY CITY SWINGERS · AVG .259 · HR 23 · RBI 80 · SB 5 · 1B 1 · OFFICIAL PARTNERS OF PBL STAKS
+DD03CD61|Trading cards|Christian Freeman|Christian Freeman - Navy Blue|LIBERTY CITY SWINGERS · AVG .259 · HR 23 · RBI 80 · SB 5 · 1B 1 · OFFICIAL PARTNERS OF PBL STAKS
+2D0677DF|Trading cards|Christian Freeman|Christian Freeman - Silver|LIBERTY CITY SWINGERS · AVG .259 · HR 23 · RBI 80 · SB 5 · 1B 1 · OFFICIAL PARTNERS OF PBL STAKS
+7FC1EF21|Trading cards|Christian Yee|Christian Yee - Deep Red|LIBERTY CITY WRATH · REC 115 · YDS 1,281 · AVG 11.1 · TD 12 · POSITION: WR · NUMBER: 1 · OFFICIAL PARTNERS OF AFF PRIMO
+5CD15EB3|Trading cards|Christian Yee|Christian Yee - Navy Blue|LIBERTY CITY WRATH · REC 115 · YDS 1,281 · AVG 11.1 · TD 12 · POSITION: WR · NUMBER: 1 · OFFICIAL PARTNERS OF AFF PRIMO
+38B78733|Trading cards|Christian Yee|Christian Yee - Silver|LIBERTY CITY WRATH · REC 115 · YDS 1,281 · AVG 11.1 · TD 12 · POSITION: WR · NUMBER: 1 · OFFICIAL PARTNERS OF AFF PRIMO
+ED7C3D81|Trading cards|Christoph Schulz|Christoph Schulz - Standard|NARCOS · VICE CITY · CHRISTOPH SCHULZ · VICE CITY NARCOS · PPG 25.3 · 3P% 41 · BLK 0.9 · REB 11.1 · POSITION: C/F · NUMBER: 42 · OFFICIAL PARTNERS OF LOB PRIMO
+69051A99|Trading cards|Clarissa|Clarissa - Bronze|VICE CITY
+8AACE121|Trading cards|Clarissa|Clarissa - Gold|VICE CITY
+93A5DEC7|Trading cards|Clarissa|Clarissa - Silver|VICE CITY
+F4752C8B|Trading cards|Cleo|Cleo - Standard|CABARET
+47130B69|Trading cards|Crystal|Crystal - Standard|WINNER '08 · BODY COUNT: 2,954 · STD'S CONTRACTED: 567 · ARRESTS: 41 · CONVICTIONS: 23 · SEASON 16 DECK HEDZ
+E1750EDA|Trading cards|Crystal|Crystal - Standard #2|CABARET
+89A93886|Trading cards|Cyrus|Cyrus - Standard|The Full Package
+CEB3C854|Trading cards|D'Angelou Miles|D'Angelou Miles - Standard|LIBERTY CITY PENETRATORS · D'ANGELOU MILES · LIBERTY CITY PENETRATORS · PPG 25.7 · 3P% 30.1 · BLK 0.4 · REB 5.4 · POSITION: SF · NUMBER: 12 · OFFICIAL PARTNERS OF LOB PRIMO
+50D26808|Trading cards|Daisy|Daisy - Standard|CABARET
+12DF5CC7|Trading cards|Damarion Carter|Damarion Carter - Purple|LOS SANTOS PANIC · DAMARION CARTER · LOS SANTOS PANIC · PPG 24.8 · 3P% 38.2 · FT MISS 9,807 · REB 7.7 · POSITION: SF · NUMBER: 26 · OFFICIAL PARTNERS OF LOB PRIMO
+E16A93CB|Trading cards|Damarion Carter|Damarion Carter - Silver|LOS SANTOS PANIC · DAMARION CARTER · LOS SANTOS PANIC · PPG 24.8 · 3P% 38.2 · FT MISS 9,807 · REB 7.7 · POSITION: SF · NUMBER: 26 · OFFICIAL PARTNERS OF LOB PRIMO
+1CF5C466|Trading cards|Damarion Carter|Damarion Carter - Yellow|LOS SANTOS PANIC · DAMARION CARTER · LOS SANTOS PANIC · PPG 24.8 · 3P% 38.2 · FT MISS 9,807 · REB 7.7 · POSITION: SF · NUMBER: 26 · OFFICIAL PARTNERS OF LOB PRIMO
+19DAC670|Trading cards|Danny McLean|Danny McLean - Standard|BACKYARD AMERICAN MANIA · Matches: 1,239 · Wins: 881 · Losses: 358 · Championships Won: 1
+E4913175|Trading cards|Dartanyon Pearson|Dartanyon Pearson - Standard|LIBERTY CITY WRATH · REC 104 · YDS 1,001 · AVG 9.6 · TD 7 · POSITION: WR · NUMBER: 84 · OFFICIAL PARTNERS OF AFF PRIMO
+238528F0|Trading cards|Death of Swallow|Death of Swallow - Blue|1998 ED COMICS
+1188F562|Trading cards|Death of Swallow|Death of Swallow - Maroon|1998 ED COMICS
+9E2266A3|Trading cards|Death of Swallow|Death of Swallow - Purple|1998 ED COMICS
+EEA77696|Trading cards|Delord Nathan Alford|Delord Nathan Alford - Standard|VICE CITY · DELORD NATHAN ALFORD · VICE CITY MANATEES · TCK 125 · TFL 52 · FF 11 · SCK 85 · POSITION: DE · NUMBER: 50 · OFFICIAL PARTNERS OF AFF PRIMO
+6FB57B16|Trading cards|Demario Richardson|Demario Richardson - Bronze|LIBERTY CITY PENETRATORS · DEMARIO RICHARDSON · LIBERTY CITY PENETRATORS · PPG 29.7 · 3P% 37.9 · BLK 1.1 · REB 7.7 · POSITION: F · NUMBER: 35 · OFFICIAL PARTNERS OF LOB PRIMO
+8C28C2EC|Trading cards|Demario Richardson|Demario Richardson - Gold|LIBERTY CITY PENETRATORS · DEMARIO RICHARDSON · LIBERTY CITY PENETRATORS · PPG 29.7 · 3P% 37.9 · BLK 1.1 · REB 7.7 · POSITION: F · NUMBER: 35 · OFFICIAL PARTNERS OF LOB PRIMO
+65A595C3|Trading cards|Demario Richardson|Demario Richardson - Silver|LIBERTY CITY PENETRATORS · DEMARIO RICHARDSON · LIBERTY CITY PENETRATORS · PPG 29.7 · 3P% 37.9 · BLK 1.1 · REB 7.7 · POSITION: F · NUMBER: 35 · OFFICIAL PARTNERS OF LOB PRIMO
+0A5F276F|Trading cards|Diagnosis|Diagnosis - Light Blue|DIAGNOSIS · RX-MEN · SUPERHERO · ED COMICS
+43400B21|Trading cards|Diagnosis|Diagnosis - Orange|DIAGNOSIS · RX-MEN · SUPERHERO · ED COMICS
+A8373218|Trading cards|Diagnosis|Diagnosis - Pink|DIAGNOSIS · RX-MEN · SUPERHERO · ED COMICS
+C6616B4F|Trading cards|Diddler|Diddler - Blue|1998 ED COMICS
+D200A153|Trading cards|Diddler|Diddler - Maroon|1998 ED COMICS
+DC900C97|Trading cards|Diddler|Diddler - Purple|1998 ED COMICS
+407B1422|Trading cards|Diego|Diego - Standard|WINNER '18 · BODY COUNT: 2,036 · STD'S CONTRACTED: 1,689 · ARRESTS: 59 · CONVICTIONS: 45 · SEASON 26 DECK HEDZ
+21144E3D|Trading cards|Dimitri Petrov|Dimitri Petrov - Standard|LIBERTY CITY PENETRATORS · DIMITRI PETROV · LIBERTY CITY PENETRATORS · PPG 21.2 · 3P% 33.9 · BLK 0.5 · REB 11.4 · POSITION: C · NUMBER: 77 · OFFICIAL PARTNERS OF LOB PRIMO
+5E2BB105|Trading cards|Disastrous Duo|Disastrous Duo - Blue|1998 ED COMICS
+7E461B9E|Trading cards|Disastrous Duo|Disastrous Duo - Maroon|1998 ED COMICS
+E02DF49B|Trading cards|Disastrous Duo|Disastrous Duo - Purple|1998 ED COMICS
+E171F9A2|Trading cards|Dominic Brizzolato|Dominic Brizzolato - Bronze|VICE CITY · DOMINIC BRIZZOLATO · VICE CITY MANATEES · TCK 137 · TFL 49 · FF 9 · SCK 58 · POSITION: DT · NUMBER: 54 · OFFICIAL PARTNERS OF AFF PRIMO
+F93E0857|Trading cards|Dominic Brizzolato|Dominic Brizzolato - Gold|VICE CITY · DOMINIC BRIZZOLATO · VICE CITY MANATEES · TCK 137 · TFL 49 · FF 9 · SCK 58 · POSITION: DT · NUMBER: 54 · OFFICIAL PARTNERS OF AFF PRIMO
+411ED51E|Trading cards|Dominic Brizzolato|Dominic Brizzolato - Silver|VICE CITY · DOMINIC BRIZZOLATO · VICE CITY MANATEES · TCK 137 · TFL 49 · FF 9 · SCK 58 · POSITION: DT · NUMBER: 54 · OFFICIAL PARTNERS OF AFF PRIMO
+EBB7DA48|Trading cards|Dr. Placebo|Dr. Placebo - Light Blue|DR. PLACEBO · RX-MEN · SUPERVILLAIN · ED COMICS
+B5896095|Trading cards|Dr. Placebo|Dr. Placebo - Orange|DR. PLACEBO · RX-MEN · SUPERVILLAIN · ED COMICS
+82CB8B85|Trading cards|Dr. Placebo|Dr. Placebo - Pink|DR. PLACEBO · RX-MEN · SUPERVILLAIN · ED COMICS
+698340D0|Trading cards|Drake|Drake - Bronze|WINNER '19 · BODY COUNT: 10,826 · STD'S CONTRACTED: 790 · ARRESTS: 41 · CONVICTIONS: 25 · SEASON 27 DECK HEDZ
+2D059FBD|Trading cards|Drake|Drake - Gold|WINNER '19 · BODY COUNT: 10,826 · STD'S CONTRACTED: 790 · ARRESTS: 41 · CONVICTIONS: 25 · SEASON 27 DECK HEDZ
+B29DF0E0|Trading cards|Drake|Drake - Silver|WINNER '19 · BODY COUNT: 10,826 · STD'S CONTRACTED: 790 · ARRESTS: 41 · CONVICTIONS: 25 · SEASON 27 DECK HEDZ
+DD7F8869|Trading cards|Dravy Mease|Dravy Mease - Deep Red|DRAVY MEASE · LOS SANTOS POUNDERS · REC 1,501 · YDS 23,048 · AVG 15.3 · TD 201 · POSITION: WR · NUMBER: 87 · OFFICIAL PARTNERS OF AFF PRIMO
+5631C78E|Trading cards|Dravy Mease|Dravy Mease - Silver|DRAVY MEASE · LOS SANTOS POUNDERS · REC 1,501 · YDS 23,048 · AVG 15.3 · TD 201 · POSITION: WR · NUMBER: 87 · OFFICIAL PARTNERS OF AFF PRIMO
+555CD5CD|Trading cards|Dravy Mease|Dravy Mease - Yellow|DRAVY MEASE · LOS SANTOS POUNDERS · REC 1,501 · YDS 23,048 · AVG 15.3 · TD 201 · POSITION: WR · NUMBER: 87 · OFFICIAL PARTNERS OF AFF PRIMO
+4C728DB6|Trading cards|Duke King|Duke King - Deep Red|LIBERTY CITY SWINGERS · AVG .299 · HR 5 · RBI 59 · SB 3 · RF 17 · OFFICIAL PARTNERS OF PBL STAKS
+73A1CFC3|Trading cards|Duke King|Duke King - Navy Blue|LIBERTY CITY SWINGERS · AVG .299 · HR 5 · RBI 59 · SB 3 · RF 17 · OFFICIAL PARTNERS OF PBL STAKS
+AED8C9F4|Trading cards|Duke King|Duke King - Silver|LIBERTY CITY SWINGERS · AVG .299 · HR 5 · RBI 59 · SB 3 · RF 17 · OFFICIAL PARTNERS OF PBL STAKS
+9DCD37F1|Trading cards|Dylan Ezequiel Mack Jr.|Dylan Ezequiel Mack Jr. - Bronze|NARCOS · VICE CITY · DYLAN EZEQUIEL MACK JR. · VICE CITY NARCOS · PPG 27.8 · 3P% 31.5 · BLK 0.7 · REB 6.3 · POSITION: SG · NUMBER: 7 · OFFICIAL PARTNERS OF LOB PRIMO
+E9CB7BCB|Trading cards|Dylan Ezequiel Mack Jr.|Dylan Ezequiel Mack Jr. - Gold|NARCOS · VICE CITY · DYLAN EZEQUIEL MACK JR. · VICE CITY NARCOS · PPG 27.8 · 3P% 31.5 · BLK 0.7 · REB 6.3 · POSITION: SG · NUMBER: 7 · OFFICIAL PARTNERS OF LOB PRIMO
+647D4F40|Trading cards|Dylan Ezequiel Mack Jr.|Dylan Ezequiel Mack Jr. - Silver|NARCOS · VICE CITY · DYLAN EZEQUIEL MACK JR. · VICE CITY NARCOS · PPG 27.8 · 3P% 31.5 · BLK 0.7 · REB 6.3 · POSITION: SG · NUMBER: 7 · OFFICIAL PARTNERS OF LOB PRIMO
+A7CF598A|Trading cards|Elias Delgado|Elias Delgado - Light Blue|VICE CITY FLAMINGOS · AVG .317 · HR 303 · RBI 1,200 · SB 96 · SS 50 · OFFICIAL PARTNERS OF PBL STAKS
+24882221|Trading cards|Elias Delgado|Elias Delgado - Pink|VICE CITY FLAMINGOS · AVG .317 · HR 303 · RBI 1,200 · SB 96 · SS 50 · OFFICIAL PARTNERS OF PBL STAKS
+02405BE8|Trading cards|Elias Delgado|Elias Delgado - Silver|VICE CITY FLAMINGOS · AVG .317 · HR 303 · RBI 1,200 · SB 96 · SS 50 · OFFICIAL PARTNERS OF PBL STAKS
+69C63C9C|Trading cards|Ellie Burke|Ellie Burke - Dusty Pink|VICE CITY CLUB DE FÚTBOL · GP 93 · G 11 · A 20 · SHT 47 · MD 21 · OFFICIAL PARTNERS OF ASS STAKS
+EFDD24B9|Trading cards|Ellie Burke|Ellie Burke - Silver|VICE CITY CLUB DE FÚTBOL · GP 93 · G 11 · A 20 · SHT 47 · MD 21 · OFFICIAL PARTNERS OF ASS STAKS
+9F5C4145|Trading cards|Ellie Burke|Ellie Burke - Teal|VICE CITY CLUB DE FÚTBOL · GP 93 · G 11 · A 20 · SHT 47 · MD 21 · OFFICIAL PARTNERS OF ASS STAKS
+FEDDE7D3|Trading cards|Emma Croydon|Emma Croydon - Dusty Pink|VICE CITY CLUB DE FÚTBOL · GP 98 · G 40 · A 22 · SHT 80 · F 5 · OFFICIAL PARTNERS OF ASS STAKS
+88BC8549|Trading cards|Emma Croydon|Emma Croydon - Gold|VICE CITY CLUB DE FÚTBOL · GP 98 · G 40 · A 22 · SHT 80 · F 5 · OFFICIAL PARTNERS OF ASS STAKS
+A776CE82|Trading cards|Emma Croydon|Emma Croydon - Silver|VICE CITY CLUB DE FÚTBOL · GP 98 · G 40 · A 22 · SHT 80 · F 5 · OFFICIAL PARTNERS OF ASS STAKS
+88A032D0|Trading cards|ExeKKKutioner|ExeKKKutioner - Bright Green|
+3ABFCAF4|Trading cards|ExeKKKutioner|ExeKKKutioner - Bright Red|
+5215A936|Trading cards|ExeKKKutioner|ExeKKKutioner - Violet|
+99165A10|Trading cards|Femi-Nemesis|Femi-Nemesis - Bronze|FEMI-NEMESIS · SUPERVILLAIN · ED COMICS
+BDF7E361|Trading cards|Femi-Nemesis|Femi-Nemesis - Gold|FEMI-NEMESIS · SUPERVILLAIN · ED COMICS
+8F9A1DD6|Trading cards|Femi-Nemesis|Femi-Nemesis - Silver|FEMI-NEMESIS · SUPERVILLAIN · ED COMICS
+B8E2608A|Trading cards|Flamer|Flamer - Blue|FLAMER · Strength 62 · Patriotism 76 · Bigotry 00 · Speed 99
+A1C126C5|Trading cards|Flamer|Flamer - Red|FLAMER · Strength 62 · Patriotism 76 · Bigotry 00 · Speed 99
+30162A3C|Trading cards|Flamer|Flamer - White|FLAMER · Strength 62 · Patriotism 76 · Bigotry 00 · Speed 99
+85C0A816|Trading cards|Flamer & Right Wing|Flamer & Right Wing - Blue|BURNING DESIRE
+0A7A1865|Trading cards|Flamer & Right Wing|Flamer & Right Wing - Red|BURNING DESIRE
+A1726110|Trading cards|Flamer & Right Wing|Flamer & Right Wing - White|BURNING DESIRE
+11AFF1E9|Trading cards|Fornicator|Fornicator - Light Blue|FORNICATOR · FORNICATOR · SUPERHERO · ED COMICS
+8AD04A5E|Trading cards|Fornicator|Fornicator - Orange|FORNICATOR · FORNICATOR · SUPERHERO · ED COMICS
+66F8927C|Trading cards|Fornicator|Fornicator - Pink|FORNICATOR · FORNICATOR · SUPERHERO · ED COMICS
+EE4CE22A|Trading cards|Founding Fathers|Founding Fathers - Bright Green|
+E6433EF3|Trading cards|Founding Fathers|Founding Fathers - Bright Red|
+9738950A|Trading cards|Founding Fathers|Founding Fathers - Violet|
+5B78BEF2|Trading cards|Foxy Ho|Foxy Ho - Bright Green|
+1DD2E31D|Trading cards|Foxy Ho|Foxy Ho - Bright Red|
+B275F440|Trading cards|Foxy Ho|Foxy Ho - Violet|
+2F3822F4|Trading cards|Franklin Turner|Franklin Turner - Bronze|LOS SANTOS CORKERS · AVG .287 · HR 23 · SO 332 · RBI 59 · P 8 · OFFICIAL PARTNERS OF PBL STAKS
+F1863692|Trading cards|Franklin Turner|Franklin Turner - Gold|LOS SANTOS CORKERS · AVG .287 · HR 23 · SO 332 · RBI 59 · P 8 · OFFICIAL PARTNERS OF PBL STAKS
+2C7DE9A1|Trading cards|Franklin Turner|Franklin Turner - Silver|LOS SANTOS CORKERS · AVG .287 · HR 23 · SO 332 · RBI 59 · P 8 · OFFICIAL PARTNERS OF PBL STAKS
+424A74F9|Trading cards|Funny Bones|Funny Bones - Light Blue|FUNNY BONES · FUNNY BONES · SUPERHERO · ED COMICS
+84243039|Trading cards|Funny Bones|Funny Bones - Orange|FUNNY BONES · FUNNY BONES · SUPERHERO · ED COMICS
+E1F42C14|Trading cards|Funny Bones|Funny Bones - Pink|FUNNY BONES · FUNNY BONES · SUPERHERO · ED COMICS
+99273A0A|Trading cards|Garth Buxton|Garth Buxton - Standard|LIBERTY CITY SWINGERS · AVG .280 · HR 18 · RBI 60 · SB 12 · CF 4 · OFFICIAL PARTNERS OF PBL STAKS
+E8617E0B|Trading cards|General Surgeon|General Surgeon - Light Blue|GENERAL SURGEON · RX-MEN · SUPERHERO · ED COMICS
+5BA22FAD|Trading cards|General Surgeon|General Surgeon - Orange|GENERAL SURGEON · RX-MEN · SUPERHERO · ED COMICS
+DC2DCD96|Trading cards|General Surgeon|General Surgeon - Pink|GENERAL SURGEON · RX-MEN · SUPERHERO · ED COMICS
+5B536BD7|Trading cards|Georgia|Georgia - Deep Red|VICE CITY
+C2986D32|Trading cards|Georgia|Georgia - Pink|VICE CITY
+95743CC6|Trading cards|Georgia|Georgia - Purple|VICE CITY
+5D223021|Trading cards|Georgie Macklerath|Georgie Macklerath - Bronze|VICE CITY · GEORGIE MACKLERATH · VICE CITY MANATEES · REC 206 · YDS 1,986 · AVG 9.6 · TD 21 · POSITION: WR · NUMBER: 4 · OFFICIAL PARTNERS OF AFF PRIMO
+31F55326|Trading cards|Georgie Macklerath|Georgie Macklerath - Gold|VICE CITY · GEORGIE MACKLERATH · VICE CITY MANATEES · REC 206 · YDS 1,986 · AVG 9.6 · TD 21 · POSITION: WR · NUMBER: 4 · OFFICIAL PARTNERS OF AFF PRIMO
+7994DF56|Trading cards|Georgie Macklerath|Georgie Macklerath - Silver|VICE CITY · GEORGIE MACKLERATH · VICE CITY MANATEES · REC 206 · YDS 1,986 · AVG 9.6 · TD 21 · POSITION: WR · NUMBER: 4 · OFFICIAL PARTNERS OF AFF PRIMO
+5E91EAF4|Trading cards|Gerry Northgate|Gerry Northgate - Standard|VICE CITY CLUB DE FÚTBOL · GP 88 · G 5 · A 12 · SHT 24 · CB 52 · OFFICIAL PARTNERS OF ASS STAKS
+155F20A7|Trading cards|Gouwan Marcus|Gouwan Marcus - Standard|VICE CITY · GOUWAN MARCUS · VICE CITY MANATEES · TCK 89 · FF 4 · SCK 5.5 · INT 3 · POSITION: LB · NUMBER: 69 · OFFICIAL PARTNERS OF AFF PRIMO
+2F50CF90|Trading cards|Granian Beach|Granian Beach - Standard|GRANIAN BEACH · LOS SANTOS POUNDERS · TCK 29 · INT 0 · SCK 0 · TD 0 · POSITION: S · NUMBER: 16 · OFFICIAL PARTNERS OF AFF PRIMO
+097646B9|Trading cards|Great Uncle Sam|Great Uncle Sam - Blue|GREAT UNCLE SAM · Strength 00 · Patriotism 99 · Bigotry 99 · Speed 00
+CE9F9858|Trading cards|Great Uncle Sam|Great Uncle Sam - Red|GREAT UNCLE SAM · Strength 00 · Patriotism 99 · Bigotry 99 · Speed 00
+4A16045D|Trading cards|Great Uncle Sam|Great Uncle Sam - White|GREAT UNCLE SAM · Strength 00 · Patriotism 99 · Bigotry 99 · Speed 00
+6F5E60A2|Trading cards|Great Uncle Sam & President Blunt|Great Uncle Sam & President Blunt - Blue|RED WHITE & BOOM
+4F270065|Trading cards|Great Uncle Sam & President Blunt|Great Uncle Sam & President Blunt - Red|RED WHITE & BOOM
+CB0631AA|Trading cards|Great Uncle Sam & President Blunt|Great Uncle Sam & President Blunt - White|RED WHITE & BOOM
+887FFEF8|Trading cards|Harley|Harley - Standard|CABARET
+99F9EAF6|Trading cards|Harold Toye|Harold Toye - Light Blue|VICE CITY FLAMINGOS · AVG .284 · HR 22 · RBI 61 · SB 19 · LF 47 · OFFICIAL PARTNERS OF PBL STAKS
+3A6D15C5|Trading cards|Harold Toye|Harold Toye - Pink|VICE CITY FLAMINGOS · AVG .284 · HR 22 · RBI 61 · SB 19 · LF 47 · OFFICIAL PARTNERS OF PBL STAKS
+6A7F9160|Trading cards|Harold Toye|Harold Toye - Silver|VICE CITY FLAMINGOS · AVG .284 · HR 22 · RBI 61 · SB 19 · LF 47 · OFFICIAL PARTNERS OF PBL STAKS
+C7FF1F09|Trading cards|Ian Harris|Ian Harris - Dusty Pink|VICE CITY CLUB DE FÚTBOL · GP 102 · G 33 · A 14 · SHT 63 · F 4 · OFFICIAL PARTNERS OF ASS STAKS
+3724B23D|Trading cards|Ian Harris|Ian Harris - Gold|VICE CITY CLUB DE FÚTBOL · GP 102 · G 33 · A 14 · SHT 63 · F 4 · OFFICIAL PARTNERS OF ASS STAKS
+A69F3D6F|Trading cards|Ian Harris|Ian Harris - Silver|VICE CITY CLUB DE FÚTBOL · GP 102 · G 33 · A 14 · SHT 63 · F 4 · OFFICIAL PARTNERS OF ASS STAKS
+7E40EDF3|Trading cards|Ichiro Yamada|Ichiro Yamada - Bronze|LIBERTY CITY SWINGERS · AVG .338 · HR 307 · RBI 1,647 · SB 250 · LF 8 · OFFICIAL PARTNERS OF PBL STAKS
+441BB4DC|Trading cards|Ichiro Yamada|Ichiro Yamada - Gold|LIBERTY CITY SWINGERS · AVG .338 · HR 307 · RBI 1,647 · SB 250 · LF 8 · OFFICIAL PARTNERS OF PBL STAKS
+AAEFF334|Trading cards|Ichiro Yamada|Ichiro Yamada - Silver|LIBERTY CITY SWINGERS · AVG .338 · HR 307 · RBI 1,647 · SB 250 · LF 8 · OFFICIAL PARTNERS OF PBL STAKS
+1D5221B4|Trading cards|iFred|iFred - Blue|1998 ED COMICS
+AF84929F|Trading cards|iFred|iFred - Maroon|1998 ED COMICS
+B239231E|Trading cards|iFred|iFred - Purple|1998 ED COMICS
+3F905BBF|Trading cards|Illuminaughty|Illuminaughty - Blue|1998 ED COMICS
+1C0DBA86|Trading cards|Illuminaughty|Illuminaughty - Maroon|1998 ED COMICS
+2EF563BC|Trading cards|Illuminaughty|Illuminaughty - Purple|1998 ED COMICS
+B262B93D|Trading cards|Immigrantasma|Immigrantasma - Blue|IMMIGRANTASMA · Strength 90 · Patriotism 91 · Bigotry 00 · Speed 42
+89EAC83E|Trading cards|Immigrantasma|Immigrantasma - Red|IMMIGRANTASMA · Strength 90 · Patriotism 91 · Bigotry 00 · Speed 42
+7945BDCD|Trading cards|Immigrantasma|Immigrantasma - White|IMMIGRANTASMA · Strength 90 · Patriotism 91 · Bigotry 00 · Speed 42
+CCD34222|Trading cards|J.D. Wild|J.D. Wild - Standard|BACKYARD AMERICAN MANIA · Matches: 659 · Wins: 343 · Losses: 316 · Championships Won: 0
+A231350D|Trading cards|Jackson Belton|Jackson Belton - Standard|LOS SANTOS PANIC · JACKSON BELTON · LOS SANTOS PANIC · PPG 2.2 · 3P% 1 · BLK 0 · REB 0 · POSITION: SG · NUMBER: 2 · OFFICIAL PARTNERS OF LOB PRIMO
+4FD9F1AD|Trading cards|Jacob Schneeman|Jacob Schneeman - Standard|VICE CITY · JACOB SCHNEEMAN · VICE CITY MANATEES · CMP 204 · ATT 369 · YDS 2,897 · TD 13 · POSITION: QB · NUMBER: 11 · OFFICIAL PARTNERS OF AFF PRIMO
+8670C4D1|Trading cards|Jada Watts|Jada Watts - Bronze|JACK OF HEARTS
+187EAED1|Trading cards|Jada Watts|Jada Watts - Gold|JACK OF HEARTS
+ACDCF8C9|Trading cards|Jada Watts|Jada Watts - Silver|JACK OF HEARTS
+5E649FC3|Trading cards|Jakob Markic|Jakob Markic - Purple|LOS SANTOS PANIC · JAKOB MARKIC · LOS SANTOS PANIC · PPG 26.3 · 3P% 35.4 · BLK 0.5 · REB 8.1 · POSITION: SF · NUMBER: 44 · OFFICIAL PARTNERS OF LOB PRIMO
+991266E0|Trading cards|Jakob Markic|Jakob Markic - Silver|LOS SANTOS PANIC · JAKOB MARKIC · LOS SANTOS PANIC · PPG 26.3 · 3P% 35.4 · BLK 0.5 · REB 8.1 · POSITION: SF · NUMBER: 44 · OFFICIAL PARTNERS OF LOB PRIMO
+68E1D5F4|Trading cards|Jakob Markic|Jakob Markic - Yellow|LOS SANTOS PANIC · JAKOB MARKIC · LOS SANTOS PANIC · PPG 26.3 · 3P% 35.4 · BLK 0.5 · REB 8.1 · POSITION: SF · NUMBER: 44 · OFFICIAL PARTNERS OF LOB PRIMO
+931E9E99|Trading cards|James Bowery|James Bowery - Deep Red|LIBERTY CITY WRATH · TCK 1,468 · FF 21 · SCK 39.5 · INT 30 · POSITION: LB · NUMBER: 72 · OFFICIAL PARTNERS OF AFF PRIMO
+CAAE35BF|Trading cards|James Bowery|James Bowery - Navy Blue|LIBERTY CITY WRATH · TCK 1,468 · FF 21 · SCK 39.5 · INT 30 · POSITION: LB · NUMBER: 72 · OFFICIAL PARTNERS OF AFF PRIMO
+2EAC085E|Trading cards|James Bowery|James Bowery - Silver|LIBERTY CITY WRATH · TCK 1,468 · FF 21 · SCK 39.5 · INT 30 · POSITION: LB · NUMBER: 72 · OFFICIAL PARTNERS OF AFF PRIMO
+0E0AFDBC|Trading cards|Jason|Jason - Standard|The Full Package
+57774AFE|Trading cards|Jemila|Jemila - Deep Red|JACK OF HEARTS
+1F35CF76|Trading cards|Jemila|Jemila - Pink|JACK OF HEARTS
+09F68107|Trading cards|Jemila|Jemila - Purple|JACK OF HEARTS
+F4E701E5|Trading cards|Jesenia|Jesenia - Bronze|VICE CITY
+004F662A|Trading cards|Jesenia|Jesenia - Gold|VICE CITY
+E8CF3A5E|Trading cards|Jesenia|Jesenia - Silver|VICE CITY
+A2CDABC8|Trading cards|Jesus De Fuente|Jesus De Fuente - Standard|LOS SANTOS CORKERS · AVG .298 · HR 67 · SO 4,888 · RBI 670 · P 30 · OFFICIAL PARTNERS OF PBL STAKS
+C9B0133C|Trading cards|John Morgan|John Morgan - Dusty Pink|VICE CITY · JOHN MORGAN · VICE CITY MANATEES · CMP 1,953 · ATT 2,549 · YDS 31,023 · TD 205 · POSITION: QB · NUMBER: 17 · OFFICIAL PARTNERS OF AFF PRIMO
+F8F56E89|Trading cards|John Morgan|John Morgan - Green|VICE CITY · JOHN MORGAN · VICE CITY MANATEES · CMP 1,953 · ATT 2,549 · YDS 31,023 · TD 205 · POSITION: QB · NUMBER: 17 · OFFICIAL PARTNERS OF AFF PRIMO
+DC5EA7A6|Trading cards|John Morgan|John Morgan - Silver|VICE CITY · JOHN MORGAN · VICE CITY MANATEES · CMP 1,953 · ATT 2,549 · YDS 31,023 · TD 205 · POSITION: QB · NUMBER: 17 · OFFICIAL PARTNERS OF AFF PRIMO
+4C0C97F9|Trading cards|Jonah Clemmons|Jonah Clemmons - Deep Red|LOS SANTOS CORKERS · AVG .268 · HR 13 · RBI 41 · SB 2 · LF 35 · OFFICIAL PARTNERS OF PBL STAKS
+63D7107B|Trading cards|Jonah Clemmons|Jonah Clemmons - Navy Blue|LOS SANTOS CORKERS · AVG .268 · HR 13 · RBI 41 · SB 2 · LF 35 · OFFICIAL PARTNERS OF PBL STAKS
+0DFC8AB0|Trading cards|Jonah Clemmons|Jonah Clemmons - Silver|LOS SANTOS CORKERS · AVG .268 · HR 13 · RBI 41 · SB 2 · LF 35 · OFFICIAL PARTNERS OF PBL STAKS
+83B6AC32|Trading cards|Juan Carlos Garcia|Juan Carlos Garcia - Standard|LIBERTY CITY SWINGERS · AVG .277 · HR 22 · RBI 61 · SB 1 · C 43 · OFFICIAL PARTNERS OF PBL STAKS
+46B3CC44|Trading cards|Judas Sterling|Judas Sterling - Standard|BACKYARD AMERICAN MANIA · Matches: 150 · Wins: 2 · Losses: 148 · Championships Won: 0
+86FCCDFA|Trading cards|Jude Flores|Jude Flores - Standard|VICE CITY FLAMINGOS · AVG .288 · HR 23 · RBI 46 · SB 5 · 2B 3 · OFFICIAL PARTNERS OF PBL STAKS
+C59EBB1C|Trading cards|Julia|Julia - Bronze|VICE CITY
+6C532ED8|Trading cards|Julia|Julia - Gold|VICE CITY
+A35D2D24|Trading cards|Julia|Julia - Silver|VICE CITY
+F6C9F4CB|Trading cards|Julian Cruz|Julian Cruz - Bronze|VICE CITY FLAMINGOS · AVG .302 · HR 19 · SO 225 · RBI 75 · P 11 · OFFICIAL PARTNERS OF PBL STAKS
+1F3379B9|Trading cards|Julian Cruz|Julian Cruz - Gold|VICE CITY FLAMINGOS · AVG .302 · HR 19 · SO 225 · RBI 75 · P 11 · OFFICIAL PARTNERS OF PBL STAKS
+D7DE76B4|Trading cards|Julian Cruz|Julian Cruz - Silver|VICE CITY FLAMINGOS · AVG .302 · HR 19 · SO 225 · RBI 75 · P 11 · OFFICIAL PARTNERS OF PBL STAKS
+12790968|Trading cards|Julian Hall|Julian Hall - Standard|VICE CITY FLAMINGOS · AVG .308 · HR 147 · SO 5,293 · RBI 720 · P 66 · OFFICIAL PARTNERS OF PBL STAKS
+9E01D11F|Trading cards|Kadisha|Kadisha - Deep Red|JACK OF HEARTS
+66C1F9E5|Trading cards|Kadisha|Kadisha - Pink|JACK OF HEARTS
+A2C29BEA|Trading cards|Kadisha|Kadisha - Purple|JACK OF HEARTS
+E4CB0A63|Trading cards|Kalisha|Kalisha - Bronze|WINNER '13 · BODY COUNT: 961 · STD'S CONTRACTED: 322 · ARRESTS: 20 · CONVICTIONS: 3 · SEASON 21 DECK HEDZ
+3F3EE6FC|Trading cards|Kalisha|Kalisha - Gold|WINNER '13 · BODY COUNT: 961 · STD'S CONTRACTED: 322 · ARRESTS: 20 · CONVICTIONS: 3 · SEASON 21 DECK HEDZ
+CEFE5C73|Trading cards|Kalisha|Kalisha - Silver|WINNER '13 · BODY COUNT: 961 · STD'S CONTRACTED: 322 · ARRESTS: 20 · CONVICTIONS: 3 · SEASON 21 DECK HEDZ
+61D13E6D|Trading cards|Kalvyn|Kalvyn - Standard|WINNER '16 · BODY COUNT: 5,360 · STD'S CONTRACTED: 3,033 · ARRESTS: 0 · CONVICTIONS: 0 · SEASON 24 DECK HEDZ
+0BB1A300|Trading cards|Kandi|Kandi - Standard|CABARET
+B233299C|Trading cards|Katie K|Katie K - Standard|BACKYARD AMERICAN MANIA · Matches: 492 · Wins: 299 · Losses: 193 · Championships Won: 4
+0B3AC213|Trading cards|Kelly|Kelly - Deep Red|JACK OF HEARTS
+E23602D6|Trading cards|Kelly|Kelly - Pink|JACK OF HEARTS
+A42A186C|Trading cards|Kelly|Kelly - Purple|JACK OF HEARTS
+6E4CA689|Trading cards|KKKlash|KKKlash - Bright Green|
+67CAEBD9|Trading cards|KKKlash|KKKlash - Bright Red|
+B828B593|Trading cards|KKKlash|KKKlash - Violet|
+7818D5A1|Trading cards|Kyle Lewicki|Kyle Lewicki - Orange|NARCOS · VICE CITY · KYLE LEWICKI · VICE CITY NARCOS · PPG 22.7 · 3P% 36.9 · BLK 0.2 · REB 4.1 · POSITION: PG · NUMBER: 40 · OFFICIAL PARTNERS OF LOB PRIMO
+BB4F7867|Trading cards|Kyle Lewicki|Kyle Lewicki - Silver|NARCOS · VICE CITY · KYLE LEWICKI · VICE CITY NARCOS · PPG 22.7 · 3P% 36.9 · BLK 0.2 · REB 4.1 · POSITION: PG · NUMBER: 40 · OFFICIAL PARTNERS OF LOB PRIMO
+AE1B4DDC|Trading cards|Kyle Lewicki|Kyle Lewicki - Teal|NARCOS · VICE CITY · KYLE LEWICKI · VICE CITY NARCOS · PPG 22.7 · 3P% 36.9 · BLK 0.2 · REB 4.1 · POSITION: PG · NUMBER: 40 · OFFICIAL PARTNERS OF LOB PRIMO
+0E13CD46|Trading cards|L.Heavy|L.Heavy - Standard|BACKYARD AMERICAN MANIA · Matches: 306 · Wins: 253 · Losses: 53 · Championships Won: 2
+BD7CD441|Trading cards|Laki Maivia|Laki Maivia - Bronze|LAKI MAIVIA · LOS SANTOS POUNDERS · TCK 40 · TFL 16 · FF 4 · SCK 8 · POSITION: DE · NUMBER: 74 · OFFICIAL PARTNERS OF AFF PRIMO
+48FD6808|Trading cards|Laki Maivia|Laki Maivia - Gold|LAKI MAIVIA · LOS SANTOS POUNDERS · TCK 40 · TFL 16 · FF 4 · SCK 8 · POSITION: DE · NUMBER: 74 · OFFICIAL PARTNERS OF AFF PRIMO
+D682E892|Trading cards|Laki Maivia|Laki Maivia - Silver|LAKI MAIVIA · LOS SANTOS POUNDERS · TCK 40 · TFL 16 · FF 4 · SCK 8 · POSITION: DE · NUMBER: 74 · OFFICIAL PARTNERS OF AFF PRIMO
+061FAC9B|Trading cards|Lalo Velasco|Lalo Velasco - Bronze|LIBERTY CITY SWINGERS · AVG .291 · HR 13 · RBI 39 · SB 12 · 2B 2 · OFFICIAL PARTNERS OF PBL STAKS
+E608FF92|Trading cards|Lalo Velasco|Lalo Velasco - Gold|LIBERTY CITY SWINGERS · AVG .291 · HR 13 · RBI 39 · SB 12 · 2B 2 · OFFICIAL PARTNERS OF PBL STAKS
+025ED890|Trading cards|Lalo Velasco|Lalo Velasco - Silver|LIBERTY CITY SWINGERS · AVG .291 · HR 13 · RBI 39 · SB 12 · 2B 2 · OFFICIAL PARTNERS OF PBL STAKS
+E429C235|Trading cards|Lamont Berry|Lamont Berry - Standard|LIBERTY CITY PENETRATORS · LAMONT BERRY · LIBERTY CITY PENETRATORS · PPG 9.1 · 3P% 30.2 · BLK 0.3 · REB 7.7 · POSITION: PG · NUMBER: 23 · OFFICIAL PARTNERS OF LOB PRIMO
+CADF0A03|Trading cards|Lance|Lance - Standard|The Full Package
+54ECBC08|Trading cards|Lavinia|Lavinia - Deep Red|VICE CITY
+ABA0D2BC|Trading cards|Lavinia|Lavinia - Pink|VICE CITY
+6E934365|Trading cards|Lavinia|Lavinia - Purple|VICE CITY
+E7257DA8|Trading cards|Lenora|Lenora - Deep Red|VICE CITY
+C4B31622|Trading cards|Lenora|Lenora - Pink|VICE CITY
+CE57660E|Trading cards|Lenora|Lenora - Purple|VICE CITY
+DE306013|Trading cards|Leon Correo|Leon Correo - Dusty Pink|VICE CITY CLUB DE FÚTBOL · GP 60 · G 53 · A 18 · SHT 60 · F 7 · OFFICIAL PARTNERS OF ASS STAKS
+D6637F49|Trading cards|Leon Correo|Leon Correo - Gold|VICE CITY CLUB DE FÚTBOL · GP 60 · G 53 · A 18 · SHT 60 · F 7 · OFFICIAL PARTNERS OF ASS STAKS
+BF69AAED|Trading cards|Leon Correo|Leon Correo - Silver|VICE CITY CLUB DE FÚTBOL · GP 60 · G 53 · A 18 · SHT 60 · F 7 · OFFICIAL PARTNERS OF ASS STAKS
+149F5044|Trading cards|Leroy Rook|Leroy Rook - Bronze|NARCOS · VICE CITY · LEROY ROOK · VICE CITY NARCOS · PPG 33.8 · 3P% 39.6 · BLK 0.9 · REB 5.9 · POSITION: PG · NUMBER: 5 · OFFICIAL PARTNERS OF LOB PRIMO
+F77FB98D|Trading cards|Leroy Rook|Leroy Rook - Gold|NARCOS · VICE CITY · LEROY ROOK · VICE CITY NARCOS · PPG 33.8 · 3P% 39.6 · BLK 0.9 · REB 5.9 · POSITION: PG · NUMBER: 5 · OFFICIAL PARTNERS OF LOB PRIMO
+6EAB07B0|Trading cards|Leroy Rook|Leroy Rook - Silver|NARCOS · VICE CITY · LEROY ROOK · VICE CITY NARCOS · PPG 33.8 · 3P% 39.6 · BLK 0.9 · REB 5.9 · POSITION: PG · NUMBER: 5 · OFFICIAL PARTNERS OF LOB PRIMO
+675D1D14|Trading cards|Lev Volkov|Lev Volkov - Bronze|LIBERTY CITY PENETRATORS · LEV VOLKOV · LIBERTY CITY PENETRATORS · PPG 26.7 · 3P% 40.1 · BLK 0.5 · REB 5.5 · POSITION: SG · NUMBER: 11 · OFFICIAL PARTNERS OF LOB PRIMO
+F5C991F8|Trading cards|Lev Volkov|Lev Volkov - Gold|LIBERTY CITY PENETRATORS · LEV VOLKOV · LIBERTY CITY PENETRATORS · PPG 26.7 · 3P% 40.1 · BLK 0.5 · REB 5.5 · POSITION: SG · NUMBER: 11 · OFFICIAL PARTNERS OF LOB PRIMO
+2E558E5A|Trading cards|Lev Volkov|Lev Volkov - Silver|LIBERTY CITY PENETRATORS · LEV VOLKOV · LIBERTY CITY PENETRATORS · PPG 26.7 · 3P% 40.1 · BLK 0.5 · REB 5.5 · POSITION: SG · NUMBER: 11 · OFFICIAL PARTNERS OF LOB PRIMO
+582AE0B2|Trading cards|Lexi Campbell|Lexi Campbell - Bronze|JACK OF HEARTS
+247EF803|Trading cards|Lexi Campbell|Lexi Campbell - Gold|JACK OF HEARTS
+2B56264F|Trading cards|Lexi Campbell|Lexi Campbell - Silver|JACK OF HEARTS
+D0A1D183|Trading cards|Lionel Taber|Lionel Taber - Standard|LIONEL TABER · LOS SANTOS POUNDERS · TCK 38 · TFL 12 · FF 3 · SCK 4.5 · POSITION: DT · NUMBER: 66 · OFFICIAL PARTNERS OF AFF PRIMO
+A5E14F54|Trading cards|Lloyd Robinson|Lloyd Robinson - Standard|LOS SANTOS PANIC · LLOYD ROBINSON · LOS SANTOS PANIC · PPG 25.2 · 3P% 38.2 · BLK 0.3 · REB 4.5 · POSITION: PG · NUMBER: 12 · OFFICIAL PARTNERS OF LOB PRIMO
+FF1B0088|Trading cards|Louise|Louise - Bronze|VICE CITY
+97ED64CF|Trading cards|Louise|Louise - Gold|VICE CITY
+E599B358|Trading cards|Louise|Louise - Silver|VICE CITY
+5EF96B24|Trading cards|Lucky|Lucky - Standard|The Full Package
+C49F48CC|Trading cards|Luke X|Luke X - Standard|BACKYARD AMERICAN MANIA · Matches: 357 · Wins: 224 · Losses: 133 · Championships Won: 5
+9AEEF9FB|Trading cards|Lupin Juarez|Lupin Juarez - Standard|VICE CITY CLUB DE FÚTBOL · GP 40 · CS 6 · A 1 · SHT 0 · GK 34 · OFFICIAL PARTNERS OF ASS STAKS
+370E28E6|Trading cards|Maleek River|Maleek River - Gold|VICE CITY · MALEEK RIVERS · VICE CITY MANATEES · REC 146 · YDS 2,048 · AVG 14 · TD 23 · POSITION: WR · NUMBER: 9 · OFFICIAL PARTNERS OF AFF PRIMO
+71D8461D|Trading cards|Maleek Rivers|Maleek Rivers - Bronze|VICE CITY · MALEEK RIVERS · VICE CITY MANATEES · REC 146 · YDS 2,048 · AVG 14 · TD 23 · POSITION: WR · NUMBER: 9 · OFFICIAL PARTNERS OF AFF PRIMO
+6922A899|Trading cards|Maleek Rivers|Maleek Rivers - Silver|VICE CITY · MALEEK RIVERS · VICE CITY MANATEES · REC 146 · YDS 2,048 · AVG 14 · TD 23 · POSITION: WR · NUMBER: 9 · OFFICIAL PARTNERS OF AFF PRIMO
+C5E68CAF|Trading cards|Malena|Malena - Deep Red|JACK OF HEARTS
+743FD232|Trading cards|Malena|Malena - Pink|JACK OF HEARTS
+F2991444|Trading cards|Malena|Malena - Purple|JACK OF HEARTS
+51DFCBA4|Trading cards|Manniken Stills|Manniken Stills - Standard|VICE CITY · MANNIKEN STILLS · VICE CITY MANATEES · REC 1,221 · YDS 13,948 · AVG 11.4 · TD 143 · POSITION: WR · NUMBER: 69 · OFFICIAL PARTNERS OF AFF PRIMO
+7DA1611B|Trading cards|Mario|Mario - Standard|The Full Package
+8B3F214D|Trading cards|Mario Rugama|Mario Rugama - Deep Red|LIBERTY CITY SWINGERS · AVG .324 · HR 15 · RBI 53 · SB 2 · LF 14 · OFFICIAL PARTNERS OF PBL STAKS
+2BD3BE62|Trading cards|Mario Rugama|Mario Rugama - Navy Blue|LIBERTY CITY SWINGERS · AVG .324 · HR 15 · RBI 53 · SB 2 · LF 14 · OFFICIAL PARTNERS OF PBL STAKS
+5FDF0660|Trading cards|Mario Rugama|Mario Rugama - Silver|LIBERTY CITY SWINGERS · AVG .324 · HR 15 · RBI 53 · SB 2 · LF 14 · OFFICIAL PARTNERS OF PBL STAKS
+58818A33|Trading cards|Marquise Bernard|Marquise Bernard - Standard|LOS SANTOS PANIC · MARQUISE BERNARD · LOS SANTOS PANIC · PPG 28.2 · 3P% 44.1 · BLK 1.3 · REB 5.8 · POSITION: PF · NUMBER: 54 · OFFICIAL PARTNERS OF LOB PRIMO
+03E0F65E|Trading cards|Mateo Caballero|Mateo Caballero - Bronze|VICE CITY FLAMINGOS · AVG .349 · HR 523 · RBI 1,796 · SB 423 · 3B 20 · OFFICIAL PARTNERS OF PBL STAKS
+0D580C72|Trading cards|Mateo Caballero|Mateo Caballero - Gold|VICE CITY FLAMINGOS · AVG .349 · HR 523 · RBI 1,796 · SB 423 · 3B 20 · OFFICIAL PARTNERS OF PBL STAKS
+CFDDD462|Trading cards|Mateo Caballero|Mateo Caballero - Silver|VICE CITY FLAMINGOS · AVG .349 · HR 523 · RBI 1,796 · SB 423 · 3B 20 · OFFICIAL PARTNERS OF PBL STAKS
+87FD434F|Trading cards|Maximus Goldbart|Maximus Goldbart - Deep Red|MAXIMUS GOLDBART · LOS SANTOS POUNDERS · TCK 62 · INT 4 · SCK 2 · TD 2 · POSITION: CB · NUMBER: 30 · OFFICIAL PARTNERS OF AFF PRIMO
+DA23B97A|Trading cards|Maximus Goldbart|Maximus Goldbart - Silver|MAXIMUS GOLDBART · LOS SANTOS POUNDERS · TCK 62 · INT 4 · SCK 2 · TD 2 · POSITION: CB · NUMBER: 30 · OFFICIAL PARTNERS OF AFF PRIMO
+010FB75B|Trading cards|Maximus Goldbart|Maximus Goldbart - Yellow|MAXIMUS GOLDBART · LOS SANTOS POUNDERS · TCK 62 · INT 4 · SCK 2 · TD 2 · POSITION: CB · NUMBER: 30 · OFFICIAL PARTNERS OF AFF PRIMO
+49742273|Trading cards|Mayor Tom|Mayor Tom - Bright Green|
+DFD43BC7|Trading cards|Mayor Tom|Mayor Tom - Bright Red|
+C5B1C8D7|Trading cards|Mayor Tom|Mayor Tom - Violet|
+3D6B815E|Trading cards|Meghan|Meghan - Bronze|VICE CITY
+ABB12925|Trading cards|Meghan|Meghan - Gold|VICE CITY
+4702FB2E|Trading cards|Meghan|Meghan - Silver|VICE CITY
+2315BE52|Trading cards|Miguel Ayala|Miguel Ayala - Standard|LOS SANTOS CORKERS · AVG .317 · HR 13 · RBI 43 · SB 16 · SS 24 · OFFICIAL PARTNERS OF PBL STAKS
+2129973A|Trading cards|MonaLi$a|MonaLi$a - Bronze|JACK OF HEARTS
+91CC9C06|Trading cards|MonaLi$a|MonaLi$a - Gold|JACK OF HEARTS
+4089BABB|Trading cards|MonaLi$a|MonaLi$a - Silver|JACK OF HEARTS
+3285F11F|Trading cards|MR.I|MR.I - Light Blue|MR.I · RX-MEN · SUPERHERO · ED COMICS
+B9D063E0|Trading cards|MR.I|MR.I - Orange|MR.I · RX-MEN · SUPERHERO · ED COMICS
+D4162E48|Trading cards|MR.I|MR.I - Pink|MR.I · RX-MEN · SUPERHERO · ED COMICS
+5F1CB75A|Trading cards|Nevaeh|Nevaeh - Standard|CABARET
+4D65D19B|Trading cards|Nicky McVee|Nicky McVee - Bronze|NARCOS · VICE CITY · NICKY MCVEE · VICE CITY NARCOS · PPG 30.2 · 3P% 28.2 · BLK 1.4 · REB 12.2 · POSITION: PF · NUMBER: 13 · OFFICIAL PARTNERS OF LOB PRIMO
+E0E929CF|Trading cards|Nicky McVee|Nicky McVee - Gold|NARCOS · VICE CITY · NICKY MCVEE · VICE CITY NARCOS · PPG 30.2 · 3P% 28.2 · BLK 1.4 · REB 12.2 · POSITION: PF · NUMBER: 13 · OFFICIAL PARTNERS OF LOB PRIMO
+62CB5E4A|Trading cards|Nicky McVee|Nicky McVee - Silver|NARCOS · VICE CITY · NICKY MCVEE · VICE CITY NARCOS · PPG 30.2 · 3P% 28.2 · BLK 1.4 · REB 12.2 · POSITION: PF · NUMBER: 13 · OFFICIAL PARTNERS OF LOB PRIMO
+BFE4BC01|Trading cards|Nicole|Nicole - Standard|CABARET
+584B55A6|Trading cards|Nikkander Orlov|Nikkander Orlov - Purple|LOS SANTOS PANIC · NIKKANDER ORLOV · LOS SANTOS PANIC · PPG 19.5 · 3P% 40.5 · BLK 0.8 · REB 10.8 · POSITION: C · NUMBER: 24 · OFFICIAL PARTNERS OF LOB PRIMO
+BAF3CBA4|Trading cards|Nikkander Orlov|Nikkander Orlov - Silver|LOS SANTOS PANIC · NIKKANDER ORLOV · LOS SANTOS PANIC · PPG 19.5 · 3P% 40.5 · BLK 0.8 · REB 10.8 · POSITION: C · NUMBER: 24 · OFFICIAL PARTNERS OF LOB PRIMO
+0D88F318|Trading cards|Nikkander Orlov|Nikkander Orlov - Yellow|LOS SANTOS PANIC · NIKKANDER ORLOV · LOS SANTOS PANIC · PPG 19.5 · 3P% 40.5 · BLK 0.8 · REB 10.8 · POSITION: C · NUMBER: 24 · OFFICIAL PARTNERS OF LOB PRIMO
+FB9AD7FD|Trading cards|Noah Marcus|Noah Marcus - Bronze|LIBERTY CITY PENETRATORS · NOAH MARCUS · LIBERTY CITY PENETRATORS · PPG 19.1 · 3P% 38.9 · BLK 0.3 · REB 4.1 · POSITION: SG · NUMBER: 1 · OFFICIAL PARTNERS OF LOB PRIMO
+F3979BFC|Trading cards|Noah Marcus|Noah Marcus - Gold|LIBERTY CITY PENETRATORS · NOAH MARCUS · LIBERTY CITY PENETRATORS · PPG 19.1 · 3P% 38.9 · BLK 0.3 · REB 4.1 · POSITION: SG · NUMBER: 1 · OFFICIAL PARTNERS OF LOB PRIMO
+C1892BD4|Trading cards|Noah Marcus|Noah Marcus - Silver|LIBERTY CITY PENETRATORS · NOAH MARCUS · LIBERTY CITY PENETRATORS · PPG 19.1 · 3P% 38.9 · BLK 0.3 · REB 4.1 · POSITION: SG · NUMBER: 1 · OFFICIAL PARTNERS OF LOB PRIMO
+D44DDA31|Trading cards|Officer Pig|Officer Pig - Bright Green|
+B9FCF0E6|Trading cards|Officer Pig|Officer Pig - Bright Red|
+4E688348|Trading cards|Officer Pig|Officer Pig - Violet|
+CCAC60B4|Trading cards|Oluwa Mohammed|Oluwa Mohammed - Standard|LOS SANTOS PANIC · OLUWA MOHAMMED · LOS SANTOS PANIC · PPG 21.2 · 3P% 36.4 · BLK 1.5 · REB 5.2 · POSITION: F · NUMBER: 1 · OFFICIAL PARTNERS OF LOB PRIMO
+E9409A85|Trading cards|Oskar Wolff|Oskar Wolff - Dusty Pink|VICE CITY CLUB DE FÚTBOL · GP 93 · G 22 · A 20 · SHT 50 · F 9 · OFFICIAL PARTNERS OF ASS STAKS
+6B51E43E|Trading cards|Oskar Wolff|Oskar Wolff - Silver|VICE CITY CLUB DE FÚTBOL · GP 93 · G 22 · A 20 · SHT 50 · F 9 · OFFICIAL PARTNERS OF ASS STAKS
+954E7F7A|Trading cards|Oskar Wolff|Oskar Wolff - Teal|VICE CITY CLUB DE FÚTBOL · GP 93 · G 22 · A 20 · SHT 50 · F 9 · OFFICIAL PARTNERS OF ASS STAKS
+67B0D772|Trading cards|Otis Adams|Otis Adams - Orange|NARCOS · VICE CITY · OTIS ADAMS · VICE CITY NARCOS · PPG 20.3 · 3P% 15 · BLK 2.4 · REB 9.8 · POSITION: C · NUMBER: 34 · OFFICIAL PARTNERS OF LOB PRIMO
+52203263|Trading cards|Otis Adams|Otis Adams - Silver|NARCOS · VICE CITY · OTIS ADAMS · VICE CITY NARCOS · PPG 20.3 · 3P% 15 · BLK 2.4 · REB 9.8 · POSITION: C · NUMBER: 34 · OFFICIAL PARTNERS OF LOB PRIMO
+A5789394|Trading cards|Otis Adams|Otis Adams - Teal|NARCOS · VICE CITY · OTIS ADAMS · VICE CITY NARCOS · PPG 20.3 · 3P% 15 · BLK 2.4 · REB 9.8 · POSITION: C · NUMBER: 34 · OFFICIAL PARTNERS OF LOB PRIMO
+1E0BB066|Trading cards|Perla|Perla - Standard|CABARET
+7D979B09|Trading cards|President Blunt|President Blunt - Blue|PRESIDENT BLUNT · Strength 05 · Patriotism 99 · Bigotry 99 · Speed 02
+A8B0F874|Trading cards|President Blunt|President Blunt - Red|PRESIDENT BLUNT · Strength 05 · Patriotism 99 · Bigotry 99 · Speed 02
+8129963C|Trading cards|President Blunt|President Blunt - White|PRESIDENT BLUNT · Strength 05 · Patriotism 99 · Bigotry 99 · Speed 02
+F9AF6CB0|Trading cards|President Quinn|President Quinn - Blue|PRESIDENT QUINN · Strength 01 · Patriotism 50 · Bigotry 00 · Speed 01
+FDB60EF0|Trading cards|President Quinn|President Quinn - Red|PRESIDENT QUINN · Strength 01 · Patriotism 50 · Bigotry 00 · Speed 01
+8E20947F|Trading cards|President Quinn|President Quinn - White|PRESIDENT QUINN · Strength 01 · Patriotism 50 · Bigotry 00 · Speed 01
+3A249E68|Trading cards|Pricilla Pace|Pricilla Pace - Bronze|JACK OF HEARTS
+181E0D88|Trading cards|Pricilla Pace|Pricilla Pace - Gold|JACK OF HEARTS
+773DF4D1|Trading cards|Pricilla Pace|Pricilla Pace - Silver|JACK OF HEARTS
+C4F5A57B|Trading cards|Quinton Allen|Quinton Allen - Bronze|LOS SANTOS PANIC · QUINTON ALLEN · LOS SANTOS PANIC · PPG 32.2 · 3P% 42.8 · BLK 0.8 · REB 11.5 · POSITION: C · NUMBER: 13 · OFFICIAL PARTNERS OF LOB PRIMO
+70587277|Trading cards|Quinton Allen|Quinton Allen - Gold|LOS SANTOS PANIC · QUINTON ALLEN · LOS SANTOS PANIC · PPG 32.2 · 3P% 42.8 · BLK 0.8 · REB 11.5 · POSITION: C · NUMBER: 13 · OFFICIAL PARTNERS OF LOB PRIMO
+0C673DB7|Trading cards|Quinton Allen|Quinton Allen - Silver|LOS SANTOS PANIC · QUINTON ALLEN · LOS SANTOS PANIC · PPG 32.2 · 3P% 42.8 · BLK 0.8 · REB 11.5 · POSITION: C · NUMBER: 13 · OFFICIAL PARTNERS OF LOB PRIMO
+45C22C5F|Trading cards|Randolph Topolski|Randolph Topolski - Bronze|RANDOLPH TOPOLSKI · LOS SANTOS POUNDERS · CMP 393 · ATT 596 · AVG 6.4 · TD 28 · POSITION: QB · NUMBER: 15 · OFFICIAL PARTNERS OF AFF PRIMO
+FF4754A5|Trading cards|Randolph Topolski|Randolph Topolski - Gold|RANDOLPH TOPOLSKI · LOS SANTOS POUNDERS · CMP 393 · ATT 596 · AVG 6.4 · TD 28 · POSITION: QB · NUMBER: 15 · OFFICIAL PARTNERS OF AFF PRIMO
+4D6E3AA6|Trading cards|Randolph Topolski|Randolph Topolski - Silver|RANDOLPH TOPOLSKI · LOS SANTOS POUNDERS · CMP 393 · ATT 596 · AVG 6.4 · TD 28 · POSITION: QB · NUMBER: 15 · OFFICIAL PARTNERS OF AFF PRIMO
+C6643117|Trading cards|Ratface|Ratface - Blue|1998 ED COMICS
+E5D65D0F|Trading cards|Ratface|Ratface - Bronze|RATFACE · SUPERHERO · ED COMICS
+6060D25B|Trading cards|Ratface|Ratface - Gold|RATFACE · SUPERHERO · ED COMICS
+537C3602|Trading cards|Ratface|Ratface - Maroon|1998 ED COMICS
+8E8B1D58|Trading cards|Ratface|Ratface - Purple|1998 ED COMICS
+0B092B1F|Trading cards|Ratface|Ratface - Silver|RATFACE · SUPERHERO · ED COMICS
+C4D94EC3|Trading cards|Reggie Pierce|Reggie Pierce - Standard|VICE CITY · REGGIE PIERCE · VICE CITY MANATEES · TCK 92 · FF 6 · SCK 7.5 · INT 5 · POSITION: LB · NUMBER: 41 · OFFICIAL PARTNERS OF AFF PRIMO
+3E31C434|Trading cards|Remy Herbert|Remy Herbert - Bright Orange|LIBERTY CITY PENETRATORS · REMY HERBERT · LIBERTY CITY PENETRATORS · PPG 24.2 · 3P% 34.5 · BLK 3.1 · REB 10.9 · POSITION: C · NUMBER: 6 · OFFICIAL PARTNERS OF LOB PRIMO
+9975B46E|Trading cards|Remy Herbert|Remy Herbert - Navy Blue|LIBERTY CITY PENETRATORS · REMY HERBERT · LIBERTY CITY PENETRATORS · PPG 24.2 · 3P% 34.5 · BLK 3.1 · REB 10.9 · POSITION: C · NUMBER: 6 · OFFICIAL PARTNERS OF LOB PRIMO
+0903D073|Trading cards|Remy Herbert|Remy Herbert - Silver|LIBERTY CITY PENETRATORS · REMY HERBERT · LIBERTY CITY PENETRATORS · PPG 24.2 · 3P% 34.5 · BLK 3.1 · REB 10.9 · POSITION: C · NUMBER: 6 · OFFICIAL PARTNERS OF LOB PRIMO
+71832F73|Trading cards|Renata Vasquez|Renata Vasquez - Dusty Pink|VICE CITY CLUB DE FÚTBOL · GP 93 · G 26 · A 20 · SHT 47 · F 23 · OFFICIAL PARTNERS OF ASS STAKS
+B2247035|Trading cards|Renata Vasquez|Renata Vasquez - Silver|VICE CITY CLUB DE FÚTBOL · GP 93 · G 26 · A 20 · SHT 47 · F 23 · OFFICIAL PARTNERS OF ASS STAKS
+122217E0|Trading cards|Renata Vasquez|Renata Vasquez - Teal|VICE CITY CLUB DE FÚTBOL · GP 93 · G 26 · A 20 · SHT 47 · F 23 · OFFICIAL PARTNERS OF ASS STAKS
+2B0478B0|Trading cards|Ricardo Zamudio|Ricardo Zamudio - Standard|LIBERTY CITY SWINGERS · AVG .301 · HR 19 · RBI 39 · SB 17 · 3B 33 · OFFICIAL PARTNERS OF PBL STAKS
+750E3A70|Trading cards|Ride or Die|Ride or Die - Bright Green|
+F65DBD1C|Trading cards|Ride or Die|Ride or Die - Bright Red|
+4E8F59CC|Trading cards|Ride or Die|Ride or Die - Violet|
+2F319DC8|Trading cards|Rider Butler|Rider Butler - Bronze|RIDER BUTLER · LOS SANTOS POUNDERS · REC 112 · YDS 1,291 · AVG 11.5 · TD 13 · POSITION: WR · NUMBER: 80 · OFFICIAL PARTNERS OF AFF PRIMO
+D0866A27|Trading cards|Rider Butler|Rider Butler - Gold|RIDER BUTLER · LOS SANTOS POUNDERS · REC 112 · YDS 1,291 · AVG 11.5 · TD 13 · POSITION: WR · NUMBER: 80 · OFFICIAL PARTNERS OF AFF PRIMO
+2C8E62A1|Trading cards|Rider Butler|Rider Butler - Silver|RIDER BUTLER · LOS SANTOS POUNDERS · REC 112 · YDS 1,291 · AVG 11.5 · TD 13 · POSITION: WR · NUMBER: 80 · OFFICIAL PARTNERS OF AFF PRIMO
+E24CAA3B|Trading cards|Right Wing|Right Wing - Blue|RIGHT WING · Strength 81 · Patriotism 99 · Bigotry 96 · Speed 63
+E98E7441|Trading cards|Right Wing|Right Wing - Bronze|RIGHT WING · SUPERHERO · ED COMICS
+38777C4E|Trading cards|Right Wing|Right Wing - Gold|RIGHT WING · SUPERHERO · ED COMICS
+34AB35E4|Trading cards|Right Wing|Right Wing - Red|RIGHT WING · Strength 81 · Patriotism 99 · Bigotry 96 · Speed 63
+B6E2A9A7|Trading cards|Right Wing|Right Wing - Silver|RIGHT WING · SUPERHERO · ED COMICS
+C09F63A6|Trading cards|Right Wing|Right Wing - White|RIGHT WING · Strength 81 · Patriotism 99 · Bigotry 96 · Speed 63
+8EE535C9|Trading cards|Right Wing vs Left Wing|Right Wing vs Left Wing - Blue|RIGHT vs. LEFT
+4A9A3058|Trading cards|Right Wing vs Left Wing|Right Wing vs Left Wing - Red|RIGHT vs. LEFT
+E5F55BAB|Trading cards|Right Wing vs Left Wing|Right Wing vs Left Wing - White|RIGHT vs. LEFT
+9680E62C|Trading cards|Right Wing's Truck|Right Wing's Truck - Blue|RIGHT WING'S TRUCK
+61B0E851|Trading cards|Right Wing's Truck|Right Wing's Truck - Red|RIGHT WING'S TRUCK
+902A86A0|Trading cards|Right Wing's Truck|Right Wing's Truck - White|RIGHT WING'S TRUCK
+83EF8755|Trading cards|Rion Yapa|Rion Yapa - Bright Orange|LIBERTY CITY PENETRATORS · RION YAPA · LIBERTY CITY PENETRATORS · PPG 18.8 · 3P% 36.7 · BLK 0.6 · REB 6.7 · POSITION: F · NUMBER: 5 · OFFICIAL PARTNERS OF LOB PRIMO
+3EEE66D2|Trading cards|Rion Yapa|Rion Yapa - Navy Blue|LIBERTY CITY PENETRATORS · RION YAPA · LIBERTY CITY PENETRATORS · PPG 18.8 · 3P% 36.7 · BLK 0.6 · REB 6.7 · POSITION: F · NUMBER: 5 · OFFICIAL PARTNERS OF LOB PRIMO
+48B77985|Trading cards|Rion Yapa|Rion Yapa - Silver|LIBERTY CITY PENETRATORS · RION YAPA · LIBERTY CITY PENETRATORS · PPG 18.8 · 3P% 36.7 · BLK 0.6 · REB 6.7 · POSITION: F · NUMBER: 5 · OFFICIAL PARTNERS OF LOB PRIMO
+04730232|Trading cards|Robbie Stine|Robbie Stine - Bronze|LIBERTY CITY WRATH · CMP 451 · ATT 655 · YDS 4,725 · TD 40 · POSITION: QB · NUMBER: 2 · OFFICIAL PARTNERS OF AFF PRIMO
+283423CB|Trading cards|Robbie Stine|Robbie Stine - Gold|LIBERTY CITY WRATH · CMP 451 · ATT 655 · YDS 4,725 · TD 40 · POSITION: QB · NUMBER: 2 · OFFICIAL PARTNERS OF AFF PRIMO
+C100A92C|Trading cards|Robbie Stine|Robbie Stine - Silver|LIBERTY CITY WRATH · CMP 451 · ATT 655 · YDS 4,725 · TD 40 · POSITION: QB · NUMBER: 2 · OFFICIAL PARTNERS OF AFF PRIMO
+92B95C68|Trading cards|Sammy Woodsworth|Sammy Woodsworth - Standard|VICE CITY FLAMINGOS · AVG .321 · HR 29 · RBI 62 · SB 9 · RF 8 · OFFICIAL PARTNERS OF PBL STAKS
+EB7BC886|Trading cards|Samuel Buono|Samuel Buono - Deep Red|LOS SANTOS CORKERS · AVG .334 · HR 53 · RBI 31 · SB 79 · CF 6 · OFFICIAL PARTNERS OF PBL STAKS
+93D74D62|Trading cards|Samuel Buono|Samuel Buono - Navy Blue|LOS SANTOS CORKERS · AVG .334 · HR 53 · RBI 31 · SB 79 · CF 6 · OFFICIAL PARTNERS OF PBL STAKS
+CA0AB1D0|Trading cards|Samuel Buono|Samuel Buono - Silver|LOS SANTOS CORKERS · AVG .334 · HR 53 · RBI 31 · SB 79 · CF 6 · OFFICIAL PARTNERS OF PBL STAKS
+5967ECC3|Trading cards|Santiago Lopez|Santiago Lopez - Standard|LOS SANTOS PANIC · SANTIAGO LOPEZ · LOS SANTOS PANIC · PPG 26.8 · 3P% 34.6 · BLK 0.8 · REB 6.3 · POSITION: PG · NUMBER: 3 · OFFICIAL PARTNERS OF LOB PRIMO
+4B19D735|Trading cards|Sapphire|Sapphire - Bronze|WINNER '12 · BODY COUNT: 2,557 · STD'S CONTRACTED: 2,556 · ARRESTS: 169 · CONVICTIONS: 0 · SEASON 20 DECK HEDZ
+D346EB10|Trading cards|Sapphire|Sapphire - Gold|WINNER '12 · BODY COUNT: 2,557 · STD'S CONTRACTED: 2,556 · ARRESTS: 169 · CONVICTIONS: 0 · SEASON 20 DECK HEDZ
+B4F81009|Trading cards|Sapphire|Sapphire - Silver|WINNER '12 · BODY COUNT: 2,557 · STD'S CONTRACTED: 2,556 · ARRESTS: 169 · CONVICTIONS: 0 · SEASON 20 DECK HEDZ
+2A243A3A|Trading cards|Seo-Jun Kim|Seo-Jun Kim - Standard|LIBERTY CITY SWINGERS · AVG .216 · HR 5 · SO 197 · RBI 30 · P 27 · OFFICIAL PARTNERS OF PBL STAKS
+C9F76DE5|Trading cards|Serena|Serena - Bronze|VICE CITY
+BBE76628|Trading cards|Serena|Serena - Gold|VICE CITY
+F8FA6AB5|Trading cards|Serena|Serena - Silver|VICE CITY
+249C15DB|Trading cards|Shovel|Shovel - Standard|BACKYARD AMERICAN MANIA · Matches: 1,832 · Wins: 1,281 · Losses: 551 · Championships Won: 13
+0DE6A29A|Trading cards|Si-Woo Choo|Si-Woo Choo - Standard|LOS SANTOS CORKERS · AVG .312 · HR 19 · RBI 68 · SB 3 · 1B 16 · OFFICIAL PARTNERS OF PBL STAKS
+577D19CF|Trading cards|Side Effect|Side Effect - Light Blue|SIDE EFFECT · RX-MEN · SUPERHERO · ED COMICS
+0183CAF3|Trading cards|Side Effect|Side Effect - Orange|SIDE EFFECT · RX-MEN · SUPERHERO · ED COMICS
+2A31FB5B|Trading cards|Side Effect|Side Effect - Pink|SIDE EFFECT · RX-MEN · SUPERHERO · ED COMICS
+E40CC153|Trading cards|Silver Age Betrayal|Silver Age Betrayal - Blue|1998 ED COMICS
+8A96CD39|Trading cards|Silver Age Betrayal|Silver Age Betrayal - Maroon|1998 ED COMICS
+7002A2B0|Trading cards|Silver Age Betrayal|Silver Age Betrayal - Purple|1998 ED COMICS
+5E111556|Trading cards|Sione Apa|Sione Apa - Deep Red|SIONE APA · LOS SANTOS POUNDERS · TCK 989 · FF 11 · SCK 41.5 · INT 20 · POSITION: LB · NUMBER: 62 · OFFICIAL PARTNERS OF AFF PRIMO
+D4447384|Trading cards|Sione Apa|Sione Apa - Silver|SIONE APA · LOS SANTOS POUNDERS · TCK 989 · FF 11 · SCK 41.5 · INT 20 · POSITION: LB · NUMBER: 62 · OFFICIAL PARTNERS OF AFF PRIMO
+4DCDC1FF|Trading cards|Sione Apa|Sione Apa - Yellow|SIONE APA · LOS SANTOS POUNDERS · TCK 989 · FF 11 · SCK 41.5 · INT 20 · POSITION: LB · NUMBER: 62 · OFFICIAL PARTNERS OF AFF PRIMO
+759B992E|Trading cards|Skyla|Skyla - Standard|WINNER '10 · BODY COUNT: 3,007 · STD'S CONTRACTED: 0 · ARRESTS: 52 · CONVICTIONS: 18 · SEASON 18 DECK HEDZ
+73FD70A4|Trading cards|Snowbunny|Snowbunny - Bright Green|
+35F51F6B|Trading cards|Snowbunny|Snowbunny - Bright Red|
+8A958E94|Trading cards|Snowbunny|Snowbunny - Violet|
+ACA237ED|Trading cards|Steven Kendricks|Steven Kendricks - Standard|LIBERTY CITY SWINGERS · AVG .289 · HR 223 · SO 4,219 · RBI 1,002 · P 55 · OFFICIAL PARTNERS OF PBL STAKS
+CE7AA2D1|Trading cards|Sue Prettyman|Sue Prettyman - Standard|VICE CITY CLUB DE FÚTBOL · GP 50 · G 31 · A 10 · SHT 40 · F 14 · OFFICIAL PARTNERS OF ASS STAKS
+6F4582EE|Trading cards|Swallow|Swallow - Blue|1998 ED COMICS
+3942BADA|Trading cards|Swallow|Swallow - Maroon|1998 ED COMICS
+9EBE8542|Trading cards|Swallow|Swallow - Purple|1998 ED COMICS
+34933F66|Trading cards|Taylor Blanc|Taylor Blanc - Standard|LIBERTY CITY PENETRATORS · TAYLOR BLANC · LIBERTY CITY PENETRATORS · PPG 10.8 · 3P% 29.4 · BLK 0 · REB 0.1 · POSITION: PG · NUMBER: 30 · OFFICIAL PARTNERS OF LOB PRIMO
+D2BDB53B|Trading cards|Tayson Briggs|Tayson Briggs - Standard|LIBERTY CITY WRATH · TCK 229 · TFL 75 · FF 20 · SCK 195 · POSITION: DE · NUMBER: 49 · OFFICIAL PARTNERS OF AFF PRIMO
+808E9D20|Trading cards|Terrance Ericks|Terrance Ericks - Bronze|LOS SANTOS PANIC · TERRANCE ERICKS · LOS SANTOS PANIC · PPG 21.5 · 3P% 42.8 · BLK 0.2 · REB 3.3 · POSITION: G · NUMBER: 23 · OFFICIAL PARTNERS OF LOB PRIMO
+89637F50|Trading cards|Terrance Ericks|Terrance Ericks - Gold|LOS SANTOS PANIC · TERRANCE ERICKS · LOS SANTOS PANIC · PPG 21.5 · 3P% 42.8 · BLK 0.2 · REB 3.3 · POSITION: G · NUMBER: 23 · OFFICIAL PARTNERS OF LOB PRIMO
+437A3781|Trading cards|Terrance Ericks|Terrance Ericks - Silver|LOS SANTOS PANIC · TERRANCE ERICKS · LOS SANTOS PANIC · PPG 21.5 · 3P% 42.8 · BLK 0.2 · REB 3.3 · POSITION: G · NUMBER: 23 · OFFICIAL PARTNERS OF LOB PRIMO
+4A34C251|Trading cards|Terrence Jackson|Terrence Jackson - Deep Red|LOS SANTOS CORKERS · AVG .207 · HR 5 · RBI 59 · SB 0 · CF 22 · OFFICIAL PARTNERS OF PBL STAKS
+E39DDD8B|Trading cards|Terrence Jackson|Terrence Jackson - Navy Blue|LOS SANTOS CORKERS · AVG .207 · HR 5 · RBI 59 · SB 0 · CF 22 · OFFICIAL PARTNERS OF PBL STAKS
+D6D65E91|Trading cards|Terrence Jackson|Terrence Jackson - Silver|LOS SANTOS CORKERS · AVG .207 · HR 5 · RBI 59 · SB 0 · CF 22 · OFFICIAL PARTNERS OF PBL STAKS
+CFD49D2A|Trading cards|The Educated Woman|The Educated Woman - Blue|THE EDUCATED WOMAN · Strength 62 · Patriotism 04 · Bigotry 00 · Speed 37
+6D8A2B11|Trading cards|The Educated Woman|The Educated Woman - Red|THE EDUCATED WOMAN · Strength 62 · Patriotism 04 · Bigotry 00 · Speed 37
+4F9D7C7A|Trading cards|The Educated Woman|The Educated Woman - White|THE EDUCATED WOMAN · Strength 62 · Patriotism 04 · Bigotry 00 · Speed 37
+9BB01DFA|Trading cards|The O.G.|The O.G. - Bright Green|
+80117BB9|Trading cards|The O.G.|The O.G. - Bright Red|
+DBBC02CA|Trading cards|The O.G.|The O.G. - Violet|
+DC4F3EF7|Trading cards|The Ratster|The Ratster - Blue|1998 ED COMICS
+8BBC3D32|Trading cards|The Ratster|The Ratster - Maroon|1998 ED COMICS
+5D9CB39A|Trading cards|The Ratster|The Ratster - Purple|1998 ED COMICS
+56239D87|Trading cards|Thelma|Thelma - Standard|CABARET
+1639E31A|Trading cards|They|They - Blue|THEY · Strength 89 · Patriotism 00 · Bigotry 00 · Speed 83
+E94D3E71|Trading cards|They|They - Red|THEY · Strength 89 · Patriotism 00 · Bigotry 00 · Speed 83
+B3EFC003|Trading cards|They|They - White|THEY · Strength 89 · Patriotism 00 · Bigotry 00 · Speed 83
+30EB9E71|Trading cards|Thien Trinh|Thien Trinh - Bronze|LIBERTY CITY WRATH · ATT 87 · YDS 211 · AVG 2.4 · TD 3 · POSITION: FB · NUMBER: 27 · OFFICIAL PARTNERS OF AFF PRIMO
+89599BE2|Trading cards|Thien Trinh|Thien Trinh - Gold|LIBERTY CITY WRATH · ATT 87 · YDS 211 · AVG 2.4 · TD 3 · POSITION: FB · NUMBER: 27 · OFFICIAL PARTNERS OF AFF PRIMO
+3E52546C|Trading cards|Thien Trinh|Thien Trinh - Silver|LIBERTY CITY WRATH · ATT 87 · YDS 211 · AVG 2.4 · TD 3 · POSITION: FB · NUMBER: 27 · OFFICIAL PARTNERS OF AFF PRIMO
+5E1B9C6E|Trading cards|Thunder Lee|Thunder Lee - Standard|VICE CITY FLAMINGOS · AVG .260 · HR 9 · RBI 31 · SB 31 · SS 17 · OFFICIAL PARTNERS OF PBL STAKS
+098AF602|Trading cards|Todd|Todd - Blue|1998 ED COMICS
+7AB1667C|Trading cards|Todd|Todd - Maroon|1998 ED COMICS
+EC017107|Trading cards|Todd|Todd - Purple|1998 ED COMICS
+B1546AE4|Trading cards|Tracy|Tracy - Standard|CABARET
+3DC133A9|Trading cards|Tusi Taufua|Tusi Taufua - Dusty Pink|VICE CITY · TUSI TAUFUA · VICE CITY MANATEES · TCK 790 · INT 37 · SCK 20 · TD 6 · POSITION: S · NUMBER: 34 · OFFICIAL PARTNERS OF AFF PRIMO
+F81CBCBC|Trading cards|Tusi Taufua|Tusi Taufua - Green|VICE CITY · TUSI TAUFUA · VICE CITY MANATEES · TCK 790 · INT 37 · SCK 20 · TD 6 · POSITION: S · NUMBER: 34 · OFFICIAL PARTNERS OF AFF PRIMO
+2ED124E7|Trading cards|Tusi Taufua|Tusi Taufua - Silver|VICE CITY · TUSI TAUFUA · VICE CITY MANATEES · TCK 790 · INT 37 · SCK 20 · TD 6 · POSITION: S · NUMBER: 34 · OFFICIAL PARTNERS OF AFF PRIMO
+C1DB695D|Trading cards|Tyson Brooks|Tyson Brooks - Standard|TYSON BROOKS · LOS SANTOS POUNDERS · ATT 51 · YDS 127 · AVG 2.4 · TD 1 · POSITION: FB · NUMBER: 41 · OFFICIAL PARTNERS OF AFF PRIMO
+0CBF5643|Trading cards|Ulysses Whitlock|Ulysses Whitlock - Bronze|VICE CITY FLAMINGOS · AVG .312 · HR 459 · RBI 1,652 · SB 176 · C 44 · OFFICIAL PARTNERS OF PBL STAKS
+7628B200|Trading cards|Ulysses Whitlock|Ulysses Whitlock - Gold|VICE CITY FLAMINGOS · AVG .312 · HR 459 · RBI 1,652 · SB 176 · C 44 · OFFICIAL PARTNERS OF PBL STAKS
+7975FC3D|Trading cards|Ulysses Whitlock|Ulysses Whitlock - Silver|VICE CITY FLAMINGOS · AVG .312 · HR 459 · RBI 1,652 · SB 176 · C 44 · OFFICIAL PARTNERS OF PBL STAKS
+F33D98B8|Trading cards|Vaccerine|Vaccerine - Light Blue|VACCERINE · RX-MEN · SUPERHERO · ED COMICS
+108C0AF3|Trading cards|Vaccerine|Vaccerine - Orange|VACCERINE · RX-MEN · SUPERHERO · ED COMICS
+6F8C53E3|Trading cards|Vaccerine|Vaccerine - Pink|VACCERINE · RX-MEN · SUPERHERO · ED COMICS
+011BCD1E|Trading cards|Vanessa|Vanessa - Bronze|JACK OF HEARTS
+CC1C0C00|Trading cards|Vanessa|Vanessa - Gold|JACK OF HEARTS
+8B84904F|Trading cards|Vanessa|Vanessa - Silver|JACK OF HEARTS
+A8C93E54|Trading cards|Vicki|Vicki - Standard|CABARET
+88099F20|Trading cards|Victor Maravilla|Victor Maravilla - Standard|LOS SANTOS CORKERS · AVG .293 · HR 11 · SO 656 · RBI 5 · P 66 · OFFICIAL PARTNERS OF PBL STAKS
+EA3C7CE9|Trading cards|Wenyen Deng|Wenyen Deng - Standard|LIBERTY CITY PENETRATORS · WENYEN DENG · LIBERTY CITY PENETRATORS · PPG 10.3 · 3P% 34.6 · BLK 0.9 · REB 12.2 · POSITION: C · NUMBER: 13 · OFFICIAL PARTNERS OF LOB PRIMO
+BC20B377|Trading cards|White Devil|White Devil - Bright Green|
+CACD5250|Trading cards|White Devil|White Devil - Bright Red|
+36EA95DC|Trading cards|White Devil|White Devil - Violet|
+6FEB23B3|Trading cards|Whitewash|Whitewash - Bright Green|
+E6E47F4A|Trading cards|Whitewash|Whitewash - Bright Red|
+DC1CF2F5|Trading cards|Whitewash|Whitewash - Violet|
+8F37D463|Trading cards|Wokester|Wokester - Blue|1998 ED COMICS
+0EB577A1|Trading cards|Wokester|Wokester - Maroon|1998 ED COMICS
+FEF89DDA|Trading cards|Wokester|Wokester - Purple|1998 ED COMICS
+95ACE1AA|Trading cards|Xavier Gomez|Xavier Gomez - Standard|LOS SANTOS CORKERS · AVG .263 · HR 9 · RBI 49 · SB 0 · C 17 · OFFICIAL PARTNERS OF PBL STAKS
+03AA1C8B|Trading cards|Zander Paton|Zander Paton - Standard|ZANDER PATON · LOS SANTOS POUNDERS · REC 83 · YDS 1,096 · AVG 13.2 · TD 10 · POSITION: WR · NUMBER: 2 · OFFICIAL PARTNERS OF AFF PRIMO
+265C5333|Trading cards|Zaria “RI RI” Luckett|Zaria “RI RI” Luckett - Bronze|JACK OF HEARTS
+C5677F21|Trading cards|Zaria “RI RI” Luckett|Zaria “RI RI” Luckett - Gold|JACK OF HEARTS
+A5F95E1F|Trading cards|Zaria “RI RI” Luckett|Zaria “RI RI” Luckett - Silver|JACK OF HEARTS
+DA6C12D7|Treasures and relics||Ancient Bracelet|A solid gold bracelet.
+53348466|Treasures and relics||Ancient Ceremonial Mask|A golden death mask depicting a deity.
+E546288B|Treasures and relics||Ancient Ingot|A crude and roughly shaped bar of solid gold.
+0B3A759B|Treasures and relics||Ancient Snuff Box|An ancient gold container used for tobacco.
+1AC57209|Treasures and relics||Antique Candlestick|A solid silver candle holder.
+A2E48245|Treasures and relics||Astrolabe|A solid gold instrument used in astronomy.
+A57B2A1E|Treasures and relics||Avian Plate|A solid gold plate shaped like a pelican.
+EAD810EE|Treasures and relics||Battered Doubloon|A battered gold piece.
+48287E02|Treasures and relics||Brass Spyglass|A small brass spyglass, manufactured in England.
+18299E05|Treasures and relics||Captains Whistle|A solid brass whistle, used to arouse seamen.
+28568D2B|Treasures and relics||Ceramic Pirate|A ceramic figurine of a skeletal pirate.
+FF7BBB76|Treasures and relics||Ceremonial Bowl|A solid gold bowl.
+FC805827|Treasures and relics||Ceremonial Knife|A solid gold knife with a warrior-shaped handle.
+37EA4EFA|Treasures and relics||Ceremonial Plate|A large golden plate depicting a grinning face.
+19011128|Treasures and relics||Ceremonial Spoon|A large serving spoon with a decorative handle.
+F19F1FBD|Treasures and relics||Dividing Compass|A solid brass tool used for navigation.
+FFEEED94|Treasures and relics||Dragon Pipe|An ivory pipe engraved with a dragon and scales.
+C20B6692|Treasures and relics||Gold Doubloon|
+FCEACA6E|Treasures and relics||Gold Doubloon #2|
+9C8C62B3|Treasures and relics||Gold Doubloons|
+2E0BBA15|Treasures and relics||Golden Chalice|An ancient solid gold cup.
+616F20DB|Treasures and relics||Golden Fish|A shaped block of solid gold.
+09D9F1B2|Treasures and relics||Golden Glove|A solid gold glove adorned with a jade ring.
+B34045A8|Treasures and relics||Golden Llama|A solid gold figurine of a llama.
+EEBCBCA0|Treasures and relics||Golden Pendant|A pendant believed to bring wealth and fortune to the wearer.
+C21EE365|Treasures and relics||Golden Statuette|A small gold statue of a bearded man.
+7DA0A3DF|Treasures and relics||Iron Meteorite|
+EDA94909|Treasures and relics||Ivory Saint|An ivory figurine of an unknown saint.
+442944D0|Treasures and relics||Ivory Sundial|An ivory diptych dial used to tell the time.
+FCA95751|Treasures and relics||Jade-Eye Cup|A solid gold cup adorned with jade.
+45A7EA75|Treasures and relics||Jade-Lobe Tankard|A gold tankard shaped like a human head.
+1F3E1C7A|Treasures and relics||Lover's Grail|A solid gold cup adorned with rubies.
+C200A887|Treasures and relics||Lunar Meteorite|
+8D711E9E|Treasures and relics||Martian Meteorite|
+11FC3A9D|Treasures and relics||Meteorite|
+328E0CEA|Treasures and relics||Meteorite #2|
+37F297A7|Treasures and relics||Meteorite #3|
+3999F575|Treasures and relics||Meteorite #4|
+45E33394|Treasures and relics||Meteorite #5|
+737FF884|Treasures and relics||Meteorite #6|
+8CCF7914|Treasures and relics||Meteorite #7|
+ACEBF38C|Treasures and relics||Meteorite #8|
+B7E806A8|Treasures and relics||Meteorite #9|
+EF0585CE|Treasures and relics||Meteorite #10|
+36F6DB9F|Treasures and relics||Naval Hourglass|A solid brass hourglass.
+51F0E05F|Treasures and relics||Ornate Pocket Watch|A solid gold and intricately engraved pocket watch.
+B39FC53F|Treasures and relics||Pewter Gauntlet|An antique pewter gauntlet.
+0D03D686|Treasures and relics||Pirate's Buckle|A solid silver belt buckle depicting two pirates, presumably lovers.
+364D2918|Treasures and relics||Purple Gemstone|A large chunk of purple sapphire.
+104BDBD5|Treasures and relics||Rusty Doubloon|A rusted gold piece.
+DFEB1EFD|Treasures and relics||Sacred Necklace|A golden ceremonial necklace.
+22A3B2F9|Treasures and relics||Santa Sierra Bell|A brass bell belonging to the sunken Santa Sierra ship.
+32F543E8|Treasures and relics||Serpentine Statue|An ivory statue of a serpent with amethyst eyes.
+1C9DF479|Treasures and relics||Shiny Doubloon|A shiny gold piece.
+4B390423|Treasures and relics||Silver Hip Flask|A solid silver hip flask, manufactured in England.
+48EFCD1C|Treasures and relics||Stained Doubloon|A stained gold piece.
+35F3A724|Treasures and relics||Worn Doubloon|A worn gold piece.
+F3CD501D|Magazines and comics||11:59 - Issue 137|11:59 · NOW WITH MORE TORQUE THAN EVER. · THE ALL-NEW VAPID SANDKING.
+21A159BD|Magazines and comics||Body Copy - Issue 79|AMERICA'S FITTEST BODYBUILDING MAGAZINE · BEAST MODE · Nolan Crockett's ORCA Morning Workout · OPEN CARRY · An Up-Close Peek at the Barely Concealed Bodies of Muscle Sands · UNDO YOUR TWILIGHT YEARS · West Coast Yoga…
+C61F48CB|Magazines and comics||Dr Placebo (Issue 1)|RX-MEN · (ADVERT) As someone with every disease known to man, I can get pretty down... · That's why I reach for Angstipan · AMERICA'S FAVORITE DISSOCIATIVE! · Patients 18-65 should use with extreme caution. Sudden urge…
+B47DD6D2|Magazines and comics||DriveShaft - Issue 193|DriveShaft · THE ALL-NEW DECLASSE AKANE.
+0E4A22CD|Magazines and comics||Endowed - Issue 27|THE ONLY MAGAZINE REPRESENTING THE 1% OF THE 1% · EXTORTIONATE? TICK...
+A63DA5F9|Magazines and comics||Foiled - Issue 329|THE SHIFT FROM 'UFO' TO 'UAP' / HOW DEEP DOES THE DEEP STATE GO / GOVERNOR MIKE JIMINEZ IS A REPTILOID · If you purchased any older version of the following items, please dispose of/destroy immediately! We…
+4C7FE17C|Magazines and comics||High Rollerz - Issue 37|HIGH ROLLERZ MAGAZINE
+7D70AE29|Magazines and comics||Manly Gaze - Issue 36|Manly Gaze · 100% smooth from butt to tip. · Warning: Doctors have claimed that smoking cigarettes is dangerous to your health.
+FBD6EFC8|Magazines and comics||Off The Hook - Issue 54|OFF THE HOOK · Powered by Nagasaki Marine · Get WET AND WILD in the ALL NEW AIRBOAT 09 · Deluxe Seating · Ergonomic Controls · 6.2L / 36 Hours · AIRGATOR
+DF5E8555|Magazines and comics||Pêche - Issue 69|PEEK INSIDE! · Real sex is out. · Booty Bang is in. · America's #1 Porn Site.
+C13689A4|Magazines and comics||Ratface (Issue 1)|RATFACE · COMING SOON
+E1163526|Magazines and comics||Special Friends Force (Issue 1)|SPECIAL FRIENDS FORCE · (ADVERT) GET READY AMERICA! · YOUR FAVORITE HERO IS COMING... · ...TO TV! · RIGHT WING · THE ANIMATED SERIES
+07A10EED|Magazines and comics||The Johnsons (Issue 1)|THE JOHNSONS · (ADVERT) "Chill out, man!" · Try the new Berry Blitz Squatch Attack! · SLUSHSQUATCH
+344E2600|Magazines and comics||Trigger Happy - Issue 99|Trigger Happy · - 9MM · - 4LB FLAT TRIGGER · - 4" BARREL · - STRIKER FIRED · - 17 CAPACITY · SAFETY IN YOUR SIGHTS
+BDBE8182|Magazines and comics||¡BOMBAZO! - Issue 2342|¡BOMBAZO! · Los TOROS TRANQUILOS · Deaf twins, orphaned by a crime lord 10 years ago, are now grown up and very handsome. They vow revenge by seducing the crime lord's beautiful twin blind daughters. But then love gets…
+EAEC5130|Books and movies||10 Steps to Wine Wisdom|10 STEPS TO WINE WISDOM · If you don't know your Chateaux Hanneton Rosenburg from your Trifun, this helpful introduction is for you. · RICCARDO DEMETRIOV · Global Head Sommelier, · The Y Hotel Group · A delicious…
+ADAE640A|Books and movies||Children of Wizard Wang|Jon Crackus' army has defeated the Frost Prawns of Crazeldeep, but at a terrible cost. Now, with the ancient alliance crumbling, an even more ancient evil awakening, and a still ancienter power growing in Harumfeeda…
+F0E6ECBE|Books and movies||Dicked Down in Deep Space: An Alien Love Saga|Benjamin Williams · All Tony Maloney wanted was a quiet life of solitude on his farm... but all of that changed when an alien spaceship abducted him from bed for a randomized, routine inspection. · But was this…
+44A8B066|Books and movies||Exotic Car Clipboard|Freni · Freni International Shipping · Phone: 305-555-29 · Email: freni@eyefind.info
+533CD1DC|Books and movies||Exotic Car Clipboard #2|Freni · Freni International Shipping · Phone: 305-555-29 · Email: freni@eyefind.info
+C29D0991|Books and movies||Frontier Adventure Golf|Saddle up for a swingin good time! · BOOK NOW
+8B6CC709|Books and movies||Gellhorn International Raceway|GELLHORN INTERNATIONAL RACEWAY · Come and see America's finest take on a mix of technical tarmac and dirt track sections in a true test of racing ability! · Call: 1-999-RACE-DAY · WHERE TO FIND US · We're located just…
+FB198127|Books and movies||Help Me Help You Help Me: The Pyramid of Success|Cecilia Richardson · Cecilia Richardson, CEO of multi-billion-dollar global phenomenon, Cellerica, will show you how to save yourself from living an ordinary, fruitless life. Inside are all the tools you'll need to…
+1F58499C|Books and movies||Law & Litigation In Leonida|FOURTH EDITION · So, you've received a conviction. · Now it's time for another: a firm conviction that you can beat the system, re-enter society, and soon have access to your own personal toilet again. · Containing…
+5C80BF4B|Books and movies||Lethal By Design|A Liberty City Memoir · "Growing up, wherever I looked, I saw pimps, drug dealers, thieves and killers. I knew that when I grew up I wanted to be different. But it turns out that if you wanna end up different, first…
+313AED61|Books and movies||Lights, Camera, Affirmative Action|Camila Fuentes · "Camila Fuentes ascends to goddess status, putting pen to paper in what is undoubtedly the greatest piece of non-fiction that's ever graced the Earth." · MARIE ELENA FAUTH · FORMER ASSISTANT TO CAMILA…
+D4A62854|Books and movies||Old Dossier|
+FC26258E|Books and movies||Old Dossier #2|
+C3AA3E23|Books and movies||Old Logbook|
+39A9FE47|Books and movies||Passion B.C.|Eloise Vermeulen · THE YEAR IS 40,000 B.C.
+4DFA3464|Books and movies||Photos|1996
+0D6325BA|Books and movies||Remote Strike: A Modern Military Memoir|Remote Strike · "This book reminds us that the protection we live under is only as good as the men that fight virtually every second of the day on our behalf." · STEVEN HOPKINS, LIBERTY CITY TIMES · "Jeske's expertly…
+6275720B|Books and movies||Street Trash 3: DeZombifier|The zombie DLC nobody asked for but shareholders begged for has finally crawled from its grave. Blast your way through undead hordes to earn your one-way ticket out of the apocalypse.
+51AAD076|Books and movies||Tenebrae Lux|Washed ashore on frigid lands, with a past entangled in a wreckage of sorrow and torment. On a treacherous isle cloaked in near perpetual darkness a solitary beacon pierces the shadows.
+6FEB0CFA|Books and movies||Time Jackers: Rewind|Blast your way through DominiCorp's evil forces using your newly discovered time manipulation powers to save your squad and secure a brighter future for all of humanity.
+335FDD2B|Books and movies||Watch Guard Logbook|LUMMOX COUNTY FIREWATCH LOGBOOK · Printed in Ambrosia on behalf of Lummox County Emergency Services
+900E3256|Books and movies||Watch Guard Logbook #2|LUMMOX COUNTY FIREWATCH LOGBOOK · Printed in Ambrosia on behalf of Lummox County Emergency Services
+AE625B4B|Books and movies||Watch Guard Logbook #3|LUMMOX COUNTY FIREWATCH LOGBOOK · Printed in Ambrosia on behalf of Lummox County Emergency Services
+7C2728F1|Notes, photos and letters||Abandoned Research Outpost Clipboard|Specimen / Species / wt. incr. / Date / Notes · 0027 / Leonida Blue / +3.9kg / 04/29 / Medium dosage (ml) = More reliable yield · 0029 / Chaceon fenneri / +9.42kg / 05/01 / Heightened aggression, not worth significant…
+664BD2E1|Notes, photos and letters||Ashes Of Glory|Ashes of Glory · WHEN THE WORST OF THE WORST ARE ON THE MARCH, SOMETIMES ONLY THE WORST OF THE BEST CAN GET THE JOB DONE. · Somewhere in Europe. 1944. The fate of the entire world — a world engulfed in a nightmare of…
+27859BB9|Notes, photos and letters||Badlands Revenge|PICK YOUR PATH: WESTERN · You're a legend of the West. Quick on the draw, liberal with your bullets, and sparse with you speech, your reputation as the Badlands Sheriff reaches from the top of Ambarino to the very…
+C42D5DA7|Notes, photos and letters||Black Eagle Clipboard|To do · - --Clean coffee machine-- · - --Order latest Trigger Happy issue-- · - --Restock body armor-- · - --Ask Ray about vacation-- · - Ask Ray about extra discount · - Ask Ray about promotion · (NOT during the same…
+33D398AF|Notes, photos and letters||Bottled Note|Bro, · Ok confession time. I guess bottle 6 makes that easy lol · So I woke up and it got really light in here. · And I was like, wait, does it get light on the bottom of the ocean? And then I looked up through the…
+51C0BD1A|Notes, photos and letters||Bottled Note #2|Bro, · Bottle 3 baby! Dale! Maybe the air down here makes me a heavyweight. · Anyway. There has been a development in my situation of being trapped in a boat at the bottom of the ocean and running out of air, which is…
+65B2166B|Notes, photos and letters||Bottled Note #3|Bro, · OK I had to take a nap after bottle 3 and was kinda surprised to wake up honestly. I don't have bottles of water down here so yeah. · Salud. Bottle 4. · Can you get motion sickness on the bottom of the ocean?…
+6DCFB5CA|Notes, photos and letters||Bottled Note #4|Bro, · OK, bottle 2. This whole running out of oxygen thing is taking longer than I thought. If you smoke weed does that mean the oxygen lasts for longer? I still got some left. · Anyway. I been thinking about how I…
+9537A293|Notes, photos and letters||Bottled Note #5|Bro, · My name is Yordanis Castillo Perez. Right now I am at the bottom of the ocean bro. I don't know where. Somewhere between Vice City and Cuba I guess. If you find this don't even try looking for me bro. Just…
+A615FA32|Notes, photos and letters||Bottled Note #6|Bro, · Turns out bottle 5 is the easiest bottle. You just get in a groove bro. · Anyway the water is like up to my chest and I can barely breathe now but yooooooo holy shit I just found an edible. · Shoutout to my past…
+76449CB9|Notes, photos and letters||Cellerica Recruitment|Are You Manifesting? · Your Opportunity Starts NOW! · Join Cellerica and Fulfill your WHY · Manifest your best self. · Wealth is wellness. · Wellness is wealth.
+765372F0|Notes, photos and letters||Cowboy's Prayer|The Cowboy's Prayer Is To Die Young · What happens when a way of life refuses to die...? When an era refuses to pass into myth without a fight...? When a man never runs out of bad guys, or bullets...? · Embarking on a…
+03B56F92|Notes, photos and letters||Dancer's Notepad|Class of '15 reunion next Friday
+239D3495|Notes, photos and letters||Donatello's WIFA Award|WIFA · TO · DONATELLO LAMBRINI · BEST PERFORMANCE BY AN · ACTOR IN A LEAD ROLE · "WHO'S EATING ALBERT'S APPLES"
+0E057681|Notes, photos and letters||Donnie's Flight Schedule|x Monday - Pete · 2300 Cottonmouth Kfishers · x Friday - Pete BIG LOAD · 2330 W Watson Bay · Fish warehouse · x Sunday - Brian · 0013 Maroon Key · DONT B LATE!! · --Domm-- --Dominec-- Fishing boat
+F729D944|Notes, photos and letters||Drawing by Tomás|
+653B53A4|Notes, photos and letters||Electric Fang Flash Book|ELECTRIC FANG · LEAVES A MARK
+F7AEDFA5|Notes, photos and letters||Final Chapter Meth Facility|2121
+2F333856|Notes, photos and letters||Fishing Hotspots|Mike's eel tips: · - American eel - Cottonmouth Lake · - Green moray eel - Millport Basin · - Spotted moray eel - Little Hardin Island
+863CF844|Notes, photos and letters||Frame|Reward offered for help in finding missing man · The last time anyone heard from Patrick Murray, 25, was the morning of Mar, 13, 1984. His briefcase was found two weeks later near Hank's Waffles. Nothing seemed to be…
+F0FACA1D|Notes, photos and letters||Framed Pet Photograph|You have left · Paw Prints · on Our hearts! · MUFFINS
+F796B140|Notes, photos and letters||Framed Photograph|THE DATE IS · ? IMPORTANT ?? · WERE THEY THAT · ? ARROGANT ??? · I THINK IT'S · CONNECTED.
+756EC16A|Notes, photos and letters||Goodnight, Dollface, Goodnight|PICK YOUR PATH: MYSTERY · You are Giles McGilligan: ex Los Santos detective, retired private dick, 6'3 with a mean right hook. Two weeks ago you were living out your golden years drinking gimlets on Vespucci beach…
+92478C55|Notes, photos and letters||Have You Seen Skunk Ape?|HAVE YOU SEEN SKUNK APE??? · - 7-Foot bipedal hairy musky swapmy homini · - Rancid stench (like skunk but worse) · - Grassrivers nest debris · - Hayfever (unexplained) · - Cattle mutilations · - Deafening roar (primate…
+A802B7CB|Notes, photos and letters||Have You Seen Skunk Ape? #2|HAVE YOU SEEN SKUNK APE??? · - 7-Foot bipedal hairy musky swapmy homini · - Rancid stench (like skunk but worse) · - Grassrivers nest debris · - Hayfever (unexplained) · - Cattle mutilations · - Deafening roar (primate…
+DD2402EB|Notes, photos and letters||Highlanded|PICK YOUR PATH: ROMANCE · Do you dream of a forgotten land? A wild land? A land of castles and mountains and unintelligible men in skirts? Do you wish to run through the heather, locking your lips around the blowpipe…
+0D55B7D4|Notes, photos and letters||Homeowner's Notepad|Last bits to pack: · Bluefin Trophy · Surfboard · Flipper · Comshot ??!? · Regenald Acosta Book · Model Boat
+FB21B6C2|Notes, photos and letters||House Rules Board|HOUSE RULES · 1. Stay out of the garage · 2. NO partying · 3. No writing on the walls · 4. Take the trash out · 5. Clean up after yourselves · 6. No inflatables inside · 7. No loud music · 8. Put dirty towels and…
+F4CB69F2|Notes, photos and letters||Humanity vs Space|PICK YOUR PATH: SCI-FI · Have you ever looked up at the stars and dreamt of leaving the turmoil and strife of the 20th century behind you? Envisioned a galaxy where your thirst for adventure, natural leadership…
+36B6E072|Notes, photos and letters||In Memoriam Plaque|IN MEMORIAM OF JSR · ON THE WEEKEND OF NOVEMBER 20, 1965, PRESIDENT JOE SAMUEL RUSSO SPENT HIS LAST DAYS IN VICE CITY. BEING THE FINAL STOP IN HIS TOUR OF LEONIDA, THE PRESIDENT DAZZLED RESIDENTS BY DOING THE GOOD TIME…
+0E53DEBA|Notes, photos and letters||Intelligence Photo|SHARKTOOTH ISLAND.
+0DC504A8|Notes, photos and letters||Journal|(I) SACRIFICE · ITS TALKING TO ME · SACRIFICE · SACRIFICE
+7433D770|Notes, photos and letters||Killer Prom|PICK YOUR PATH: HORROR · Let's face it, everyone wants to be asked to prom: and now you finally can be. Maybe you're a teenage girl seeking to escape from the mundanity of your middle-class conservative household? A…
+AF4B8EC6|Notes, photos and letters||King Gator Adventure Golf|OPEN YEAR ROUND!
+73993153|Notes, photos and letters||Kingfishers Breeding Camp|Rhett!!! · Any $$$ goes in the dockhouse safe!!! · Its NOT safer on you. · Especially if you wander off dick deep in the swamp. · I know how much is in there. · --The first two digits of the code is aunt Angies birth…
+380DCB97|Notes, photos and letters||Kolt Brooks Boatworks Note|BROOKS BOATWORKS · THE SAFE CODE IS NOW · --1578-- · --8120-- · --7654-- · STOP writing this stuff down right by the safe! · Call Javon if you forgot. Or go see Kade at the docks, he got the list
+67B614F1|Notes, photos and letters||Kolt Shipping Manifest Bowling Alley|3:30 - PICK UP @ DOCKS · 4:00 - 1ST BATCH DONE -ALLEY 2 · 5:00 - BACK FOR 2ND PICKUP · $ 0300
+9897F6B4|Notes, photos and letters||Kolt Shipping Manifest Cascara Motel|LA CASCARA MOTEL · --GOT ALL MY BITCHES/HOES DRIPPED OUT LIKE WAX ON A CANDLE-- · --AIN'T NO MOTHERFUCKING JIT IN THESE STREETS I CAN'T HANDLE-- · I GOT MORE BLOW THAN HURRICANE SEASON · I'LL SHOOT YOU IN THE CHEST…
+26DFC36F|Notes, photos and letters||Lovers Logbook|CAMP Log Book
+12BAA7ED|Notes, photos and letters||Map|PORT GELLHORN · 6823 · 6969 · 0300 · PICK UP + DROP OFF SPOTS · Port Gellhorn, Leonida map. From the Archives Of Leonida Surveys.
+70D9C7A4|Notes, photos and letters||Map #2|WESTERN DISTRICTS CITY MAP · 1122 · Oficina · 1965 · Meetup Spot · 8046 · Botas
+7D6C60C9|Notes, photos and letters||Map #3|SOUTH VICE CITY · MULE 4 GEARBOX ISSUE · - CALL MECHANIC · WAREHOUSE SMELLS OF ROTTEN FISH · - New guy to clean · CHECK LOADING BAY CAMERA · - PICTURE NOT CLEAR · INCREASE VOLUME? · 15 CRATES? · CALL MATEO…
+C9FBB5E2|Notes, photos and letters||Martha's Letter|Dear Mama, · I thought I owed you one last letter, even though my last one got me and Lyle into this mess. I know it was you who tipped off the Sheriff about the Druthers State Bank you two-faced rat. They got the jump…
+4739B54D|Notes, photos and letters||Memorial|UNITED STATES OF AMERICA · KINDLED BY THE IAA IN HONOR OF OUR ENDURING FRIENDSHIP WITH ALL OF OUR LATIN NEIGHBORS WHO HAVE SO GRACIOUSLY WELCOMED US INTO THEIR HOMES, HEARTS AND DEMOCRACIES · COMMISSIONED BY · IAA…
+8886CB40|Notes, photos and letters||Memorial #2|This memorial commemorates the devastating loss of the world's greatest clown-themed musical collective: · Taken from us too soon in a tragic boofing accident at 30,000 feet, which caused the aircraft to plummet into…
+EBFC921A|Notes, photos and letters||Memorial #3|At this exact spot on the morning of Tuesday 19th, 2023, beloved Gellhorner and dedicated Rum'n'Sprunker · CONNIE HAMILTON · had the last laugh against the Kelly County Sheriff's Office, whose tyrannical campaign…
+E2DBAADD|Notes, photos and letters||Menu - Effluvia|Effluvia
+4D0685DC|Notes, photos and letters||Missing Tourist Posters|MISSING · SUSANNE KEEBLE · 21 YEARS OLD · Description: Sex: Female, Height: 5'6", Hair Color: Blonde · Eye Color: Brown, Weight: Unknown, Missing Since: Unknown, · DOB: 07/24/1961
+596D9EA6|Notes, photos and letters||Missing Tourist Posters #2|MISSING · PATRICK MURRAY · 25 YEARS OLD · Description: Sex: Male, Height: 6'0", Hair Color: Brown · Eye Color: Brown, Weight: 178 lbs, Missing Since: March, · DOB: 06/13/1959
+B7AECF48|Notes, photos and letters||No Flusher's Note|8554013
+0B193C16|Notes, photos and letters||Note|safe = last four digits of phone #
+3CCEF009|Notes, photos and letters||Note #2|SHED
+42BC6E89|Notes, photos and letters||Note #3|IW4LKSID3W4YS
+811BBF34|Notes, photos and letters||Note #4|Away but not unavailable · Call me: 1-999-CAMINOS
+9414807F|Notes, photos and letters||Note #5|DEAR CHEATER · FUCK YOU!! · STOP CALLING ME!! AND STOP CALLING DELIGHTS!! YOU NO I FUCKING QUIT!!! · I HAVE INCLOSED YOUR SHIT SO THERE IS NO REASON TO SPEEK TO ME · EVER AGAIN!! · UNDERSTAND??? · - CDS · - PICS - DICK…
+E7A9992E|Notes, photos and letters||Note #6|EMERGENCY GO PROTOCOL 0212
+7513E5A8|Notes, photos and letters||Notepad|Note to self — +1 to each number of old code · Also, GET FUCK'D CLAY
+1E664227|Notes, photos and letters||Noticeboard|FLOOR 1 · FLOOR 2 · WINE AUTHENTICATOR RESUME · ITEMS: · - UNIFORMS · - BOOTS · - I.D. · PLAN · (1) STARTER 1 · (2) WINE / BOOM · (3) VAULT $ AMRAP · (4) · (5) EXIT CTG · VICE CITY AIRPORT · LEVEL (2) · RESTROOMS…
+CF7B2452|Notes, photos and letters||Noticeboard #2|MEGA MUSCLE BOOTCAMP · MON · UPPER BODY · DYNAMIC WARMUP 30MINS · 20 BARBELL CURLS · 20 KETTLEBELL SWINGS · 10 BENCH PRESS · 20 HAMMER CURLS · 15 WRIST CURLS · X4 SETS · (IT'S GONNA HURT!!!) · CARDIO · X 50 PUSH UPS…
+5803AF0D|Notes, photos and letters||Old Document|International Affairs Agency · TOP SECRET/SENSITIVE/NODIS · MEMORANDUM FOR: Roger McLaren, Director - · International Affairs · FROM: IAA Committee for Cuban Containment · SUBJECT: Completion of Project Eggplant · The…
+EF431F14|Notes, photos and letters||Old Note|To the attention of Agent Trogon · - report states Joe S. Russo has been · Lampedusa - both in Vice Beach - on November 21 · there will as a Rumba band - in the morning at 11:15 · pool area -
+AF005BDF|Notes, photos and letters||Old Notepad|(1) --Charming 1940's three-story hotel nestled in between Crosstown and Downtown. Only a stone's throw away from some of Vice City's finest arts and culture establishments such as the Melody Theater and the Vice City…
+3E383B8C|Notes, photos and letters||Old Photo|Reggie - if you're reading this that means you're out. Enjoy that fresh air, brother! · You did the time and kept your mouth shut - so here's your cut of the Gonzales bust, as promised. · Come find me - you know where…
+AFB48CB0|Notes, photos and letters||Old Photo #2|OBSESS
+B1E79A9E|Notes, photos and letters||Old Photo #3|Godfrey Asher (Asst. Keeper) · & Frank Pudney (Principal Keeper) · Commence their stewardship of · St. Lucia Lighthouse · South East Leonida, 1909 · "There's nothing like honest hard work, good sea air and intense…
+C9E2410B|Notes, photos and letters||Old Photo #4|Chiliad '62
+8EAF02E9|Notes, photos and letters||Old Scrapbook|Martha & Lyle
+01AC89A4|Notes, photos and letters||ORCA - A Whole Different Animal|100,000+ COPIES SOLD · Former Navy ORCA Robert Gray brings his leadership home to combat a war waging in the hearts and minds of American men. ORCA: A Whole Different Animal is more than a step-by-step guide to…
+EBC6ED63|Notes, photos and letters||Outback Gas Junkie|PICK YOUR PATH: SURVIVAL · The world is going under... down under... Welcome to post-apocalyptic Australia — a place far more deadly than post-apocalyptic anywhere else, where cannibalistic mutant bogans rove the…
+81A2C746|Notes, photos and letters||Photo|
+89772893|Notes, photos and letters||Photo #2|
+C2DCC479|Notes, photos and letters||Photo #3|BANG!
+0BA0394D|Notes, photos and letters||Pilot Wanted|PILOT WANTED · AT THE MCKITTRICK FARM · CASH PAID. EXPERIENCE IS NECESSARY · ASK FOR KYLE · Kyle 555-0189
+8D562090|Notes, photos and letters||Pilot's Notepad|TO DO: · - Secure CORRECT package on board · - Fly to Bobcat Airfields — southwest · - Find + take quad to bay on west side · - Ring mom (if there is time) · - Find + take boat west to UNDAUNTED yacht · - Make trade…
+188E09F9|Notes, photos and letters||Plane Crash Notepad|TO DO: · - Secure CORRECT package on board · - Fly to Bobcat Airfields — southwest · - Find + take quad to bay on west side · - Ring mom (if there is time) · - Find + take boat west to UNDAUNTED yacht · - Make trade…
+75443CED|Notes, photos and letters||Plaque|FUENTE DE LA ETERNA JUVENTUD · The esplendor of Capri is Leonida's worst kept secret. From the most in-vogue boutiques to our proud embrace of our classy colonial-caliente heritage, you couldn't find healthier, happier…
+0A5EC77B|Notes, photos and letters||Poster|
+25386041|Notes, photos and letters||Poster #2|
+2E6DF2B4|Notes, photos and letters||Poster #3|
+35CA9E52|Notes, photos and letters||Poster #4|AudaCity · FOUNDER PRE-SALE PULSEBIKE JUMP · FIND US AT OCEAN BEACH · Quit your job. Sell your house. Move to AudaCity
+65357D27|Notes, photos and letters||Poster #5|
+1D41EA13|Notes, photos and letters||Rare Shoes San4San Safe Code|Im writin this down because your too fucked up to remember · When the moneys all counted take it to the crib across the alley. · Upstairs, third door from the right · Safe Code · 4124
+2FAD5817|Notes, photos and letters||Real Estate Notepad|CLIENT/VIEWINGS FEEDBACK · - D.MARCH — SEAFRONT PROPERTY · Liked: Price and beachfront location · Didn't like: Prevalence of pentagrams and/or Satanic runes all over the walls. (Assured her they weren't there last time…
+1E8B06F4|Notes, photos and letters||Research Clipboard|
+94632D1E|Notes, photos and letters||Rodgers Ranch & Shooting Range|Shoot on over to · If you had to commit multiple homicide today, would you know what to do?! If your answer is no then what are you waiting for? Get on down to Rodgers Ranch today! · Out of towners mostly welcome! · No…
+16F17E79|Notes, photos and letters||Shipping Clipboard|
+7CA4EC49|Notes, photos and letters||Shop Notepad|List - · Code: 0420
+4AB597E2|Notes, photos and letters||Stash House Safe Code|BROOKS BOATWORKS · RUN UP ON ME SEE A FLASH... THATS A PROMISE · I'LL BLOW YOUR BRAINS OUT (BANG!) JAY NORRIS · YALL JUST THINK I'M PARANOID CUZ I MUTTER · BUT IM JUST LINING UP MY --THOTS-- THOUGHTS LIKE A PUTTER…
+E486792B|Notes, photos and letters||Statue|From my Collection · She reminded me of someone
+9A28460C|Notes, photos and letters||Status Auto Imports Leaflet|Status Auto Imports · Status Auto Imports is one of the most exclusive privately owned luxury car rental companies in Vice City. Our mission is to provide our customers with the best service and a once-in-a-lifetime…
+489899DC|Notes, photos and letters||The Earth is Hollow!|THE TRUTH WILL SET YOU FREE · Do you struggle to believe that the earth is spinning at thousands of miles an hour, while orbiting a huge star which in turn, is hurtling through the universe? Does this seem extremely…
+D61DB72C|Notes, photos and letters||The Hollow Earth Society Manifesto|THE HOLLOW EARTH SOCIETY MANIFESTO · Do you struggle to believe that the earth is spinning at thousands of miles an hour, while orbiting a huge star which in turn, is hurtling through the universe? Does this seem…
+57BFC3AE|Notes, photos and letters||The Wizard's Ruin|PICK YOUR PATH: FANTASY · Steel yourself for a journey to the darkest depths of the Nether region, a dimension of murkiest midnight forged by the twisted hands of the wizard. The beautiful gnome people from the land…
+FEEBC82D|Notes, photos and letters||Thrift Store Receipt|ALINE'S THRIFT STORE · La Perle · Vice City Leonida 302022 · BUSINESS ID: 0299138 · (786) 531 0267
+5924A0CA|Notes, photos and letters||Tomás' Drawing|
+7578F39C|Notes, photos and letters||Two Pricks In The Bush|Tiffany Pussoir · Sheila Greene finally feels like she's winning. With her own successful design agency, a 100,000 square foot home in Rockford Hills, two perfectly groomed and well-behaved children at a faraway…
+D44B35E9|Notes, photos and letters||Uses for Poop Pamphlet|USES FOR POOP · 4. BODYCARE · YOUR BODY IS A POOP TEMPLE. SO, TAKE CARE OF THE DAMN THING! OVER THE YEARS AS A POOP PRACTITIONER, I'VE DEVELOPED A SPECIAL BODY SCRUB RECIPE: A 2:1:1 RATIO OF CACA, SEA WATER AND GROUND…
+0D7D96F7|Notes, photos and letters||Violation Note|3.3.3. Appearance & consistency - Walls and Fencing · ALL WALLS to adhere to the HOA-approved CHIFFON WHITE!!!! · (color code : 30 GY83/021)
+3AAE16AA|Notes, photos and letters||Violation Note #2|7.2.6. Recreation - Pools · SWIMMING POOLS are for SWIMMING ONLY, they are NOT called FORNICATION pools!!!
+65A6E76C|Notes, photos and letters||Violation Note #3|3.3.1. Appearance & Consistency - Gardens · Garden maintenance is required AT ALL TIMES!!!
+8D1EEEAB|Notes, photos and letters||Violation Note #4|12.2.7. Behaviour & conduct - Noise · 50 DECIBEL LIMIT · between 0900-1800 on weekdays - INCLUDING off-site MOTORBIKES DWAYNE!!!
+CA08471C|Notes, photos and letters||Violation Notepad|LAKE BONNER HOMEOWNER'S ASSOCIATION · Covenants, conditions & restrictions: · - Parking & vehicles · Only ONE vehicle per HOUSEHOLD! ZERO parking allowed on the street!! NO trade vehicles! NO vehicles bearing TACKY…
+14BCA759|Notes, photos and letters||Whiteboard|--GOAT MILK-- · --ALMOND MILK-- · --SOY-- · COW · Why COW Milk? · / Feeding Request · WHY MILK?? · / Sample 077 / Cow ID #S013MR · Calcium (Ca) to Phosphorus (P) ratio = 1.618 · Reaction! Subject Stable · Promising…
+E319DB62|Notes, photos and letters||Wrestler's Photo|
+EA1AB70F|Memberships and passes||Aichi membership|
+B91AFAF4|Memberships and passes||Ajax Gym membership|
+30671095|Memberships and passes||Business Card|LA VIEJA WAITING FOR YOU. · SHE'S NEVER LOOKED BETTER. · GARAGE CODE: · 120113
+4F719ADB|Memberships and passes||Cellerica Advanced Membership|
+088CCBD5|Memberships and passes||Cellerica Starter Membership|
+61E925FC|Memberships and passes||Club VIP Pass|
+71DD7121|Memberships and passes||Dynamix Fitness membership|
+8C335D91|Memberships and passes||Ferry Ticket|VC FERRIES · To: WAXMAN ISLAND · From: DALTON ISLAND · Expiration D/T: MAR 12 03:34 AM · Type: 1x Adult · Ticket: 0293392991 · Payment Type: Card · L/M: 0881-2933-22-0202 · Order ID: ffd23-19fs-289sd
+2BF30EFC|Memberships and passes||Grand Majestic Gym membership|
+7DB06B59|Memberships and passes||Griffin Range Waiver|
+93006584|Memberships and passes||La Costa Hotel Card|LA COSTA · LA COSTA
+F73E3B89|Memberships and passes||Rodgers Ranch Waiver|
+0216C468|Memberships and passes||ScaredShit! Show Card|Scared Shit · ONE FREE PAIR · CLEAN UNDERWEAR
+F80DB9E1|Memberships and passes||The Steel Drop Card|THE STEEL DROP · MOREAU RIVER · RV PARK · - MIDNIGHT
+1FDC5AEF|Memberships and passes||Venus Fitness membership|
+C63BBF54|Memberships and passes||Vice Seven Gym membership|
+DECF76CB|Memberships and passes||Wasteland Off-Road Voucher|
+137C39E6|Memberships and passes||Wyman Tow Service Card|
+2AD7EC38|Memberships and passes||Zenith membership|
+C1AC4488|Memberships and passes||Zenith membership #2|
+2CFAB88F|Valuables and watches||Amethyst Necklace|
+2F8097E5|Valuables and watches||Blackmail Data|
+C1B6E209|Valuables and watches||Buffalo Skull Chain|
+6FD2D455|Valuables and watches||Cell Phone|
+1EB41C02|Valuables and watches||Covgari Plate Chain|
+8DB5310B|Valuables and watches||Credit Card|
+FB475529|Valuables and watches||Crowex Watch|
+7572A56F|Valuables and watches||Data|
+42356B56|Valuables and watches||Diamond Chain|
+D8FA9DB4|Valuables and watches||Diamond Ring|
+84443A8F|Valuables and watches||Financial Data|
+AE3A3B10|Valuables and watches||Fuego Necklace|
+B47D4796|Valuables and watches||Fuego Necklace #2|
+B705AF17|Valuables and watches||Gems|
+5DFB9AD8|Valuables and watches||Gold Blammer|
+8F07F1C7|Valuables and watches||Imitation Jewelry|
+961EDE90|Valuables and watches||Jewelry|
+C7E59BAC|Valuables and watches||Jewelry #2|
+69ED8F60|Valuables and watches||Miss Mojo's Diamond Dog Collar|
+C79E8AFA|Valuables and watches||Necklace|
+D8010E9D|Valuables and watches||Novak Watch|
+11B6EA1E|Valuables and watches||Personal Data|
+F0C21B48|Valuables and watches||Precious Jewelry|
+0DBBECA3|Valuables and watches||Rosebud's Crystal|
+84648FA4|Valuables and watches||Smart Phone|
+0984F1A4|Valuables and watches||Vangelico Ring|
+8C3A2101|Valuables and watches||VIP Data|
+5AD3A3C9|Story items||Art Supplies|
+C8F1C812|Story items||Bag|
+BD6E8542|Story items||Bracelet for Lucia|
+708FEF72|Story items||Bread|
+CE97E188|Story items||Cereal|
+EC34DD35|Story items||Coffee|
+0092C032|Story items||Empanada|
+A059B91C|Story items||Gauze|
+ED87D6DF|Story items||Hair Clippers|
+DDA6B549|Story items||Hank's waffles|
+FBABE0BC|Story items||Kitty Litter|
+32EF3DDB|Story items||Lucia's Chain|
+0B16134B|Story items||Lucia's Clothes|
+7C1785F6|Story items||Makeup Bag|
+B81389FE|Story items||Mollis|
+5D894813|Story items||Noodles|
+5F1F5AE2|Story items||Old Band T-Shirt for Jason|
+3ADCAB33|Story items||Painkillers|
+CC307E0F|Story items||Pizza|
+B12A1B9D|Story items||Sahara Package|
+DBEAE94F|Story items||Sahara Package #2|
+58477DF4|Story items||Salty Squid Rum|
+36E0394F|Story items||Sandwiches|
+B15E672F|Story items||Shirley's Rum|
+04A2759B|Story items||Soup|
+548EBF93|Story items||Taco Bomb|
+3996C5BA|Story items||Wine|
+8C89F165|Food and drink||Angel-Os|
+F7680B7A|Food and drink||Apple|
+EF98FD0E|Food and drink||Bam's Buns|
+E7DB948F|Food and drink||Barracho 6-Pack|
+9A004546|Food and drink||Barracho Beer|
+A73AAF14|Food and drink||Belial Hot Sauce|
+24E8FFC5|Food and drink||Blitz Berry Smoothie|
+B6332257|Food and drink||Blitz Green Smoothie|
+590FF684|Food and drink||Bocadillos Chips|
+016F1802|Food and drink||Candybox Milk Chocolate|
+B1162090|Food and drink||Cappuccino|
+40E3C482|Food and drink||CBD Soda|
+507F402D|Food and drink||Champagne|
+084E4017|Food and drink||Cheese Pasta|
+08C43C79|Food and drink||Coffee|
+422829A1|Food and drink||Coffee #2|
+980A7E5E|Food and drink||Coffee #3|
+EB2F2D22|Food and drink||Coffee #4|
+F6F998E4|Food and drink||Coffee #5|
+D36B5C2B|Food and drink||Coffee Grounds|
+A3E67035|Food and drink||Dreich Pilsner|
+74D97430|Food and drink||eCola Soda|
+835296DD|Food and drink||Empanada|
+AA685F49|Food and drink||Fizzazz Soda|
+C2AF49A0|Food and drink||Flaming O's Chili Chips|
+2BEDA44A|Food and drink||Fuel Tank Protein Bar|
+B8399391|Food and drink||Glazed Donut|
+9ACF60DC|Food and drink||Granola Bar|
+342C6FB4|Food and drink||Hot Dog|
+DD0AC33A|Food and drink||La Nuit Étoilée Champagne|
+1B91FBFB|Food and drink||Lavazas 6-Pack|
+A8B4C17A|Food and drink||Lavazas Beer|
+AEF4A2D2|Food and drink||Logger 6-Pack|
+1B00D542|Food and drink||Logger Beer|
+5CFD3336|Food and drink||Mac and Cheese|
+2A91A3B2|Food and drink||Macbeth Whiskey|
+F3B3957B|Food and drink||Maize Balls|
+306775F6|Food and drink||Meteorite Bar|
+140FB29A|Food and drink||Mr Enigma Soda|
+36E74621|Food and drink||Muesli|
+24EF3D35|Food and drink||Mutated Strawberry|
+65F8D66F|Food and drink||Médaillon Soda|
+0C6E5DB4|Food and drink||Patriot 6-Pack|
+367DE062|Food and drink||Patriot Beer|
+1BFBEE46|Food and drink||Phat Chips|
+5377EBC6|Food and drink||Pindayho 6-Pack|
+644970A6|Food and drink||Pindayho Beer|
+A97B9828|Food and drink||Pißwasser 6-Pack|
+6CE9804C|Food and drink||Pißwasser Can|
+F6267653|Food and drink||Pißwasser Pilsner|
+559C7B9F|Food and drink||Protein Shake|
+E4679774|Food and drink||Quads Chips|
+69BC5388|Food and drink||Rainé Water|
+F4FB87A5|Food and drink||Raw Meat|
+2E232A99|Food and drink||Red: Crimson Harlot|
+B34B51F9|Food and drink||Sandwich|
+258B0101|Food and drink||Smoothie|
+C16EC68A|Food and drink||Soda Bottle|
+F1141769|Food and drink||Sprunk Fuel Soda|
+3F9C09B6|Food and drink||Sprunk Soda|
+BD76596E|Food and drink||Stronzo Beer|
+FB46C2FD|Food and drink||Throb Protein Bar|
+11B52F05|Health and boosts||Adrenaline|
+BFD0C5C4|Health and boosts||Ammo Pack|Refills all standard ammo types.
+3C9C3511|Health and boosts||Cigarettes|
+86C4F67D|Health and boosts||Coke Baggie|
+DBECA8C0|Health and boosts||Driip Vape|
+71368DCF|Health and boosts||Energy Bar|
+083E46A4|Health and boosts||Explosives Pack|Refills grenades and sticky bombs.
+D2801C3F|Health and boosts||First Aid Kit|
+9323DAC4|Health and boosts||Hors d'Oeuvres|
+A1DE5A95|Health and boosts||Joint|
+2C9435B6|Health and boosts||Macizo Cigar|
+98C9086D|Health and boosts||Pet Snacks x10|
+38586BE1|Health and boosts||Pure Manifestick|
+5D2BDB2E|Health and boosts||Trauma Kit|
+A6D437AF|Health and boosts||Veterinary Pills|
+06210773|Health and boosts||Vitality Manifestick|
+2D06662E|Health and boosts||Zombix|
+00829E1B|Tools and lures||Advanced Jammer|
+291F11D3|Tools and lures||Bolt Cutters|
+AD4C3FAF|Tools and lures||Cable Tie|
+4FFA2A05|Tools and lures||Candy Cane Lure|Large Freshwater · Attracts large freshwater fish species.
+4585125A|Tools and lures||Cut-Off Tool|
+8642D967|Tools and lures||Dye Pack Jammer|
+DDFAAE18|Tools and lures||Flash Drive|
+80718941|Tools and lures||Key Cloner|
+145128D1|Tools and lures||Large Saltwater Lure|Large Saltwater · Attracts large saltwater fish species.
+54E65FBA|Tools and lures||Lockpick|
+D6BB7C59|Tools and lures||Medium Freshwater Lure|Medium Freshwater · Attracts medium freshwater fish species.
+7ADE4A3F|Tools and lures||Medium Saltwater Lure|Medium Saltwater · Attracts medium saltwater fish species.
+02874CE7|Tools and lures||Parachute|
+2DEC0628|Tools and lures||Plate Changer|
+CBBC1170|Tools and lures||Police Scanner|
+7F0AF9FE|Tools and lures||Prybar|
+A15E194B|Tools and lures||Relay Box|
+C7B2D735|Tools and lures||Screwdriver|
+B1A3C751|Tools and lures||Slim Jim|
+FDFF976A|Tools and lures||Small Freshwater Lure|Small Freshwater · Attracts small freshwater fish species.
+0FD29421|Tools and lures||Small Saltwater Lure|Small Saltwater · Attracts small saltwater fish species.
+EE916660|Tools and lures||Snap Gun|
+311B5B76|Tools and lures||Tracker Jammer|
+1447376B|Contraband and cash||Acid|
+AFE9DBAA|Contraband and cash||Acid Baggie|
+B86E6A13|Contraband and cash||Anabolics|
+0C464432|Contraband and cash||Bag of Cash|
+1E04E7AF|Contraband and cash||Bag of Cash #2|
+B09043FB|Contraband and cash||Cannabis Vape Oil|
+CD1039BD|Contraband and cash||Cash|
+700874C8|Contraband and cash||Cash Cassette|
+661B9048|Contraband and cash||Cash Stacks|
+E60D02F5|Contraband and cash||Cocaine|
+446B2FFD|Contraband and cash||Crystal|
+ED5FEE9F|Contraband and cash||Ecstasy|
+B6FB86ED|Contraband and cash||Gold|
+C4068DE5|Contraband and cash||Half Brick Cocaine|
+0E75D177|Contraband and cash||Marked Bills|
+20B875FC|Contraband and cash||Marked Bills #2|
+38AA25DF|Contraband and cash||Marked Bills #3|
+4D394EFD|Contraband and cash||Marked Bills #4|
+FAEF2A6A|Contraband and cash||Marked Bills #5|
+F7E34C21|Contraband and cash||Molly|
+8F9D8CFA|Contraband and cash||Pills|
+2344AD8C|Contraband and cash||Purple Drank|
+F60E30DB|Contraband and cash||Rare Cuban Champagne|
+849EFA14|Contraband and cash||Shrooms|
+D298FD10|Contraband and cash||Skimmed Brick of Cocaine|
+BEFB879F|Contraband and cash||Weed|
+81A7F37E|Hunting|Adult Green Iguana|Adult Green Iguana (Good)|
+194E64E7|Hunting|Adult Green Iguana|Adult Green Iguana (Pristine)|
+4CF15671|Hunting|Adult Green Iguana|Adult Green Iguana (Ruined)|
+3CEDDEA6|Hunting|Albino American Alligator|Albino American Alligator (Good)|
+9F42798C|Hunting|Albino American Alligator|Albino American Alligator (Pristine)|
+43CE09B9|Hunting|Albino American Alligator|Albino American Alligator (Ruined)|
+F1F04A01|Hunting|Albino Spectacled Caiman|Albino Spectacled Caiman (Good)|
+69905AD4|Hunting|Albino Spectacled Caiman|Albino Spectacled Caiman (Pristine)|
+0E5AADEA|Hunting|Albino Spectacled Caiman|Albino Spectacled Caiman (Ruined)|
+409C1922|Hunting|Alpine Goat|Alpine Goat (Good)|
+3F883751|Hunting|Alpine Goat|Alpine Goat (Pristine)|
+155AC00A|Hunting|Alpine Goat|Alpine Goat (Ruined)|
+0B8DA305|Hunting|American Alligator|American Alligator (Good)|
+55C863FF|Hunting|American Alligator|American Alligator (Good) #2|
+AAB1BE19|Hunting|American Alligator|American Alligator (Good) #3|
+973BB452|Hunting|American Alligator|American Alligator (Pristine)|
+99AB5804|Hunting|American Alligator|American Alligator (Pristine) #2|
+B0F31710|Hunting|American Alligator|American Alligator (Pristine) #3|
+170A6B37|Hunting|American Alligator|American Alligator (Ruined)|
+B1B75288|Hunting|American Alligator|American Alligator (Ruined) #2|
+CACDDF21|Hunting|American Alligator|American Alligator (Ruined) #3|
+55523EFA|Hunting|American Anhinga|American Anhinga (Good)|
+22A332E8|Hunting|American Anhinga|American Anhinga (Pristine)|
+44D644F7|Hunting|American Anhinga|American Anhinga (Ruined)|
+E2FBD684|Hunting|American Barn Owl|American Barn Owl (Good)|
+BE5DA2F3|Hunting|American Barn Owl|American Barn Owl (Pristine)|
+B4CA3694|Hunting|American Barn Owl|American Barn Owl (Ruined)|
+ACE9D76B|Hunting|American Black Bear|American Black Bear (Good)|
+D4167008|Hunting|American Black Bear|American Black Bear (Pristine)|
+E5C25B99|Hunting|American Black Bear|American Black Bear (Ruined)|
+8B6A7396|Hunting|American Bullfrog|American Bullfrog (Good)|
+F03A6A83|Hunting|American Bullfrog|American Bullfrog (Pristine)|
+A837906C|Hunting|American Bullfrog|American Bullfrog (Ruined)|
+05AC10CC|Hunting|American Crocodile|American Crocodile (Good)|
+0F5AACBA|Hunting|American Crocodile|American Crocodile (Good) #2|
+ECCF608E|Hunting|American Crocodile|American Crocodile (Good) #3|
+62A1F350|Hunting|American Crocodile|American Crocodile (Pristine)|
+9BB5491A|Hunting|American Crocodile|American Crocodile (Pristine) #2|
+B1CFEBDC|Hunting|American Crocodile|American Crocodile (Pristine) #3|
+3636BA1F|Hunting|American Crocodile|American Crocodile (Ruined)|
+A41DE6B6|Hunting|American Crocodile|American Crocodile (Ruined) #2|
+BE139BDD|Hunting|American Crocodile|American Crocodile (Ruined) #3|
+97AC3C84|Hunting|American Crow|American Crow (Good)|
+764CF8E2|Hunting|American Crow|American Crow (Pristine)|
+423263A8|Hunting|American Crow|American Crow (Ruined)|
+95433E38|Hunting|American Flamingo|American Flamingo (Good)|
+7871EA55|Hunting|American Flamingo|American Flamingo (Pristine)|
+55D584CA|Hunting|American Flamingo|American Flamingo (Ruined)|
+1B8C4EA3|Hunting|American Foxhound|American Foxhound (Good)|
+2AFB156F|Hunting|American Foxhound|American Foxhound (Good) #2|
+8FEF410D|Hunting|American Foxhound|American Foxhound (Pristine)|
+B7CBDFB3|Hunting|American Foxhound|American Foxhound (Pristine) #2|
+1D2F72DF|Hunting|American Foxhound|American Foxhound (Ruined)|
+652F69B0|Hunting|American Foxhound|American Foxhound (Ruined) #2|
+36FDBB99|Hunting|American Goldfinch|American Goldfinch (Good)|
+28658BC8|Hunting|American Goldfinch|American Goldfinch (Pristine)|
+2BC2BFF7|Hunting|American Goldfinch|American Goldfinch (Ruined)|
+2D626A88|Hunting|American Herring Gull|American Herring Gull (Good)|
+EF58E7E7|Hunting|American Herring Gull|American Herring Gull (Pristine)|
+B55414FF|Hunting|American Herring Gull|American Herring Gull (Ruined)|
+5532AFEB|Hunting|American Pit Bull Terrier|American Pit Bull Terrier (Good)|
+68E71B6C|Hunting|American Pit Bull Terrier|American Pit Bull Terrier (Good) #2|
+EE693950|Hunting|American Pit Bull Terrier|American Pit Bull Terrier (Good) #3|
+1E86503A|Hunting|American Pit Bull Terrier|American Pit Bull Terrier (Pristine)|
+5B06B030|Hunting|American Pit Bull Terrier|American Pit Bull Terrier (Pristine) #2|
+904EBC47|Hunting|American Pit Bull Terrier|American Pit Bull Terrier (Pristine) #3|
+6F63DC66|Hunting|American Pit Bull Terrier|American Pit Bull Terrier (Ruined)|
+85824F04|Hunting|American Pit Bull Terrier|American Pit Bull Terrier (Ruined) #2|
+AB087744|Hunting|American Pit Bull Terrier|American Pit Bull Terrier (Ruined) #3|
+34B38765|Hunting|American Red Fox|American Red Fox (Good)|
+72B10959|Hunting|American Red Fox|American Red Fox (Pristine)|
+E1A80411|Hunting|American Red Fox|American Red Fox (Ruined)|
+98CEA404|Hunting|American Robin|American Robin (Good)|
+A26E7678|Hunting|American Robin|American Robin (Pristine)|
+4E31EDD4|Hunting|American Robin|American Robin (Ruined)|
+6570E475|Hunting|American White Ibis|American White Ibis (Good)|
+2AFEEEEE|Hunting|American White Ibis|American White Ibis (Pristine)|
+A957C528|Hunting|American White Ibis|American White Ibis (Ruined)|
+DCB581D4|Hunting|American Yorkshire Pig|American Yorkshire Pig (Good)|
+6DE3A27A|Hunting|American Yorkshire Pig|American Yorkshire Pig (Pristine)|
+ABA9EB13|Hunting|American Yorkshire Pig|American Yorkshire Pig (Ruined)|
+74CF0165|Hunting|Australian Shepherd|Australian Shepherd (Good)|
+2FE48455|Hunting|Australian Shepherd|Australian Shepherd (Pristine)|
+DFAAD4C9|Hunting|Australian Shepherd|Australian Shepherd (Ruined)|
+DC7FC2CD|Hunting|Bald Eagle|Bald Eagle (Good)|
+350326C7|Hunting|Bald Eagle|Bald Eagle (Pristine)|
+B01B907F|Hunting|Bald Eagle|Bald Eagle (Ruined)|
+C3AF40A5|Hunting|Beaded Collar Bengal Tiger|Beaded Collar Bengal Tiger (Good)|
+A47D816F|Hunting|Beaded Collar Bengal Tiger|Beaded Collar Bengal Tiger (Pristine)|
+C5B6ECB1|Hunting|Beaded Collar Bengal Tiger|Beaded Collar Bengal Tiger (Ruined)|
+ED78A12F|Hunting|Beaded Collar Black Panther|Beaded Collar Black Panther (Good)|
+08983124|Hunting|Beaded Collar Black Panther|Beaded Collar Black Panther (Pristine)|
+96B97330|Hunting|Beaded Collar Black Panther|Beaded Collar Black Panther (Ruined)|
+29C074BB|Hunting|Belgian Malinois|Belgian Malinois (Good)|
+2BAD2CC9|Hunting|Belgian Malinois|Belgian Malinois (Good) #2|
+2C89127D|Hunting|Belgian Malinois|Belgian Malinois (Pristine)|
+4320094F|Hunting|Belgian Malinois|Belgian Malinois (Pristine) #2|
+8E1E1C2D|Hunting|Belgian Malinois|Belgian Malinois (Ruined)|
+DAE99C3F|Hunting|Belgian Malinois|Belgian Malinois (Ruined) #2|
+2AF4334B|Hunting|Bengal Tiger|Bengal Tiger (Good)|
+EF8EBD56|Hunting|Bengal Tiger|Bengal Tiger (Good) #2|
+9CE9DD1D|Hunting|Bengal Tiger|Bengal Tiger (Pristine)|
+E7FC0CBD|Hunting|Bengal Tiger|Bengal Tiger (Pristine) #2|
+4D934CAF|Hunting|Bengal Tiger|Bengal Tiger (Ruined)|
+9D4E2B90|Hunting|Bengal Tiger|Bengal Tiger (Ruined) #2|
+192C2905|Hunting|Big Brown Bat|Big Brown Bat (Good)|
+C04647F5|Hunting|Big Brown Bat|Big Brown Bat (Pristine)|
+CE64E4B6|Hunting|Big Brown Bat|Big Brown Bat (Ruined)|
+1119AA3E|Hunting|Black Fox|Black Fox (Good)|
+FC645AA7|Hunting|Black Fox|Black Fox (Good) #2|
+4209CE1C|Hunting|Black Fox|Black Fox (Pristine)|
+7118259E|Hunting|Black Fox|Black Fox (Pristine) #2|
+67D09003|Hunting|Black Fox|Black Fox (Ruined)|
+D49B9558|Hunting|Black Fox|Black Fox (Ruined) #2|
+585AA4CF|Hunting|Black Vulture|Black Vulture (Good)|
+ADF906EF|Hunting|Black Vulture|Black Vulture (Pristine)|
+DF2D4410|Hunting|Black Vulture|Black Vulture (Ruined)|
+068D92FA|Hunting|Blue and Yellow Macaw|Blue and Yellow Macaw (Good)|
+FE1F9989|Hunting|Blue and Yellow Macaw|Blue and Yellow Macaw (Pristine)|
+06E81878|Hunting|Blue and Yellow Macaw|Blue and Yellow Macaw (Ruined)|
+0BF1E8BC|Hunting|Blue Axanthic Iguana|Blue Axanthic Iguana (Good)|
+586A4968|Hunting|Blue Axanthic Iguana|Blue Axanthic Iguana (Pristine)|
+FDDE42DF|Hunting|Blue Axanthic Iguana|Blue Axanthic Iguana (Ruined)|
+5E67DC81|Hunting|Blue Jay|Blue Jay (Good)|
+1CF19F44|Hunting|Blue Jay|Blue Jay (Pristine)|
+51F3BDA4|Hunting|Blue Jay|Blue Jay (Ruined)|
+D02EDAF8|Hunting|Blue Land Crab|Blue Land Crab (Good)|
+25079DDC|Hunting|Blue Land Crab|Blue Land Crab (Pristine)|
+DC30A5F4|Hunting|Blue Land Crab|Blue Land Crab (Ruined)|
+04C1338A|Hunting|Border Collie|Border Collie (Good)|
+20DA7282|Hunting|Border Collie|Border Collie (Good) #2|
+720FB53E|Hunting|Border Collie|Border Collie (Good) #3|
+407C3682|Hunting|Border Collie|Border Collie (Pristine)|
+6F05652C|Hunting|Border Collie|Border Collie (Pristine) #2|
+C9555558|Hunting|Border Collie|Border Collie (Pristine) #3|
+0C7CDBFF|Hunting|Border Collie|Border Collie (Ruined)|
+864D26A7|Hunting|Border Collie|Border Collie (Ruined) #2|
+A6D5A02A|Hunting|Border Collie|Border Collie (Ruined) #3|
+CBABAA56|Hunting|Box Turtle|Box Turtle (Good)|
+50031AF3|Hunting|Box Turtle|Box Turtle (Pristine)|
+E9C6E55F|Hunting|Box Turtle|Box Turtle (Ruined)|
+02DDD71D|Hunting|Boxer|Boxer (Good)|
+41F753A0|Hunting|Boxer|Boxer (Good) #2|
+C133AD03|Hunting|Boxer|Boxer (Good) #3|
+6BFD5138|Hunting|Boxer|Boxer (Pristine)|
+7AD79BBB|Hunting|Boxer|Boxer (Pristine) #2|
+DAD63783|Hunting|Boxer|Boxer (Pristine) #3|
+5CBBCE75|Hunting|Boxer|Boxer (Ruined)|
+92507446|Hunting|Boxer|Boxer (Ruined) #2|
+D604D4DC|Hunting|Boxer|Boxer (Ruined) #3|
+55A6A0C5|Hunting|Brown Rat|Brown Rat (Good)|
+CE1DCA8B|Hunting|Brown Rat|Brown Rat (Pristine)|
+75DDABAA|Hunting|Brown Rat|Brown Rat (Ruined)|
+ADC37EFA|Hunting|Burmese Python|Burmese Python (Good)|
+653AE39A|Hunting|Burmese Python|Burmese Python (Pristine)|
+6B480746|Hunting|Burmese Python|Burmese Python (Ruined)|
+15DBAE83|Hunting|Canada Goose|Canada Goose (Good)|
+A73CBBBA|Hunting|Canada Goose|Canada Goose (Pristine)|
+EFD975EF|Hunting|Canada Goose|Canada Goose (Ruined)|
+8E31FB26|Hunting|Cane Toad|Cane Toad (Good)|
+39FC3289|Hunting|Cane Toad|Cane Toad (Pristine)|
+68075DD6|Hunting|Cane Toad|Cane Toad (Ruined)|
+8A697AFC|Hunting|Capuchin|Capuchin (Good)|
+A2728436|Hunting|Capuchin|Capuchin (Pristine)|
+BF02531A|Hunting|Capuchin|Capuchin (Ruined)|
+633A8736|Hunting|Carolina Chickadee|Carolina Chickadee (Good)|
+1AD93AFA|Hunting|Carolina Chickadee|Carolina Chickadee (Pristine)|
+0261E1F8|Hunting|Carolina Chickadee|Carolina Chickadee (Ruined)|
+FFF411F2|Hunting|Caspian Tern|Caspian Tern (Good)|
+B61721D0|Hunting|Caspian Tern|Caspian Tern (Pristine)|
+30467D03|Hunting|Caspian Tern|Caspian Tern (Ruined)|
+77F1007C|Hunting|Cat|Cat (Good)|
+21F0A646|Hunting|Cat|Cat (Pristine)|
+B621215D|Hunting|Cat|Cat (Ruined)|
+AF6A2C20|Hunting|Catahoula Cur|Catahoula Cur (Good)|
+BE577588|Hunting|Catahoula Cur|Catahoula Cur (Good) #2|
+E9ECF970|Hunting|Catahoula Cur|Catahoula Cur (Good) #3|
+31113C63|Hunting|Catahoula Cur|Catahoula Cur (Pristine)|
+6D3F6AF0|Hunting|Catahoula Cur|Catahoula Cur (Pristine) #2|
+85D74F76|Hunting|Catahoula Cur|Catahoula Cur (Pristine) #3|
+2DAE788B|Hunting|Catahoula Cur|Catahoula Cur (Ruined)|
+8A9DB53B|Hunting|Catahoula Cur|Catahoula Cur (Ruined) #2|
+8D7684DF|Hunting|Catahoula Cur|Catahoula Cur (Ruined) #3|
+3B4DC843|Hunting|Chihuahua|Chihuahua (Good)|
+68FBE30D|Hunting|Chihuahua|Chihuahua (Good) #2|
+6E3110A7|Hunting|Chihuahua|Chihuahua (Good) #3|
+50E8A28E|Hunting|Chihuahua|Chihuahua (Pristine)|
+72E844BD|Hunting|Chihuahua|Chihuahua (Pristine) #2|
+F23E0726|Hunting|Chihuahua|Chihuahua (Pristine) #3|
+4B96D127|Hunting|Chihuahua|Chihuahua (Ruined)|
+9225655B|Hunting|Chihuahua|Chihuahua (Ruined) #2|
+9BF3BF62|Hunting|Chihuahua|Chihuahua (Ruined) #3|
+26298ADD|Hunting|Chimpanzee|Chimpanzee (Good)|
+5AE98B10|Hunting|Chimpanzee|Chimpanzee (Pristine)|
+F5AE1730|Hunting|Chimpanzee|Chimpanzee (Ruined)|
+CC630FC9|Hunting|Common Loon|Common Loon (Good)|
+C4BE6CF4|Hunting|Common Loon|Common Loon (Pristine)|
+C9D13123|Hunting|Common Loon|Common Loon (Ruined)|
+8804EF7C|Hunting|Corn Snake|Corn Snake (Good)|
+41E9A07C|Hunting|Corn Snake|Corn Snake (Pristine)|
+553F2157|Hunting|Corn Snake|Corn Snake (Ruined)|
+01FD3213|Hunting|Crested Caracara|Crested Caracara (Good)|
+80A1F7AB|Hunting|Crested Caracara|Crested Caracara (Pristine)|
+E0165BCF|Hunting|Crested Caracara|Crested Caracara (Ruined)|
+8ADF2F0A|Hunting|Cubalaya Hen|Cubalaya Hen (Good)|
+02E6BAF7|Hunting|Cubalaya Hen|Cubalaya Hen (Pristine)|
+A90B7EAD|Hunting|Cubalaya Hen|Cubalaya Hen (Ruined)|
+4A9BE3B1|Hunting|Cubalaya Rooster|Cubalaya Rooster (Good)|
+DA053CD0|Hunting|Cubalaya Rooster|Cubalaya Rooster (Pristine)|
+D4653183|Hunting|Cubalaya Rooster|Cubalaya Rooster (Ruined)|
+A7DDC4CC|Hunting|Diamond Collar Bengal Tiger|Diamond Collar Bengal Tiger (Good)|
+2EC408AF|Hunting|Diamond Collar Bengal Tiger|Diamond Collar Bengal Tiger (Pristine)|
+0C989A10|Hunting|Diamond Collar Bengal Tiger|Diamond Collar Bengal Tiger (Ruined)|
+0B08A79E|Hunting|Doberman Pinscher|Doberman Pinscher (Good)|
+189FAB15|Hunting|Doberman Pinscher|Doberman Pinscher (Good) #2|
+7727497A|Hunting|Doberman Pinscher|Doberman Pinscher (Pristine)|
+F21D047A|Hunting|Doberman Pinscher|Doberman Pinscher (Pristine) #2|
+1BE78FB6|Hunting|Doberman Pinscher|Doberman Pinscher (Ruined)|
+3D4B7106|Hunting|Doberman Pinscher|Doberman Pinscher (Ruined) #2|
+EC7AEFC9|Hunting|Domestic Cat|Domestic Cat (Good)|
+D155B507|Hunting|Domestic Cat|Domestic Cat (Pristine)|
+9E667E8F|Hunting|Domestic Cat|Domestic Cat (Ruined)|
+E161592E|Hunting|Double-Crested Cormorant|Double-Crested Cormorant (Good)|
+85C60446|Hunting|Double-Crested Cormorant|Double-Crested Cormorant (Pristine)|
+9951AB32|Hunting|Double-Crested Cormorant|Double-Crested Cormorant (Ruined)|
+5A26D323|Hunting|Eastern Brown Pelican|Eastern Brown Pelican (Good)|
+34FAF06A|Hunting|Eastern Brown Pelican|Eastern Brown Pelican (Pristine)|
+9ACDBE7C|Hunting|Eastern Brown Pelican|Eastern Brown Pelican (Ruined)|
+57E72B27|Hunting|Eastern Coral Snake|Eastern Coral Snake (Good)|
+8BF0E6D7|Hunting|Eastern Coral Snake|Eastern Coral Snake (Pristine)|
+7E5D3074|Hunting|Eastern Coral Snake|Eastern Coral Snake (Ruined)|
+CF9F134D|Hunting|Eastern Cottontail Rabbit|Eastern Cottontail Rabbit (Good)|
+7371EDB4|Hunting|Eastern Cottontail Rabbit|Eastern Cottontail Rabbit (Pristine)|
+6448B886|Hunting|Eastern Cottontail Rabbit|Eastern Cottontail Rabbit (Ruined)|
+C94920D1|Hunting|Eastern Diamondback Rattlesnake|Eastern Diamondback Rattlesnake (Good)|
+447E8C62|Hunting|Eastern Diamondback Rattlesnake|Eastern Diamondback Rattlesnake (Pristine)|
+ED9061E1|Hunting|Eastern Diamondback Rattlesnake|Eastern Diamondback Rattlesnake (Ruined)|
+781B6DD0|Hunting|Eastern Gray Squirrel|Eastern Gray Squirrel (Good)|
+4E24C179|Hunting|Eastern Gray Squirrel|Eastern Gray Squirrel (Pristine)|
+4ECEFD22|Hunting|Eastern Gray Squirrel|Eastern Gray Squirrel (Ruined)|
+4BE72C62|Hunting|Eastern Great Horned Owl|Eastern Great Horned Owl (Good)|
+3E7F3ABD|Hunting|Eastern Great Horned Owl|Eastern Great Horned Owl (Pristine)|
+DC4BCC11|Hunting|Eastern Great Horned Owl|Eastern Great Horned Owl (Ruined)|
+18CADCFB|Hunting|Eastern Spotted Skunk|Eastern Spotted Skunk (Good)|
+0B4AD810|Hunting|Eastern Spotted Skunk|Eastern Spotted Skunk (Pristine)|
+AF6CD6D2|Hunting|Eastern Spotted Skunk|Eastern Spotted Skunk (Ruined)|
+2B73B3DF|Hunting|French Bulldog|French Bulldog (Good)|
+96B588F1|Hunting|French Bulldog|French Bulldog (Good) #2|
+D9A47FF3|Hunting|French Bulldog|French Bulldog (Good) #3|
+3F43A35B|Hunting|French Bulldog|French Bulldog (Pristine)|
+7687160B|Hunting|French Bulldog|French Bulldog (Pristine) #2|
+8FA8084C|Hunting|French Bulldog|French Bulldog (Pristine) #3|
+902B57EA|Hunting|French Bulldog|French Bulldog (Ruined)|
+B85F6772|Hunting|French Bulldog|French Bulldog (Ruined) #2|
+D8577304|Hunting|French Bulldog|French Bulldog (Ruined) #3|
+13A5F2D0|Hunting|Gary the Alligator|Gary the Alligator (Good)|
+3006E604|Hunting|Gary the Alligator|Gary the Alligator (Pristine)|
+94266F62|Hunting|Gary the Alligator|Gary the Alligator (Ruined)|
+7A11B40F|Hunting|German Shepherd|German Shepherd (Good)|
+DB9A03CF|Hunting|German Shepherd|German Shepherd (Good) #2|
+FE8096A3|Hunting|German Shepherd|German Shepherd (Good) #3|
+80B8C5E3|Hunting|German Shepherd|German Shepherd (Pristine)|
+924216D1|Hunting|German Shepherd|German Shepherd (Pristine) #2|
+96BBE0E9|Hunting|German Shepherd|German Shepherd (Pristine) #3|
+2E965BB4|Hunting|German Shepherd|German Shepherd (Ruined)|
+33B07E17|Hunting|German Shepherd|German Shepherd (Ruined) #2|
+8A517244|Hunting|German Shepherd|German Shepherd (Ruined) #3|
+69696860|Hunting|Gloriana Dog|Gloriana Dog (Good)|
+853CFD5E|Hunting|Gloriana Dog|Gloriana Dog (Good) #2|
+A85DBE6E|Hunting|Gloriana Dog|Gloriana Dog (Good) #3|
+AC88A4E4|Hunting|Gloriana Dog|Gloriana Dog (Good) #4|
+324FF6AB|Hunting|Gloriana Dog|Gloriana Dog (Pristine)|
+3290AAD8|Hunting|Gloriana Dog|Gloriana Dog (Pristine) #2|
+4581640F|Hunting|Gloriana Dog|Gloriana Dog (Pristine) #3|
+6332B9ED|Hunting|Gloriana Dog|Gloriana Dog (Pristine) #4|
+0E9E176F|Hunting|Gloriana Dog|Gloriana Dog (Ruined)|
+50ED12B5|Hunting|Gloriana Dog|Gloriana Dog (Ruined) #2|
+B0262734|Hunting|Gloriana Dog|Gloriana Dog (Ruined) #3|
+D24AE398|Hunting|Gloriana Dog|Gloriana Dog (Ruined) #4|
+208149F1|Hunting|Gloriana Opossum|Gloriana Opossum (Good)|
+473878BB|Hunting|Gloriana Opossum|Gloriana Opossum (Pristine)|
+E55F43BF|Hunting|Gloriana Opossum|Gloriana Opossum (Ruined)|
+7BCB2FAF|Hunting|Glossy Ibis|Glossy Ibis (Good)|
+40D72F47|Hunting|Glossy Ibis|Glossy Ibis (Pristine)|
+0FF0AD43|Hunting|Glossy Ibis|Glossy Ibis (Ruined)|
+766EF169|Hunting|Golden Eagle|Golden Eagle (Good)|
+78072F69|Hunting|Golden Eagle|Golden Eagle (Pristine)|
+CC3124FA|Hunting|Golden Eagle|Golden Eagle (Ruined)|
+8F67F7ED|Hunting|Golden Fox|Golden Fox (Good)|
+21DC283C|Hunting|Golden Fox|Golden Fox (Pristine)|
+ACC8672D|Hunting|Golden Fox|Golden Fox (Ruined)|
+3E8FD52A|Hunting|Golf Course Alligator|Golf Course Alligator (Good)|
+FB0A3C1E|Hunting|Golf Course Alligator|Golf Course Alligator (Pristine)|
+F8A4C121|Hunting|Golf Course Alligator|Golf Course Alligator (Ruined)|
+FA11EE60|Hunting|Gopher Tortoise|Gopher Tortoise (Good)|
+451D01CA|Hunting|Gopher Tortoise|Gopher Tortoise (Pristine)|
+45767AE1|Hunting|Gopher Tortoise|Gopher Tortoise (Ruined)|
+EEEFBE1E|Hunting|Gray Fox|Gray Fox (Good)|
+D94724EB|Hunting|Gray Fox|Gray Fox (Pristine)|
+356B09E0|Hunting|Gray Fox|Gray Fox (Ruined)|
+D812B88A|Hunting|Great Blue Heron|Great Blue Heron (Good)|
+C752E146|Hunting|Great Blue Heron|Great Blue Heron (Pristine)|
+DDA6E1B0|Hunting|Great Blue Heron|Great Blue Heron (Ruined)|
+9574487E|Hunting|Great Egret|Great Egret (Good)|
+C4780311|Hunting|Great Egret|Great Egret (Pristine)|
+FDAE0DC6|Hunting|Great Egret|Great Egret (Ruined)|
+55427BA0|Hunting|Green Tree Frog|Green Tree Frog (Good)|
+32BADAB2|Hunting|Green Tree Frog|Green Tree Frog (Pristine)|
+299674A5|Hunting|Green Tree Frog|Green Tree Frog (Ruined)|
+11D67023|Hunting|Gulf Coast Box Turtle|Gulf Coast Box Turtle (Good)|
+940697DD|Hunting|Gulf Coast Box Turtle|Gulf Coast Box Turtle (Pristine)|
+8C2A4BB4|Hunting|Gulf Coast Box Turtle|Gulf Coast Box Turtle (Ruined)|
+61A71CC2|Hunting|Gulf Coast Sheep|Gulf Coast Sheep (Good)|
+B6976C1C|Hunting|Gulf Coast Sheep|Gulf Coast Sheep (Pristine)|
+C8CF3F42|Hunting|Gulf Coast Sheep|Gulf Coast Sheep (Ruined)|
+842C527B|Hunting|Holstein Bull|Holstein Bull (Good)|
+FFF47D7F|Hunting|Holstein Bull|Holstein Bull (Pristine)|
+331F9D34|Hunting|Holstein Bull|Holstein Bull (Ruined)|
+0EF97238|Hunting|Holstein Heifer|Holstein Heifer (Good)|
+6BA3323F|Hunting|Holstein Heifer|Holstein Heifer (Pristine)|
+DD11FC12|Hunting|Holstein Heifer|Holstein Heifer (Ruined)|
+917C77FE|Hunting|Horse|Horse (Good)|
+53601DC7|Hunting|Horse|Horse (Pristine)|
+5704D61A|Hunting|Horse|Horse (Ruined)|
+A75C70B1|Hunting|House Mouse|House Mouse (Good)|
+0ACA4D56|Hunting|House Mouse|House Mouse (Pristine)|
+B16797A8|Hunting|House Mouse|House Mouse (Ruined)|
+2FC9AE32|Hunting|House Sparrow|House Sparrow (Good)|
+BAD81097|Hunting|House Sparrow|House Sparrow (Pristine)|
+22160BE6|Hunting|House Sparrow|House Sparrow (Ruined)|
+2D7B29B9|Hunting|Housefinch|Housefinch (Good)|
+4501F96E|Hunting|Housefinch|Housefinch (Pristine)|
+9CC0648C|Hunting|Housefinch|Housefinch (Ruined)|
+661CB1FD|Hunting|Indian Peacock|Indian Peacock (Good)|
+06F9797F|Hunting|Indian Peacock|Indian Peacock (Pristine)|
+C3763A79|Hunting|Indian Peacock|Indian Peacock (Ruined)|
+322B3CB7|Hunting|Jumbo the Alligator|Jumbo the Alligator (Good)|
+D3AD4CFA|Hunting|Jumbo the Alligator|Jumbo the Alligator (Pristine)|
+C40EF0B8|Hunting|Jumbo the Alligator|Jumbo the Alligator (Ruined)|
+F8095E97|Hunting|Juvenile Green Iguana|Juvenile Green Iguana (Good)|
+86669F41|Hunting|Juvenile Green Iguana|Juvenile Green Iguana (Pristine)|
+300CCFBA|Hunting|Juvenile Green Iguana|Juvenile Green Iguana (Ruined)|
+661D1D51|Hunting|Karkinos|Karkinos (Good)|
+DE7184AA|Hunting|Karkinos|Karkinos (Pristine)|
+ADECD2C7|Hunting|Karkinos|Karkinos (Ruined)|
+4748277B|Hunting|Killdeer|Killdeer (Good)|
+EDFD4107|Hunting|Killdeer|Killdeer (Pristine)|
+BDEEA936|Hunting|Killdeer|Killdeer (Ruined)|
+2AD2880A|Hunting|Labrador Retriever|Labrador Retriever (Good)|
+6B8EB45A|Hunting|Labrador Retriever|Labrador Retriever (Good) #2|
+F3BEB433|Hunting|Labrador Retriever|Labrador Retriever (Good) #3|
+F8B1F3A6|Hunting|Labrador Retriever|Labrador Retriever (Good) #4|
+07EB064D|Hunting|Labrador Retriever|Labrador Retriever (Pristine)|
+0F826992|Hunting|Labrador Retriever|Labrador Retriever (Pristine) #2|
+17730ABB|Hunting|Labrador Retriever|Labrador Retriever (Pristine) #3|
+E2B60959|Hunting|Labrador Retriever|Labrador Retriever (Pristine) #4|
+67CB02BD|Hunting|Labrador Retriever|Labrador Retriever (Ruined)|
+9D77F66B|Hunting|Labrador Retriever|Labrador Retriever (Ruined) #2|
+CA442FC2|Hunting|Labrador Retriever|Labrador Retriever (Ruined) #3|
+FDE5B051|Hunting|Labrador Retriever|Labrador Retriever (Ruined) #4|
+182B6CB2|Hunting|Laughing Gull|Laughing Gull (Good)|
+AE5686E6|Hunting|Laughing Gull|Laughing Gull (Pristine)|
+3246432E|Hunting|Laughing Gull|Laughing Gull (Ruined)|
+C4F0BE95|Hunting|Leghorn Hen|Leghorn Hen (Good)|
+31C5AFF4|Hunting|Leghorn Hen|Leghorn Hen (Pristine)|
+C4C0FF32|Hunting|Leghorn Hen|Leghorn Hen (Ruined)|
+51C9EE0C|Hunting|Leghorn Rooster|Leghorn Rooster (Good)|
+616D6B35|Hunting|Leghorn Rooster|Leghorn Rooster (Pristine)|
+53840943|Hunting|Leghorn Rooster|Leghorn Rooster (Ruined)|
+AFA24201|Hunting|Leonida Black Bobcat|Leonida Black Bobcat (Good)|
+BFE29971|Hunting|Leonida Black Bobcat|Leonida Black Bobcat (Pristine)|
+CC4B456C|Hunting|Leonida Black Bobcat|Leonida Black Bobcat (Ruined)|
+A570F661|Hunting|Leonida Black Panther|Leonida Black Panther (Good)|
+D44AFE72|Hunting|Leonida Black Panther|Leonida Black Panther (Pristine)|
+08093524|Hunting|Leonida Black Panther|Leonida Black Panther (Ruined)|
+096C6EE5|Hunting|Leonida Bobcat|Leonida Bobcat (Good)|
+1B818486|Hunting|Leonida Bobcat|Leonida Bobcat (Pristine)|
+8C4EEA8C|Hunting|Leonida Bobcat|Leonida Bobcat (Ruined)|
+79143356|Hunting|Leonida Cottonmouth|Leonida Cottonmouth (Good)|
+D66C9E94|Hunting|Leonida Cottonmouth|Leonida Cottonmouth (Pristine)|
+2CBAE24A|Hunting|Leonida Cottonmouth|Leonida Cottonmouth (Ruined)|
+87CDB8A7|Hunting|Leonida Kingsnake|Leonida Kingsnake (Good)|
+6314B21E|Hunting|Leonida Kingsnake|Leonida Kingsnake (Pristine)|
+83ED2A03|Hunting|Leonida Kingsnake|Leonida Kingsnake (Ruined)|
+038FB580|Hunting|Leonida Panther|Leonida Panther (Good)|
+3676B702|Hunting|Leonida Panther|Leonida Panther (Pristine)|
+6C304DEC|Hunting|Leonida Panther|Leonida Panther (Ruined)|
+7B39993C|Hunting|Leonida Stone Crab|Leonida Stone Crab (Good)|
+F1DE6477|Hunting|Leonida Stone Crab|Leonida Stone Crab (Pristine)|
+ACA3CBF9|Hunting|Leonida Stone Crab|Leonida Stone Crab (Ruined)|
+E4EC8C90|Hunting|Leonida Wild Hen|Leonida Wild Hen (Good)|
+4086E9C5|Hunting|Leonida Wild Hen|Leonida Wild Hen (Pristine)|
+7AE2B7E9|Hunting|Leonida Wild Hen|Leonida Wild Hen (Ruined)|
+5C4FCAA1|Hunting|Leonida Wild Tom|Leonida Wild Tom (Good)|
+A24D73CF|Hunting|Leonida Wild Tom|Leonida Wild Tom (Pristine)|
+4EF89DBF|Hunting|Leonida Wild Tom|Leonida Wild Tom (Ruined)|
+4665F945|Hunting|Leonida Wild White Tom|Leonida Wild White Tom (Good)|
+625543AF|Hunting|Leonida Wild White Tom|Leonida Wild White Tom (Pristine)|
+89DEA2DA|Hunting|Leonida Wild White Tom|Leonida Wild White Tom (Ruined)|
+5CDD86A0|Hunting|Magnificent Frigatebird|Magnificent Frigatebird (Good)|
+DDB1CFF3|Hunting|Magnificent Frigatebird|Magnificent Frigatebird (Pristine)|
+C2AC452D|Hunting|Magnificent Frigatebird|Magnificent Frigatebird (Ruined)|
+68EF7C9A|Hunting|Maltese|Maltese (Good)|
+A15F1C25|Hunting|Maltese|Maltese (Good) #2|
+3D448996|Hunting|Maltese|Maltese (Pristine)|
+4ADA1A8A|Hunting|Maltese|Maltese (Pristine) #2|
+F2014DF6|Hunting|Maltese|Maltese (Ruined)|
+F7DCAB3F|Hunting|Maltese|Maltese (Ruined) #2|
+7DA7F0B3|Hunting|Marsh Rabbit|Marsh Rabbit (Good)|
+33312427|Hunting|Marsh Rabbit|Marsh Rabbit (Pristine)|
+636FB5C4|Hunting|Marsh Rabbit|Marsh Rabbit (Ruined)|
+0159B8A4|Hunting|Monk Parakeet|Monk Parakeet (Good)|
+8A95548B|Hunting|Monk Parakeet|Monk Parakeet (Pristine)|
+6DB472B5|Hunting|Monk Parakeet|Monk Parakeet (Ruined)|
+3380BA6B|Hunting|Mosaic Mottled Duck|Mosaic Mottled Duck (Good)|
+5ED4FE5F|Hunting|Mosaic Mottled Duck|Mosaic Mottled Duck (Pristine)|
+DD76B36D|Hunting|Mosaic Mottled Duck|Mosaic Mottled Duck (Ruined)|
+B83DD765|Hunting|Mottled Duck|Mottled Duck (Good)|
+BD484D48|Hunting|Mottled Duck|Mottled Duck (Pristine)|
+49A1A0E6|Hunting|Mottled Duck|Mottled Duck (Ruined)|
+C9E2A79C|Hunting|Mutated Duck|Mutated Duck (Good)|
+CE5F3BCA|Hunting|Mutated Duck|Mutated Duck (Pristine)|
+D4618156|Hunting|Mutated Duck|Mutated Duck (Ruined)|
+269AF734|Hunting|Mutated Gull|Mutated Gull (Good)|
+809DC0E5|Hunting|Mutated Gull|Mutated Gull (Pristine)|
+CAD2D00F|Hunting|Mutated Gull|Mutated Gull (Ruined)|
+B3694F4D|Hunting|Mutated Pelican|Mutated Pelican (Good)|
+94B9F2AC|Hunting|Mutated Pelican|Mutated Pelican (Pristine)|
+CEFFD976|Hunting|Mutated Pelican|Mutated Pelican (Ruined)|
+D8128EE1|Hunting|New World Oriole|New World Oriole (Good)|
+7E4C38FB|Hunting|New World Oriole|New World Oriole (Pristine)|
+1DE2929D|Hunting|New World Oriole|New World Oriole (Ruined)|
+95006FC5|Hunting|Nile Monitor|Nile Monitor (Good)|
+63FA4B11|Hunting|Nile Monitor|Nile Monitor (Pristine)|
+D2BE1EEB|Hunting|Nile Monitor|Nile Monitor (Ruined)|
+65F4FC6E|Hunting|Nine-Banded Armadillo|Nine-Banded Armadillo (Good)|
+173F20C9|Hunting|Nine-Banded Armadillo|Nine-Banded Armadillo (Pristine)|
+D9F7FD32|Hunting|Nine-Banded Armadillo|Nine-Banded Armadillo (Ruined)|
+871A26E1|Hunting|North American River Otter|North American River Otter (Good)|
+72A41D15|Hunting|North American River Otter|North American River Otter (Pristine)|
+999B5F07|Hunting|North American River Otter|North American River Otter (Ruined)|
+F14B782D|Hunting|Northern Albino Raccoon|Northern Albino Raccoon (Good)|
+053BD42A|Hunting|Northern Albino Raccoon|Northern Albino Raccoon (Pristine)|
+4559B740|Hunting|Northern Albino Raccoon|Northern Albino Raccoon (Ruined)|
+E29743D5|Hunting|Northern Black Coyote|Northern Black Coyote (Good)|
+F73807F3|Hunting|Northern Black Coyote|Northern Black Coyote (Pristine)|
+11A568E2|Hunting|Northern Black Coyote|Northern Black Coyote (Ruined)|
+FC2E5E5B|Hunting|Northern Cardinal|Northern Cardinal (Good)|
+71890B93|Hunting|Northern Cardinal|Northern Cardinal (Pristine)|
+09820BF0|Hunting|Northern Cardinal|Northern Cardinal (Ruined)|
+4E1152EF|Hunting|Northern Coyote|Northern Coyote (Good)|
+E2356A5D|Hunting|Northern Coyote|Northern Coyote (Pristine)|
+DA7F42BF|Hunting|Northern Coyote|Northern Coyote (Ruined)|
+A8B5319E|Hunting|Northern Gannet|Northern Gannet (Good)|
+30368055|Hunting|Northern Gannet|Northern Gannet (Pristine)|
+84A54796|Hunting|Northern Gannet|Northern Gannet (Ruined)|
+29801686|Hunting|Northern Mockingbird|Northern Mockingbird (Good)|
+CBC692DC|Hunting|Northern Mockingbird|Northern Mockingbird (Pristine)|
+49E0CA79|Hunting|Northern Mockingbird|Northern Mockingbird (Ruined)|
+948803E3|Hunting|Northern Raccoon|Northern Raccoon (Good)|
+D20B64E9|Hunting|Northern Raccoon|Northern Raccoon (Pristine)|
+25A6422B|Hunting|Northern Raccoon|Northern Raccoon (Ruined)|
+E5AF5BBB|Hunting|Northern Silver Coyote|Northern Silver Coyote (Good)|
+92337282|Hunting|Northern Silver Coyote|Northern Silver Coyote (Pristine)|
+E744EEB5|Hunting|Northern Silver Coyote|Northern Silver Coyote (Ruined)|
+CC2DF1A9|Hunting|Nutria|Nutria (Good)|
+1464EC4F|Hunting|Nutria|Nutria (Pristine)|
+418358A9|Hunting|Nutria|Nutria (Ruined)|
+60AD292B|Hunting|Orchard Oriole|Orchard Oriole (Good)|
+9A54F91B|Hunting|Orchard Oriole|Orchard Oriole (Pristine)|
+F137D28A|Hunting|Orchard Oriole|Orchard Oriole (Ruined)|
+BA2CCAEA|Hunting|Pekin Duck|Pekin Duck (Good)|
+1FC67D87|Hunting|Pekin Duck|Pekin Duck (Pristine)|
+A0551A82|Hunting|Pekin Duck|Pekin Duck (Ruined)|
+675F954B|Hunting|Peregrine Falcon|Peregrine Falcon (Good)|
+FA7E463F|Hunting|Peregrine Falcon|Peregrine Falcon (Pristine)|
+349C6E7A|Hunting|Peregrine Falcon|Peregrine Falcon (Ruined)|
+230CD064|Hunting|Piebald Whitetail Buck|Piebald Whitetail Buck (Good)|
+AB8E7B8F|Hunting|Piebald Whitetail Buck|Piebald Whitetail Buck (Pristine)|
+4C317B63|Hunting|Piebald Whitetail Buck|Piebald Whitetail Buck (Ruined)|
+4A760078|Hunting|Polar Bear|Polar Bear (Good)|
+72F5A84C|Hunting|Polar Bear|Polar Bear (Pristine)|
+62A3DF50|Hunting|Polar Bear|Polar Bear (Ruined)|
+F1BB0EFA|Hunting|Purple Gallinule|Purple Gallinule (Good)|
+5F01EFD9|Hunting|Purple Gallinule|Purple Gallinule (Pristine)|
+C06D9504|Hunting|Purple Gallinule|Purple Gallinule (Ruined)|
+0C835E5A|Hunting|Red-Bellied Woodpecker|Red-Bellied Woodpecker (Good)|
+8B1C9C35|Hunting|Red-Bellied Woodpecker|Red-Bellied Woodpecker (Pristine)|
+B433A1D9|Hunting|Red-Bellied Woodpecker|Red-Bellied Woodpecker (Ruined)|
+5A160776|Hunting|Red-Cockaded Woodpecker|Red-Cockaded Woodpecker (Good)|
+1847FA5D|Hunting|Red-Cockaded Woodpecker|Red-Cockaded Woodpecker (Pristine)|
+6972EF55|Hunting|Red-Cockaded Woodpecker|Red-Cockaded Woodpecker (Ruined)|
+F60165B3|Hunting|Red-Crowned Parrot|Red-Crowned Parrot (Good)|
+91D15854|Hunting|Red-Crowned Parrot|Red-Crowned Parrot (Pristine)|
+B9F59561|Hunting|Red-Crowned Parrot|Red-Crowned Parrot (Ruined)|
+9D2E38C2|Hunting|Red-Shouldered Hawk|Red-Shouldered Hawk (Good)|
+AF6D5E0A|Hunting|Red-Shouldered Hawk|Red-Shouldered Hawk (Pristine)|
+3391AB1E|Hunting|Red-Shouldered Hawk|Red-Shouldered Hawk (Ruined)|
+32FFA2E0|Hunting|Red-Tailed Hawk|Red-Tailed Hawk (Good)|
+892958DF|Hunting|Red-Tailed Hawk|Red-Tailed Hawk (Pristine)|
+29B9E837|Hunting|Red-Tailed Hawk|Red-Tailed Hawk (Ruined)|
+ED979774|Hunting|Rhesus Macaque|Rhesus Macaque (Good)|
+D2924BE0|Hunting|Rhesus Macaque|Rhesus Macaque (Pristine)|
+79090918|Hunting|Rhesus Macaque|Rhesus Macaque (Ruined)|
+CB8CF0B7|Hunting|Rock Pigeon|Rock Pigeon (Good)|
+B4B52227|Hunting|Rock Pigeon|Rock Pigeon (Pristine)|
+C79EF18A|Hunting|Rock Pigeon|Rock Pigeon (Ruined)|
+0AA3D286|Hunting|Roseate Spoonbill|Roseate Spoonbill (Good)|
+1C890878|Hunting|Roseate Spoonbill|Roseate Spoonbill (Pristine)|
+00014CF8|Hunting|Roseate Spoonbill|Roseate Spoonbill (Ruined)|
+3CF0F699|Hunting|Rottweiler|Rottweiler (Good)|
+74F1C68C|Hunting|Rottweiler|Rottweiler (Good) #2|
+B04CD4A1|Hunting|Rottweiler|Rottweiler (Good) #3|
+3ECBFD63|Hunting|Rottweiler|Rottweiler (Pristine)|
+7F98D212|Hunting|Rottweiler|Rottweiler (Pristine) #2|
+BDD92939|Hunting|Rottweiler|Rottweiler (Pristine) #3|
+759183A7|Hunting|Rottweiler|Rottweiler (Ruined)|
+A9CC4B87|Hunting|Rottweiler|Rottweiler (Ruined) #2|
+BBED0C5A|Hunting|Rottweiler|Rottweiler (Ruined) #3|
+75FBC9D2|Hunting|Round-Tailed Muskrat|Round-Tailed Muskrat (Good)|
+B8B10B61|Hunting|Round-Tailed Muskrat|Round-Tailed Muskrat (Pristine)|
+64111107|Hunting|Round-Tailed Muskrat|Round-Tailed Muskrat (Ruined)|
+735AE34E|Hunting|Sanderling|Sanderling (Good)|
+79F28E31|Hunting|Sanderling|Sanderling (Pristine)|
+B9CC03AC|Hunting|Sanderling|Sanderling (Ruined)|
+8DF880FE|Hunting|Scarlett Macaw|Scarlett Macaw (Good)|
+EBBA5B70|Hunting|Scarlett Macaw|Scarlett Macaw (Pristine)|
+09DD4E2D|Hunting|Scarlett Macaw|Scarlett Macaw (Ruined)|
+F6CA20BE|Hunting|Scrub Jay|Scrub Jay (Good)|
+C302F3EB|Hunting|Scrub Jay|Scrub Jay (Pristine)|
+E22320A4|Hunting|Scrub Jay|Scrub Jay (Ruined)|
+F760A65E|Hunting|Snapping Turtle|Snapping Turtle (Good)|
+3A35A301|Hunting|Snapping Turtle|Snapping Turtle (Pristine)|
+DB22ABD2|Hunting|Snapping Turtle|Snapping Turtle (Ruined)|
+8A56500B|Hunting|Softshell Turtle|Softshell Turtle (Good)|
+D038A801|Hunting|Softshell Turtle|Softshell Turtle (Pristine)|
+32A8C832|Hunting|Softshell Turtle|Softshell Turtle (Ruined)|
+30942078|Hunting|Soot-Spotted Cottontail Rabbit|Soot-Spotted Cottontail Rabbit (Good)|
+6B60B454|Hunting|Soot-Spotted Cottontail Rabbit|Soot-Spotted Cottontail Rabbit (Pristine)|
+6023F867|Hunting|Soot-Spotted Cottontail Rabbit|Soot-Spotted Cottontail Rabbit (Ruined)|
+43A0E625|Hunting|Southern Leopard Frog|Southern Leopard Frog (Good)|
+5BE830A7|Hunting|Southern Leopard Frog|Southern Leopard Frog (Pristine)|
+8CEEF694|Hunting|Southern Leopard Frog|Southern Leopard Frog (Ruined)|
+DC993929|Hunting|Southern Toad|Southern Toad (Good)|
+E2BE53FD|Hunting|Southern Toad|Southern Toad (Pristine)|
+0CFC032F|Hunting|Southern Toad|Southern Toad (Ruined)|
+9D46DDCD|Hunting|Spectacled Caiman|Spectacled Caiman (Good)|
+B9545B53|Hunting|Spectacled Caiman|Spectacled Caiman (Pristine)|
+8E3E0B4D|Hunting|Spectacled Caiman|Spectacled Caiman (Ruined)|
+D34D66A4|Hunting|Spot-Breasted Oriole|Spot-Breasted Oriole (Good)|
+B24E671E|Hunting|Spot-Breasted Oriole|Spot-Breasted Oriole (Pristine)|
+88403760|Hunting|Spot-Breasted Oriole|Spot-Breasted Oriole (Ruined)|
+E79AAD68|Hunting|Spotted Sandpiper|Spotted Sandpiper (Good)|
+4F40563C|Hunting|Spotted Sandpiper|Spotted Sandpiper (Pristine)|
+955D982A|Hunting|Spotted Sandpiper|Spotted Sandpiper (Ruined)|
+AB6C1985|Hunting|Spotted Wild Boar|Spotted Wild Boar (Good)|
+80EA8646|Hunting|Spotted Wild Boar|Spotted Wild Boar (Pristine)|
+1B136009|Hunting|Spotted Wild Boar|Spotted Wild Boar (Ruined)|
+616C52C0|Hunting|Standard Poodle|Standard Poodle (Good)|
+63ACBA32|Hunting|Standard Poodle|Standard Poodle (Good) #2|
+20BA1C23|Hunting|Standard Poodle|Standard Poodle (Pristine)|
+6DFA96F9|Hunting|Standard Poodle|Standard Poodle (Pristine) #2|
+4DF57D36|Hunting|Standard Poodle|Standard Poodle (Ruined)|
+C5A32AAA|Hunting|Standard Poodle|Standard Poodle (Ruined) #2|
+4B0FC783|Hunting|Super Red Iguana|Super Red Iguana (Good)|
+08F159F4|Hunting|Super Red Iguana|Super Red Iguana (Pristine)|
+6392773C|Hunting|Super Red Iguana|Super Red Iguana (Ruined)|
+32B530C7|Hunting|Tricolored Heron|Tricolored Heron (Good)|
+BF3680C5|Hunting|Tricolored Heron|Tricolored Heron (Pristine)|
+C9204318|Hunting|Tricolored Heron|Tricolored Heron (Ruined)|
+F7BF525B|Hunting|Trumpeter Swan|Trumpeter Swan (Good)|
+0BD20141|Hunting|Trumpeter Swan|Trumpeter Swan (Pristine)|
+B4B6CB4A|Hunting|Trumpeter Swan|Trumpeter Swan (Ruined)|
+7F3C706F|Hunting|Turkey Vulture|Turkey Vulture (Good)|
+D66E5693|Hunting|Turkey Vulture|Turkey Vulture (Pristine)|
+30E48E8D|Hunting|Turkey Vulture|Turkey Vulture (Ruined)|
+440E0AD1|Hunting|Unique Alligator|Unique Alligator (Good)|
+2D531DAF|Hunting|Unique Alligator|Unique Alligator (Pristine)|
+069B06B6|Hunting|Unique Alligator|Unique Alligator (Ruined)|
+05F42C33|Hunting|Unique Bear|Unique Bear (Good)|
+5A01468D|Hunting|Unique Bear|Unique Bear (Pristine)|
+E96D377B|Hunting|Unique Bear|Unique Bear (Ruined)|
+6E0569A3|Hunting|Unique Boar|Unique Boar (Good)|
+B37B58CB|Hunting|Unique Boar|Unique Boar (Pristine)|
+DBD5E588|Hunting|Unique Boar|Unique Boar (Ruined)|
+2DAAD74E|Hunting|Unique Coyote|Unique Coyote (Good)|
+8136266C|Hunting|Unique Coyote|Unique Coyote (Pristine)|
+443A8E19|Hunting|Unique Coyote|Unique Coyote (Ruined)|
+842DAA30|Hunting|Unique Crocodile|Unique Crocodile (Good)|
+8F4972F5|Hunting|Unique Crocodile|Unique Crocodile (Pristine)|
+2A103E5E|Hunting|Unique Crocodile|Unique Crocodile (Ruined)|
+B7F0046F|Hunting|Unique Deer|Unique Deer (Good)|
+74E81F6B|Hunting|Unique Deer|Unique Deer (Pristine)|
+837E8BF1|Hunting|Unique Deer|Unique Deer (Ruined)|
+E5FC56D3|Hunting|Unique Fox|Unique Fox (Good)|
+B4C09BBE|Hunting|Unique Fox|Unique Fox (Pristine)|
+16561AB5|Hunting|Unique Fox|Unique Fox (Ruined)|
+C424E7DA|Hunting|Unique Panther|Unique Panther (Good)|
+997B218D|Hunting|Unique Panther|Unique Panther (Pristine)|
+6EA164AB|Hunting|Unique Panther|Unique Panther (Ruined)|
+3B65BA35|Hunting|Western Osprey|Western Osprey (Good)|
+A1CB619F|Hunting|Western Osprey|Western Osprey (Pristine)|
+24AEAAD1|Hunting|Western Osprey|Western Osprey (Ruined)|
+29F8A4B6|Hunting|White Pelican|White Pelican (Good)|
+36790A9F|Hunting|White Pelican|White Pelican (Pristine)|
+4D84504F|Hunting|White Pelican|White Pelican (Ruined)|
+3CA65183|Hunting|White River Otter|White River Otter (Good)|
+78A0F8D9|Hunting|White River Otter|White River Otter (Pristine)|
+478C29EF|Hunting|White River Otter|White River Otter (Ruined)|
+548A74A3|Hunting|Whitetail Buck|Whitetail Buck (Good)|
+1384C816|Hunting|Whitetail Buck|Whitetail Buck (Pristine)|
+EB66AEBD|Hunting|Whitetail Buck|Whitetail Buck (Ruined)|
+81CD863A|Hunting|Whitetail Doe|Whitetail Doe (Good)|
+8595D1DC|Hunting|Whitetail Doe|Whitetail Doe (Pristine)|
+BAB4BCEB|Hunting|Whitetail Doe|Whitetail Doe (Ruined)|
+C6265909|Hunting|Whooping Crane|Whooping Crane (Good)|
+6FFE8280|Hunting|Whooping Crane|Whooping Crane (Pristine)|
+FFF1C04B|Hunting|Whooping Crane|Whooping Crane (Ruined)|
+538E7429|Hunting|Wild Boar|Wild Boar (Good)|
+4C65DBE6|Hunting|Wild Boar|Wild Boar (Pristine)|
+13C07312|Hunting|Wild Boar|Wild Boar (Ruined)|
+28947E5F|Hunting|Wood Stork|Wood Stork (Good)|
+2C3B15A8|Hunting|Wood Stork|Wood Stork (Pristine)|
+894F4DDC|Hunting|Wood Stork|Wood Stork (Ruined)|
+2A282091|Hunting|Yellow-Crested Cockatoo|Yellow-Crested Cockatoo (Good)|
+8DF6CFBE|Hunting|Yellow-Crested Cockatoo|Yellow-Crested Cockatoo (Pristine)|
+B5C6814B|Hunting|Yellow-Crested Cockatoo|Yellow-Crested Cockatoo (Ruined)|
+745BED9C|Hunting|Yorkshire Terrier|Yorkshire Terrier (Good)|
+8C1E8596|Hunting|Yorkshire Terrier|Yorkshire Terrier (Good) #2|
+45C2B7AE|Hunting|Yorkshire Terrier|Yorkshire Terrier (Pristine)|
+8F8DB036|Hunting|Yorkshire Terrier|Yorkshire Terrier (Pristine) #2|
+0E6B2292|Hunting|Yorkshire Terrier|Yorkshire Terrier (Ruined)|
+50D07D1E|Hunting|Yorkshire Terrier|Yorkshire Terrier (Ruined) #2|
+6CC40F2C|Supplies and salvage||Airbag|
+25AE7E2E|Supplies and salvage||Alabaster Paint|
+09B0EC87|Supplies and salvage||Bag of Drugs|
+F772480A|Supplies and salvage||Bag of Drugs #2|
+E03C56BA|Supplies and salvage||Car Battery|
+92E263E5|Supplies and salvage||Coolant|
+22E270EF|Supplies and salvage||Document Tube|
+9CE8D88D|Supplies and salvage||Engine Oil|
+8DF809C7|Supplies and salvage||Fertilizer|
+0043FA87|Supplies and salvage||Fuel|
+B9118460|Supplies and salvage||Grocery Bag|
+2D3B4F13|Supplies and salvage||Handbag|
+E31BB532|Supplies and salvage||Hardware|
+E7E30298|Supplies and salvage||Mist Gray Paint|
+AF8C8D6D|Supplies and salvage||Propane|
+E3248CD4|Supplies and salvage||Propane Tank|
+F8A4A41B|Supplies and salvage||Regal Blue Paint|
+6DD5A792|Supplies and salvage||Stash Bag of Cash|
+49128045|Supplies and salvage||Stash Bag of Narcotics|
+9A821808|Supplies and salvage||Tub of Chemicals|
+4C3A3065|Hidden and unused||Unnamed Consumable 1|
+B04826AD|Hidden and unused||Unnamed Consumable 2|
+C6D70677|Hidden and unused||Unnamed Consumable 3|
+CFA0513A|Hidden and unused||Unnamed Consumable 4|
+075E9769|Hidden and unused||Unnamed Document 1|
+2413A45E|Hidden and unused||Unnamed Document 2|
+2F610EEF|Hidden and unused||Unnamed Document 3|
+3B419EE6|Hidden and unused||Unnamed Document 4|
+3C157F76|Hidden and unused||Unnamed Document 5|
+5A4C3D43|Hidden and unused||Unnamed Document 6|
+6ABDDE26|Hidden and unused||Unnamed Document 7|
+8035A8D9|Hidden and unused||Unnamed Document 8|
+82EB0D24|Hidden and unused||Unnamed Document 9|
+8352C629|Hidden and unused||Unnamed Document 10|
+9DAAEB85|Hidden and unused||Unnamed Document 11|
+A92FDB0D|Hidden and unused||Unnamed Document 12|
+AD3B127E|Hidden and unused||Unnamed Document 13|
+C617937C|Hidden and unused||Unnamed Document 14|
+D84A37E1|Hidden and unused||Unnamed Document 15|
+DB37CB97|Hidden and unused||Unnamed Document 16|
+F17A6A41|Hidden and unused||Unnamed Document 17|
+1D212B37|Hidden and unused||Unnamed Loot 1|
+3E0C42F6|Hidden and unused||Unnamed Loot 2|
+9E86B6B5|Hidden and unused||Unnamed Loot 3|
+A7F4187B|Hidden and unused||Unnamed Loot 4|
+E9B7B1C7|Hidden and unused||Unnamed Loot 5|
+0780158E|Hidden and unused||Unnamed Relic 1|
+09FEF24A|Hidden and unused||Unnamed Relic 2|
+0A9FB112|Hidden and unused||Unnamed Relic 3|
+192F4DBC|Hidden and unused||Unnamed Relic 4|
+2165B1A0|Hidden and unused||Unnamed Relic 5|
+31D2E670|Hidden and unused||Unnamed Relic 6|
+4102D558|Hidden and unused||Unnamed Relic 7|
+4B9CE64E|Hidden and unused||Unnamed Relic 8|
+4C16303A|Hidden and unused||Unnamed Relic 9|
+4F1B0C8B|Hidden and unused||Unnamed Relic 10|
+5FB07737|Hidden and unused||Unnamed Relic 11|
+71932370|Hidden and unused||Unnamed Relic 12|
+7B0035A5|Hidden and unused||Unnamed Relic 13|
+9D378023|Hidden and unused||Unnamed Relic 14|
+A7038922|Hidden and unused||Unnamed Relic 15|
+BCDAE87B|Hidden and unused||Unnamed Relic 16|
+E25F6CC1|Hidden and unused||Unnamed Relic 17|
+27316890|Hidden and unused||Unnamed Story Item 1|
+CF9DE583|Hidden and unused||Unnamed Story Item 2|
+012A6404|Hidden and unused||Unnamed Tool 1|
+2CEBBB86|Hidden and unused||Unnamed Tool 2|
+B84A523D|Hidden and unused||Unnamed Tool 3|
+E065DBFB|Hidden and unused||Unnamed Tool 4|
+E5D7AD5F|Hidden and unused||Unnamed Tool 5|
+2D4E4656|Hidden and unused||Unnamed Valuable 1|
+1AEA9365|Hidden and unused||Unnamed Voucher 1|
+35F2E4F3|Hidden and unused||Unnamed Voucher 2|
+8F9CA2BC|Hidden and unused||Unnamed Voucher 3|
+A2BFE70A|Hidden and unused||Unnamed Voucher 4|
+B746FE3B|Hidden and unused||Unnamed Voucher 5|
+BD68BA40|Hidden and unused||Unnamed Voucher 6|
+EEC1D4F2|Hidden and unused||Unnamed Voucher 7|
+FBDE4412|Hidden and unused||Unnamed Voucher 8|
+FC39A6DB|Hidden and unused||Unnamed Voucher 9|

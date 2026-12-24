@@ -2,7 +2,9 @@
 #include "body.h"
 #include "closet.h"
 #include "crowd.h"
+#include "items.h"
 #include "locked.h"
+#include "markers.h"
 #include "menu.h"
 #include "modshop.h"
 #include "guns.h"
@@ -14,6 +16,7 @@
 #include "record.h"
 #include "shortcuts.h"
 #include "systems.h"
+#include "theme.h"
 #include <algorithm>
 #include <cmath>
 #include <cwctype>
@@ -401,7 +404,7 @@ void tick(double dt) {
         if (boostKey && key('B')) call(N_FORWARD, g_car, std::min(call<float>(N_SPEED, g_car) + 28.f * float(dt), 110.f), false);
     }
     record::tick(t, ped); body::tick(t, ped); { std::vector<Ent> mine = g_guards; mine.insert(mine.end(), g_spawned.begin(), g_spawned.end()); crowd::tick(t, ped, mine, crowd::mode == crowd::Riot ? guardWeapon() : 0); } tickUnlocks(t); tickTheft(t); tickFuel(t);
-    shop::tick(t, g_car); guns::tick(t, ped); closet::tick(t, ped, unlockAll); tickFlight(dt); tickFreecam(dt); tickRewind(t); tickChaos(t);
+    items::tick(t, ped); markers::tick(t, g_pos, !g_inCar); shop::tick(t, g_car); guns::tick(t, ped); closet::tick(t, ped, unlockAll); tickFlight(dt); tickFreecam(dt); tickRewind(t); tickChaos(t);
     static Press space;
     if (space(VK_SPACE) && superJump && !g_inCar && !noclip && !freecam && !call<bool>(N_IN_AIR, ped)) {
         V3 v = call<V3>(N_VELOCITY, ped); v.x *= 1.3f; v.y *= 1.3f; v.z = jumpPower; call(N_SET_VELOCITY, ped, v); g_fallUntil = t + 12;
@@ -543,6 +546,7 @@ Items playerPage() {
         link(L"Body and fitness", body::fitnessPage, L"Strength, cardio and focus, for Jason and Lucia."),
         link(L"Rest", body::restPage, L"Sleep, skip time and save, wherever you are."),
         group(L"Play as someone else"),
+        group(L"Items"),
     };
 }
 Items moneyPage() {
@@ -684,6 +688,7 @@ Items teleportPage() {
     Items o{
         action(L"Go to the waypoint", [] { if (!call<bool>(N_WAYPOINT_ON)) return toast(L"Set a waypoint on the map first"); const V3 w = call<V3>(N_WAYPOINT_AT); teleport({w.x, w.y, 0}, true, L"Waypoint"); }),
         action(L"Go back", [] { if (g_hasUndo) teleport(g_undo, false, L"Back where you were"); else toast(L"Nothing to go back to"); }, L"Returns you to where you were before the last teleport."),
+        group(L"Collectables on the map"),
         link(L"Places", [] { return catPages(g_places, placeItem); }, L"Map locations by type. Data: gtadb.org, CC BY 4.0."),
         link(L"Saved places", [] {
             std::vector<Place> s; { std::lock_guard l(g_lock); s = g_saved; } Items p;
@@ -751,7 +756,7 @@ Items funPage() {
     };
 }
 void allOff() {
-    for (std::atomic<bool>* b : std::initializer_list<std::atomic<bool>*>{&unlockAll, &showHidden, &god, &neverWanted, &policeIgnore, &allIgnore, &invisible, &stamina, &breath, &noRagdoll, &superJump, &stayClean, &bondLock, &carGod, &autoFix, &carClean, &nitrous, &boostKey, &endlessFuel, &openCars, &quickEntry, &lockCash, &lockBank, &ammo, &clip, &explosiveAmmo, &noclip, &freecam, &chaos}) *b = false;
+    for (std::atomic<bool>* b : std::initializer_list<std::atomic<bool>*>{&markers::on, &unlockAll, &showHidden, &god, &neverWanted, &policeIgnore, &allIgnore, &invisible, &stamina, &breath, &noRagdoll, &superJump, &stayClean, &bondLock, &carGod, &autoFix, &carClean, &nitrous, &boostKey, &endlessFuel, &openCars, &quickEntry, &lockCash, &lockBank, &ammo, &clip, &explosiveAmmo, &noclip, &freecam, &chaos}) *b = false;
     runSpeed = 1.f; topSpeed = 0.f; power = 1.f; timeScale = 1.f; pedDensity = 1.f; carDensity = 1.f;
     record::locksOff(); crowd::mode = crowd::Off; if (morph::away()) post(morph::goBack);
     if (clockFrozen) { clockFrozen = false; post([] { call(N_PAUSE_CLOCK, false); }); }
@@ -769,14 +774,16 @@ Items hotkeyPage() {
 }
 Items settingsPage() {
     Item off = action(L"Turn everything off", {}); off.local = allOff;
+    Item theme = group(L"Theme"); theme.value = theme::name;
     const State s = game::state; const bool live = nowSec() - g_lastTick < 2;
     return {
         choice(L"Open the menu with", optMenuKey, {L"F3 or Insert", L"F3", L"Insert", L"F11"}), toggle(L"Controller", optPad, L"D-pad left + R1 (RB on Xbox pads) opens and closes the menu."), choice(L"Menu position", optSide, {L"Left", L"Right"}), toggle(L"Pictures", optPictures, L"The game's own picture of the vehicle, weapon or animal you're on, beside the menu."),
+        theme,
         slider(L"Menu size", optScale, 0.7f, 1.5f, 0.05f, 2, L"\u00D7"), toggle(L"Speed in mph", optMph), toggle(L"Telemetry", optTelemetry, L"A small readout of speed, heading, position and time."), off,
         link(L"Hotkeys", hotkeyPage, L"Every key you've set. To set one, select anything in the menu and press F4."),
         link(L"Plugins", [] { Items p; Item r = action(L"Load new plugins", {}, L"Put .asi files in the DiVIne\\plugins folder. Plugins written for ViceHook still need ViceHook."); r.local = rescanPlugins; p.push_back(r); for (auto& n : loadedPlugins()) p.push_back(info(n, L"Loaded")); return p; }),
         info(L"Game", live ? L"Connected" : s == State::Waiting ? L"Waiting" : s == State::Unsupported ? L"Unsupported version" : s == State::HookFailed ? L"Couldn't connect" : L"Not in play", L"Made for version 1.0.2.1."),
-        info(L"Version", L"2.2", L"Built on research from Kerosene and VISE. See the licenses folder."),
+        info(L"Version", L"2.3", L"Built on research from Kerosene and VISE. See the licenses folder."),
     };
 }
 std::vector<std::vector<std::wstring>> table(int res) {
@@ -788,6 +795,7 @@ const std::vector<Group> kGroups = {
     {L"Player", L"Police and criminal record", 0xE8A5, policePage, L"Wanted stars, searches, witnesses and the Criminal Profile.", {L"Player", L"Criminal record"}},
     {L"Player", L"Movement", 0xE805, movementPage, L"Running, jumping and flying.", {L"Player"}},
     {L"Player", L"Play as someone else", 0xE748, morph::page, L"Be any person or animal, and switch back whenever you like.", {}},
+    {L"Player", L"Items", 0xE719, items::page, L"Any card, collectable, magazine, snack or tool, straight into your pockets.", {}},
     {L"Vehicles", L"Spawning options", 0xE710, spawningPage, L"What happens when you spawn one, and spawning by model name.", {L"Vehicles"}},
     {L"Vehicles", L"Repairs and protection", 0xE90F, carePage, L"Keep it whole and clean.", {L"Vehicles"}},
     {L"Vehicles", L"Keys and fuel", 0xE8D7, keysPage, L"Open anything, lose the tracker, fill the tank.", {L"Vehicles"}},
@@ -797,6 +805,8 @@ const std::vector<Group> kGroups = {
     {L"World", L"People", 0xE716, peoplePage, L"Spawn people, bodyguards and animals, or tell everyone nearby what to do.", {L"People"}},
     {L"World", L"Camera and slow motion", 0xE722, cameraPage, L"Free camera, bullet time, game speed and rewind.", {L"Extras", L"World"}},
     {L"World", L"Chaos and fun", 0xE8B1, funPage, L"Chaos mode, fireworks, airstrikes and lightning.", {L"Extras", L"World"}},
+    {L"Teleport", L"Collectables on the map", 0xE81D, markers::page, L"Shows the cards, meteorites, watches and other things you haven't found yet.", {}},
+    {L"Settings", L"Theme", 0xE790, theme::page, L"Change the menu's colours, or make your own.", {}},
     {L"Story", L"Money", 0xE8C7, moneyPage, L"Your wallet and the bank.", {L"Money"}},
     {L"Story", L"Relationship", 0xEB51, bondPage, L"How close Jason and Lucia are.", {L"Relationship"}},
     {L"Story", L"Missions", 0xE7C1, missionPage, L"Skip a mission or jump to any chapter.", {L"Missions"}},
@@ -836,6 +846,7 @@ bool findItem(const std::wstring& id, Item& out) {                // menu thread
     if (starts(L"car:")) { for (auto& r : g_vehicles) if (!id.compare(4, std::wstring::npos, r.model)) { out = vehicleItem(r); return true; } return false; }
     if (starts(L"ped:")) { for (auto& r : g_peds) if (!id.compare(4, std::wstring::npos, r.model)) { out = pedItem(r); return true; } return false; }
     if (starts(L"gun:")) { std::vector<Weapon> w; { std::lock_guard l(g_lock); w = g_weapons; } return from(w, weaponItem); }
+    if (starts(L"item:")) return items::row(id, out);
     if (starts(L"place:")) { auto named = [&](const std::vector<Place>& v) { for (auto& p : v) if (!id.compare(6, p.name.size(), p.name) && id == placeId(p)) { out = placeItem(p); return true; } return false; }; std::vector<Place> s; { std::lock_guard l(g_lock); s = g_saved; } return named(g_places) || named(s); }
     if (findPath(shortcuts::split(id), out)) return true;
     const std::wstring now = moved(id); return !now.empty() && findPath(shortcuts::split(now), out);
@@ -854,6 +865,7 @@ Items searchAll(const std::wstring& q) {
     for (auto& s : sections()) if (&s != &sections()[0]) { page(s.build(), s.title, s.title); for (auto& g : kGroups) if (s.title == g.section) page(g.page(), s.title + shortcuts::kSep + g.label, g.label); }   // favourites are all somewhere else too
     for (auto& r : g_vehicles) add(r.title, r.model, L"Vehicle", [&] { return vehicleItem(r); });
     { std::vector<Weapon> w; { std::lock_guard l(g_lock); w = g_weapons; } for (auto& x : w) add(x.name, L"", L"Weapon", [&] { return weaponItem(x); }); }
+    items::each([&](const std::wstring& name, const std::wstring& more, std::function<Item()> make) { add(name, more, L"Item", make); });
     for (auto& p : g_places) add(p.name, p.cat, L"Place", [&] { return placeItem(p); });
     for (auto& r : g_peds) add(r.title, r.model, L"Person", [&] { return pedItem(r); });
     best.insert(best.end(), rest.begin(), rest.end()); return best;
@@ -871,6 +883,7 @@ void initFeatures() {
     if (pedMode < 0 || pedMode > 2) pedMode = 0;
     { std::vector<std::pair<u64, std::wstring>> t; for (auto& v : g_vehicles) t.push_back({modelKey(narrow(v.model).c_str()), v.title}); shop::init(std::move(t)); t.clear(); for (auto& v : g_vehicles) t.push_back({modelKey(narrow(v.model).c_str()), v.model}); pics::init(std::move(t)); }
     { std::vector<std::pair<u32, std::wstring>> w; for (auto& x : g_allWeapons) w.push_back({x.hash, x.name}); guns::init(w); }
+    theme::init(); items::init(); markers::init([](float x, float y, std::wstring name) { teleport({x, y, 0}, true, std::move(name)); });
     locked::init(); closet::init(); { std::vector<morph::Model> m; for (auto& p : g_peds) m.push_back({p.cat, p.model, p.title}); morph::init(std::move(m), personPicture); } onTick(tick);
     logf("catalogue: %zu vehicles, %zu people, %zu weapons, %zu places", g_vehicles.size(), g_peds.size(), g_allWeapons.size(), g_places.size());
 }

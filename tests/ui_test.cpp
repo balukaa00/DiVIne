@@ -51,14 +51,14 @@ int wmain(int argc, wchar_t** argv) {
     auto visible = [] { int n = 0; for (HWND w = nullptr; (w = FindWindowExW(nullptr, w, L"DiVIneOverlay", nullptr)) != nullptr;) { RECT r; DWORD pid; GetWindowThreadProcessId(w, &pid); GetWindowRect(w, &r); n += pid == GetCurrentProcessId() && IsWindowVisible(w) && r.right - r.left > 600; } return n; };
     check(soon([&] { return visible() == 1; }), "menu window is showing"); check(!press('W'), "W still reaches the game with the menu open");
     for (int i = 0; i < 8; ++i) press(VK_DOWN);   // the pictures above left it on the first section
-    press(VK_RETURN); for (int i = 0; i < 6; ++i) press(VK_DOWN);
+    press(VK_RETURN); for (int i = 0; i < 7; ++i) press(VK_DOWN);
     check(!optTelemetry && press(VK_RETURN) && soon([] { return bool(optTelemetry); }), "Settings > Telemetry switches on");
     press(VK_TAB); check(soon([] { return bool(g_typing); }) && press('B'), "typing in search is kept from the game"); press(VK_ESCAPE); check(soon([] { return !g_typing; }) && g_menuOpen, "Esc leaves search");
     Sleep(1300); { std::ifstream f(g_data + L"\\DiVIne.ini"); std::string t((std::istreambuf_iterator<char>(f)), {}); check(t.find("telemetry=1") != std::string::npos, "settings are saved"); }
     optTelemetry = false; loadOptions(); check(optTelemetry, "settings load again");
     // favourites and hotkeys, on the row that is selected: Extras > Telemetry
     g_testMods = 0; const std::wstring tele = L"Settings > Telemetry"; using namespace shortcuts;
-    press(VK_RETURN); for (int i = 0; i < 6; ++i) press(VK_DOWN); press(VK_F4); press(VK_RETURN); check(soon([&] { return isFavourite(tele); }), "F4, Enter keeps a row in Favourites");
+    press(VK_RETURN); for (int i = 0; i < 7; ++i) press(VK_DOWN); press(VK_F4); press(VK_RETURN); check(soon([&] { return isFavourite(tele); }), "F4, Enter keeps a row in Favourites");
     press(VK_DOWN); press(VK_RETURN); check(soon([] { return bool(g_typing); }), "Set hotkey waits for a key"); press('W'); Sleep(100); check(!keyOf(tele) && g_typing, "W is refused");
     press(VK_F7); check(soon([&] { return keyOf(tele) == VK_F7; }) && !g_typing, "F7 becomes its hotkey"); printf("      bound: %ls (%x)\n", keyName(keyOf(tele)).c_str(), keyOf(tele));
     { const bool was = optTelemetry; check(press(VK_F7) && soon([&] { return optTelemetry != was; }), "the hotkey works with the menu open"); }

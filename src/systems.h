@@ -17,6 +17,9 @@ const char* addBank(i64 amount);
 // Books up to 25 pieces of clothing into the wardrobe with this id, in one transaction. looked: how many of ids were dealt with.
 const char* addPieces(Ent ped, const u32* ids, int n, const u64 wardrobe[2], int* added, int* noRoom, int* looked, bool* fatal);
 
+// Puts up to 25 items wherever the game keeps their kind, in one transaction. The same item more than once adds up.
+const char* addItems(Ent ped, const u32* ids, int n, int* added, int* noRoom, bool* fatal);
+
 // An item inside an item, like a scope on a rifle. offers: which owners have a free or full slot of that type for it.
 struct Offer { u64 owner[2]; u32 slot; i64 fits; }; enum class PartAdd { Ok, NoSlot, Refused, Off };
 int partOffers(Ent ped, u32 item, u32 slot, Offer* out, int max);

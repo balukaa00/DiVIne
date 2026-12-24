@@ -1,0 +1,3139 @@
+Trading cards|Aimie - Deep Red|Buckskin|-4096|1263|7D0A7B4B
+Trading cards|Aimie - Pink|Key Lento|-2244|-5266|FC687176
+Trading cards|Aimie - Purple|Capri|-7190|621|9117BD52
+Trading cards|Alexander Avain - Bright Orange|Ocean Beach, Vice Beach|1374|420|B81C40F6
+Trading cards|Alexander Avain - Navy Blue|Hamlet|-2579|-3058|32F7896B
+Trading cards|Alexander Avain - Silver|Crosstown, Vice City|-757|1246|2600AB73
+Trading cards|Ali Zeidan - Standard|La Perle, Vice City|-855|1517|2EB02A13
+Trading cards|Alvin Orlowski - Standard|La Perle, Vice City|-981|1485|729A71CB
+Trading cards|Amber - Standard|Balsero, Vice City|-1858|1566|38845506
+Trading cards|Andre Stevenson - Standard|Waning Sands|-44|4015|DCD90830
+Trading cards|Angel - Bronze|Kelly County|-9279|3916|2E5BE598
+Trading cards|Angel - Gold|Rialto Islands|239|1248|BAFAA5D3
+Trading cards|Angel - Silver||-4756|-1752|15B72301
+Trading cards|Angel Cienfuegos - Light Blue|Buckskin|-3553|840|D938D3A2
+Trading cards|Angel Cienfuegos - Pink|Abismo Key|-5117|-7349|07E515BD
+Trading cards|Angel Cienfuegos - Silver|Belville|-1202|2967|AE17F614
+Trading cards|Anne Florence - Dusty Pink|Shoreline, Vice City|-195|-38|39950F98
+Trading cards|Anne Florence - Silver|Gloriana Key|1186|-1507|A29C60AB
+Trading cards|Anne Florence - Teal|Downtown, Vice City|-843|-554|978BD9D5
+Trading cards|Anthony Herndon - Bronze|Kelly County|-5106|4250|06BFC6F2
+Trading cards|Anthony Herndon - Gold|Tequesta, Vice City|-950|-941|0F5BC280
+Trading cards|Anthony Herndon - Silver|Vice City International Airport|-2343|-797|78830409
+Trading cards|Anthony Poke II - Deep Red|Vice Beach|1410|1747|63B264B3
+Trading cards|Anthony Poke II - Navy Blue|Peacock Bay, Vice City|-1445|-2267|5911609B
+Trading cards|Anthony Poke II - Silver|Washington Beach, Vice Beach|1980|2230|5467B2D2
+Trading cards|Anthony Ross - Dusty Pink|Rialto Islands|509|1158|5072080E
+Trading cards|Anthony Ross - Green|Watson Bay|-4433|-4033|515304C0
+Trading cards|Anthony Ross - Silver|Crosstown, Vice City|-624|1136|3CE7154A
+Trading cards|Antoine Bello - Standard|Salton, Vice City|-1136|-772|EB004D72
+Trading cards|Aoi Watanabe - Standard|Peacock Bay, Vice City|-1318|-1610|F889D215
+Trading cards|Armando Ibarra Jr. - Standard|Gloriana Key|644|-2163|686F8544
+Trading cards|Asher Rodriguez - Standard|Tequesta|-956|-1091|226A0304
+Trading cards|Atonga Alaalatoa - Standard|Belville|-1657|2760|67EFACB0
+Trading cards|Axel Hughes - Standard|Ambrosia|-3071|4028|6AE549E5
+Trading cards|Ayokunumi Kasimu - Standard|Port Gellhorn|-6838|3618|26C82620
+Trading cards|B'Ryan Barnett - Bronze|Crosstown, Vice City|-631|1296|A0A753BE
+Trading cards|B'Ryan Barnett - Gold|Rockridge|-1232|877|1DFBAD65
+Trading cards|B'Ryan Barnett - Silver|Bobcat Key, Mariana County|-6532|-1180|533D7D4A
+Trading cards|Badge - Bronze|Tequesta, Vice City|-591|-728|26446C84
+Trading cards|Badge - Dusty Pink|Balsero, Vice City|-2658|463|635EBD15
+Trading cards|Badge - Gold|Lummox County|-1877|7023|A901CA35
+Trading cards|Badge - Silver|Lummox County|-3278|6308|7206C01A
+Trading cards|Badge - Teal|La Perle, Vice City|-867|1584|CCA7728F
+Trading cards|Bambi - Standard|Ocean Beach, Vice Beach|1353|598|D288A1A2
+Trading cards|Beck R. Heffer - Orange|Port Gellhorn|-6239|3479|2CEB1D4E
+Trading cards|Beck R. Heffer - Silver|Hamlet|-2573|-3521|4D05C6D9
+Trading cards|Beck R. Heffer - Teal|Downtown, Vice City|-640|367|4E2E7190
+Trading cards|Benjamin Quintana - Standard|Ambrosia|-2764|4630|55F89860
+Trading cards|Beverly - Bronze|Ambrosia|-2065|3311|5B425BA6
+Trading cards|Beverly - Gold|Mariana County|-7993|-5407|91FB76BE
+Trading cards|Beverly - Silver|Mariana County|-2950|-1694|7183C8B1
+Trading cards|Bill Norton - Standard|Southside, Vice City|-1966|-2054|4F917321
+Trading cards|Bingo Johnson - Standard|Port Gellhorn|-6773|3898|C705B52D
+Trading cards|Blake Balls - Bronze|Lummox County|-1172|7148|9BA7C25E
+Trading cards|Blake Balls - Gold|Ambrosia|-3259|4044|3D233130
+Trading cards|Blake Balls - Silver|Capri|-7162|456|5C01FDA8
+Trading cards|Blood Smith - Standard|Kelly County|-5471|4848|BF864E03
+Trading cards|Boris - Bronze|Catalan Bay|935|2916|CABB9C7F
+Trading cards|Boris - Gold|Leonida|-3432|-2369|AF9B613E
+Trading cards|Boris - Silver|Millport|-1048|6223|C9ECE599
+Trading cards|Braelynn - Deep Red|Kelly County|-4426|5360|D74B0660
+Trading cards|Braelynn - Pink|Gellhorn International Raceway|-6640|1726|E7296178
+Trading cards|Braelynn - Purple|Millport|-1345|6528|B928A048
+Trading cards|Branko Roncevic - Standard|La Perle, Vice City|-912|1218|E719B664
+Trading cards|Brianna Blue - Deep Red|Mariana County|-4111|-3774|3EBDEDF4
+Trading cards|Brianna Blue - Pink|Lummox County|-3558|8149|75DF15B2
+Trading cards|Brianna Blue - Purple|Capri|-6543|-191|ADB39921
+Trading cards|Bruce Goosen - Standard|Port Vice City|552|-561|4E2CE494
+Trading cards|Bryson Powers - Standard|Ocean Beach, Vice Beach|2206|1222|7D4A0AD6
+Trading cards|Burning Desire - Blue|Ambrosia|-2661|4166|
+Trading cards|Burning Desire - Red|Capri|-6621|494|
+Trading cards|Burning Desire - White|Waning Sands|-65|3663|
+Trading cards|Capsule - Light Blue|Tequesta, Vice City|-1118|-992|3871B82A
+Trading cards|Capsule - Orange|Vice-Dale County|174|2878|6114195B
+Trading cards|Capsule - Pink|Allied Crystal, Ambrosia|-3064|3866|5294F00F
+Trading cards|Captain Kreuks - Blue|La Perle, Vice City|-1064|1478|00AC5F01
+Trading cards|Captain Kreuks - Maroon|Leonida|-992|-4034|91BD8F82
+Trading cards|Captain Kreuks - Purple|La Perle, Vice City|-1179|1369|4BF746C0
+Trading cards|Carl Camp - Standard|Ambrosia|-2957|4369|63628E7A
+Trading cards|Carl Kasey - Standard|Key Lento|-2332|-5927|B9E6E094
+Trading cards|Carlos Larios - Bronze|Ocean Beach, Vice Beach|1437|1007|852EBB34
+Trading cards|Carlos Larios - Gold|Rockridge, Vice City|-1024|795|05D3D9B1
+Trading cards|Carlos Larios - Silver|Balsero, Vice City|-2155|442|9B4B59B8
+Trading cards|Charlie Spears - Standard|Little Cuba, Vice City|-1252|26|47356C6C
+Trading cards|Chastity - Standard|Salton, Vice City|-1168|-703|31148AAA
+Trading cards|Cherry O' Glade - Standard|Mariana County|-3922|-2104|E9DB31F9
+Trading cards|Chibuike Bello - Bronze|Ambrosia|-3103|3901|759873B6
+Trading cards|Chibuike Bello - Gold|Vinewood Beach|184|4865|DBF1AF3F
+Trading cards|Chibuike Bello - Silver|Little Cuba, Vice City|-1289|456|1C1F8026
+Trading cards|Chico Bonez - Standard|Hamlet|-2818|-3339|46186C24
+Trading cards|Chip - Standard|Watson Bay|-4930|-2993|D91C0B2B
+Trading cards|Chrissie - Deep Red|Moreau|-3806|7728|65A0FDD0
+Trading cards|Chrissie - Pink|Port Gellhorn|-6495|3870|2F5D221E
+Trading cards|Chrissie - Purple|Kelly County|-5205|5298|1BAC2D4E
+Trading cards|Chrissy DeAngelo - Standard|Switchback Point, Lummox County|-2818|6154|1CBB2946
+Trading cards|Christel - Deep Red|La Perle, Vice City|-841|1403|439CB022
+Trading cards|Christel - Pink|Salton, Vice City|-1970|179|36C0C54D
+Trading cards|Christel - Purple|Ocean Beach, Vice Beach|1627|323|53C6C6C5
+Trading cards|Christian Delgado - Standard|Mariana County|-2533|-4588|DAB99F75
+Trading cards|Christian Freeman - Deep Red|Downtown, Vice City|-831|49|838C8CF1
+Trading cards|Christian Freeman - Navy Blue|Watson Bay|-5127|-3242|DD03CD61
+Trading cards|Christian Freeman - Silver|Port Gellhorn|-6333|3970|2D0677DF
+Trading cards|Christian Yee - Deep Red|Hamlet|-2209|-3180|7FC1EF21
+Trading cards|Christian Yee - Navy Blue|Ocean Beach, Vice Beach|1543|570|5CD15EB3
+Trading cards|Christian Yee - Silver|Capri|-6348|-194|38B78733
+Trading cards|Christoph Schulz - Standard|Shoreline, Vice City|-209|406|ED7C3D81
+Trading cards|Clarissa - Bronze|Little Cuba, Vice City|-1128|-208|69051A99
+Trading cards|Clarissa - Gold||-4766|-1418|8AACE121
+Trading cards|Clarissa - Silver|Capri|-7340|692|93A5DEC7
+Trading cards|Cleo - Standard|Lummox County|-2883|6550|F4752C8B
+Trading cards|Crystal - Standard|Downtown, Vice City|-484|-162|47130B69
+Trading cards|Crystal - Standard|Kelly County|-3731|5604|47130B69
+Trading cards|Cyrus - Standard|Salton, Vice City|-1642|-577|89A93886
+Trading cards|D'Angelou Miles - Standard|Waning Sands|255|4002|CEB3C854
+Trading cards|Daisy - Standard|La Perle, Vice City|-613|1918|50D26808
+Trading cards|Damarion Carter - Purple|Ocean Beach, Vice Beach|1478|643|12DF5CC7
+Trading cards|Damarion Carter - Silver|Washington Beach, Vice Beach|1323|2454|E16A93CB
+Trading cards|Damarion Carter - Yellow|Waning Sands|154|4058|1CF5C466
+Trading cards|Danny McLean - Standard|Watson Bay|-4361|-3070|19DAC670
+Trading cards|Dartanyon Pearson - Standard|Key Lento|-2830|-6215|E4913175
+Trading cards|Death of Swallow - Blue|Key Lento|-2576|-6290|238528F0
+Trading cards|Death of Swallow - Maroon|Southside, Vice City|-1872|-1922|1188F562
+Trading cards|Death of Swallow - Purple|Crosstown, Vice City|-645|658|9E2266A3
+Trading cards|Delord Nathan Alford - Standard|Ambrosia|-2047|3795|EEA77696
+Trading cards|Demario Richardson - Bronze|Salton, Vice City|-1323|-896|6FB57B16
+Trading cards|Demario Richardson - Gold|Port Gellhorn|-6437|3065|8C28C2EC
+Trading cards|Demario Richardson - Silver|Ocean Beach, Vice Beach|1708|1169|65A595C3
+Trading cards|Diagnosis - Light Blue|La Perle, Vice City|-636|1575|0A5F276F
+Trading cards|Diagnosis - Orange|Mariana County|-2649|-4724|43400B21
+Trading cards|Diagnosis - Pink|Southside, Vice City|-1945|-2640|A8373218
+Trading cards|Diddler - Blue|Gloriana Key|556|-1853|C6616B4F
+Trading cards|Diddler - Maroon||-5899|-67|D200A153
+Trading cards|Diddler - Purple|Crosstown, Vice City|-679|853|DC900C97
+Trading cards|Diego - Standard|Tequesta, Vice City|-785|-740|407B1422
+Trading cards|Dimitri Petrov - Standard|Belville|-1294|3159|21144E3D
+Trading cards|Disastrous Duo - Blue|Ambrosia|-3197|4072|5E2BB105
+Trading cards|Disastrous Duo - Maroon|Kelly County|-6982|927|7E461B9E
+Trading cards|Disastrous Duo - Purple||-5620|157|E02DF49B
+Trading cards|Dominic Brizzolato - Bronze|Ocean Beach, Vice Beach|1792|306|E171F9A2
+Trading cards|Dominic Brizzolato - Gold|Catalan Key|62|-1728|F93E0857
+Trading cards|Dominic Brizzolato - Silver|Mariana County|-5531|-590|411ED51E
+Trading cards|Dr. Placebo - Light Blue|La Perle, Vice City|-1180|1191|EBB7DA48
+Trading cards|Dr. Placebo - Orange|Leonida|-4233|-103|B5896095
+Trading cards|Dr. Placebo - Pink|Stockyard, Vice City|-62|1928|82CB8B85
+Trading cards|Drake - Bronze|Kelly County|-4754|5467|698340D0
+Trading cards|Drake - Gold|Moreau|-3873|7919|2D059FBD
+Trading cards|Drake - Silver|Key Lento|-2230|-6350|B29DF0E0
+Trading cards|Dravy Mease - Deep Red|Hamlet|-2601|-3898|DD7F8869
+Trading cards|Dravy Mease - Silver|Washington Beach, Vice Beach|1228|2660|5631C78E
+Trading cards|Dravy Mease - Yellow|Ocean Beach, Vice Beach|2005|393|555CD5CD
+Trading cards|Duke King - Deep Red|Ambrosia|-2627|4184|4C728DB6
+Trading cards|Duke King - Navy Blue|Hamlet|-2340|-3260|73A1CFC3
+Trading cards|Duke King - Silver|Leonida|-4270|-858|AED8C9F4
+Trading cards|Dylan Ezequiel Mack Jr. - Bronze|Shoreline, Vice City|-223|431|9DCD37F1
+Trading cards|Dylan Ezequiel Mack Jr. - Gold|Washington Beach, Vice Beach|1869|1769|E9CB7BCB
+Trading cards|Dylan Ezequiel Mack Jr. - Silver|Capri|-6644|-82|647D4F40
+Trading cards|Elias Delgado - Light Blue|Emerald Springs|-4399|2495|A7CF598A
+Trading cards|Elias Delgado - Pink|Ocean Beach, Vice Beach|1474|608|24882221
+Trading cards|Elias Delgado - Silver|Watson Bay|-5018|-3067|02405BE8
+Trading cards|Ellie Burke - Dusty Pink|Belville|-2043|2844|69C63C9C
+Trading cards|Ellie Burke - Silver|Ambrosia|-3254|4059|EFDD24B9
+Trading cards|Ellie Burke - Teal|Little Cuba, Vice City|-1165|-201|9F5C4145
+Trading cards|Emma Croydon - Dusty Pink|Ocean Beach, Vice Beach|1606|388|FEDDE7D3
+Trading cards|Emma Croydon - Gold|Downtown, Vice City|-767|413|88BC8549
+Trading cards|Emma Croydon - Silver|Waning Sands|150|3564|A776CE82
+Trading cards|Femi-Nemesis - Bronze|Maroon Key|-4358|-6894|99165A10
+Trading cards|Femi-Nemesis - Gold|La Perle, Vice City|-1314|1195|BDF7E361
+Trading cards|Femi-Nemesis - Silver|Vice City|-1516|-640|8F9A1DD6
+Trading cards|Flamer - Blue|Catalan Key|2|-1440|B8E2608A
+Trading cards|Flamer - Red|Grayson|-5600|6853|A1C126C5
+Trading cards|Flamer - White|Mariana County|-4050|-3054|30162A3C
+Trading cards|Fornicator - Light Blue|Buckskin|-3827|705|11AFF1E9
+Trading cards|Fornicator - Orange|Kelly County|-5322|1087|8AD04A5E
+Trading cards|Fornicator - Pink|Kelly County|-7444|2170|66F8927C
+Trading cards|Franklin Turner - Bronze|Belville|-1670|2876|2F3822F4
+Trading cards|Franklin Turner - Gold|Capri|-7354|298|F1863692
+Trading cards|Franklin Turner - Silver|Waning Sands|253|3914|2C7DE9A1
+Trading cards|Funny Bones - Light Blue|Balsero, Vice City|-2687|418|424A74F9
+Trading cards|Funny Bones - Orange|Port Gellhorn|-6342|4543|84243039
+Trading cards|Funny Bones - Pink|Hamlet|-2826|-3422|E1F42C14
+Trading cards|Garth Buxton - Standard|Watson Bay|-4747|-3337|99273A0A
+Trading cards|General Surgeon - Light Blue|Mariana County|-4495|222|E8617E0B
+Trading cards|General Surgeon - Orange|Hamlet|-3285|-2965|5BA22FAD
+Trading cards|General Surgeon - Pink|Port Gellhorn|-6402|2755|DC2DCD96
+Trading cards|Georgia - Deep Red|Millport|-934|6337|5B536BD7
+Trading cards|Georgia - Pink|La Perle, Vice City|-1163|1314|C2986D32
+Trading cards|Georgia - Purple|Key Lento|-2481|-6011|95743CC6
+Trading cards|Georgie Macklerath - Bronze|Mariana County|-136|-3307|5D223021
+Trading cards|Georgie Macklerath - Gold|Allied Crystal, Ambrosia|-3183|3752|31F55326
+Trading cards|Georgie Macklerath - Silver|Key Lento|-2262|-5920|7994DF56
+Trading cards|Gerry Northgate - Standard|Ocean Beach, Vice Beach|2159|-703|5E91EAF4
+Trading cards|Gouwan Marcus - Standard|Capri|-6435|-65|155F20A7
+Trading cards|Granian Beach - Standard|Watson Bay|-4968|-2903|2F50CF90
+Trading cards|Great Uncle Sam - Blue|Leonida|-2464|5863|097646B9
+Trading cards|Great Uncle Sam - Red|Vice Beach|1654|1737|CE9F9858
+Trading cards|Great Uncle Sam - White|Ambrosia|-2454|4219|4A16045D
+Trading cards|Harley - Standard|Interstate 404, Port Gellhorn|-6365|3577|887FFEF8
+Trading cards|Harold Toye - Light Blue|Peacock Bay, Vice City|-1218|-1859|99F9EAF6
+Trading cards|Harold Toye - Pink|Vinewood Beach|811|3510|3A6D15C5
+Trading cards|Harold Toye - Silver|Grayson|-5654|6756|6A7F9160
+Trading cards|Ian Harris - Dusty Pink|Ocean Beach, Vice Beach|1508|1167|C7FF1F09
+Trading cards|Ian Harris - Gold|Leaf Links, Vice Beach|169|2412|3724B23D
+Trading cards|Ian Harris - Silver|Ocean Beach, Vice Beach|2180|686|A69F3D6F
+Trading cards|Ichiro Yamada - Bronze|Rialto Islands|550|1056|7E40EDF3
+Trading cards|Ichiro Yamada - Gold|Waning Sands|76|3673|441BB4DC
+Trading cards|Ichiro Yamada - Silver|Port Vice City|236|-322|AAEFF334
+Trading cards|Illuminaughty - Blue|Hamlet|-2744|-3169|3F905BBF
+Trading cards|Illuminaughty - Maroon|Stockyard, Vice City|-362|1828|1C0DBA86
+Trading cards|Illuminaughty - Purple|Belville|-1498|2986|2EF563BC
+Trading cards|Immigrantasma - Blue|Ambrosia|-2990|4245|B262B93D
+Trading cards|Immigrantasma - Red|Abismo Key|-5246|-7311|89EAC83E
+Trading cards|Immigrantasma - White|La Perle, Vice City|-870|1569|7945BDCD
+Trading cards|J.D. Wild - Standard|Grassrivers|-2956|-4079|CCD34222
+Trading cards|Jackson Belton - Standard|Little Cuba, Vice City|-1101|305|A231350D
+Trading cards|Jacob Schneeman - Standard|Rockridge, Vice City|-1429|1044|4FD9F1AD
+Trading cards|Jada Watts - Bronze|Port Gellhorn|-6919|3773|8670C4D1
+Trading cards|Jada Watts - Gold|Kelly County|-5253|3083|187EAED1
+Trading cards|Jada Watts - Silver|Watson Bay|-5548|-3063|ACDCF8C9
+Trading cards|Jakob Markic - Purple|Tequesta, Vice City|-906|-1215|5E649FC3
+Trading cards|Jakob Markic - Silver|Little Cuba, Vice City|-1425|386|991266E0
+Trading cards|Jakob Markic - Yellow|Lummox County|-1185|7132|68E1D5F4
+Trading cards|James Bowery - Deep Red|Southside, Vice City|-1571|-1955|931E9E99
+Trading cards|James Bowery - Navy Blue|Waning Sands|19|3320|CAAE35BF
+Trading cards|James Bowery - Silver|Ocean Beach, Vice Beach|1841|223|2EAC085E
+Trading cards|Jemila - Deep Red|Rockridge, Vice City|-1275|1047|57774AFE
+Trading cards|Jemila - Pink|Peacock Bay, Vice City|-1422|-2034|1F35CF76
+Trading cards|Jemila - Purple|Ocean Beach, Vice Beach|1846|987|09F68107
+Trading cards|Jesenia - Bronze|Balsero, Vice City|-1495|1517|F4E701E5
+Trading cards|Jesenia - Gold|Rialto Islands|428|1419|004F662A
+Trading cards|Jesenia - Silver|Mariana County|-5536|-5972|E8CF3A5E
+Trading cards|Jesus De Fuente - Standard|Hamlet|-2527|-3295|A2CDABC8
+Trading cards|John Morgan - Dusty Pink|Rialto Islands|891|1289|C9B0133C
+Trading cards|John Morgan - Green|Rialto Islands|891|1290|F8F56E89
+Trading cards|John Morgan - Silver|Waning Sands|17|3784|DC5EA7A6
+Trading cards|Jonah Clemmons - Deep Red|Salton, Vice City|-1360|-996|4C0C97F9
+Trading cards|Jonah Clemmons - Navy Blue|Southside, Vice City|-1929|-2415|63D7107B
+Trading cards|Jonah Clemmons - Silver|Watson Bay|-4632|-3180|0DFC8AB0
+Trading cards|Juan Carlos Garcia - Standard|Downtown, Vice City|-675|-170|83B6AC32
+Trading cards|Judas Sterling - Standard|Gloriana Key|581|-1832|46B3CC44
+Trading cards|Jude Flores - Standard|Key Lento|-2588|-5936|86FCCDFA
+Trading cards|Julia - Bronze|Wild Hog Airfield, Wild Hog Point|-7244|3420|C59EBB1C
+Trading cards|Julia - Gold|Ocean Beach, Vice Beach|1548|541|6C532ED8
+Trading cards|Julia - Silver|Peacock Bay, Vice City|-1260|-1686|A35D2D24
+Trading cards|Julian Cruz - Bronze|Port Gellhorn|-6854|3879|F6C9F4CB
+Trading cards|Julian Cruz - Gold|Little Cuba, Vice City|-1249|80|1F3379B9
+Trading cards|Julian Cruz - Silver|Watson Bay|-4860|-3421|D7DE76B4
+Trading cards|Julian Hall - Standard|Tisha-Wocka, Vice City|-2758|908|12790968
+Trading cards|Kadisha - Deep Red|Mariana County|-4098|-1679|9E01D11F
+Trading cards|Kadisha - Pink|Vice City|-1496|-639|66C1F9E5
+Trading cards|Kadisha - Purple|Kelly County|-5653|3309|A2C29BEA
+Trading cards|Kalisha - Bronze|Lummox County|-2680|6542|E4CB0A63
+Trading cards|Kalisha - Gold|Capri|-6351|-26|3F3EE6FC
+Trading cards|Kalisha - Silver||-4469|8212|CEFE5C73
+Trading cards|Kalvyn - Standard|Ocean Beach, Vice Beach|1739|-35|61D13E6D
+Trading cards|Kandi - Standard|Little Cuba, Vice City|-1209|-40|0BB1A300
+Trading cards|Katie K - Standard|Rockridge, Vice City|-1483|882|B233299C
+Trading cards|Kelly - Deep Red|Port Gellhorn|-6430|4384|0B3AC213
+Trading cards|Kelly - Pink|Belville|-1422|2525|E23602D6
+Trading cards|Kelly - Purple|Tequesta, Vice City|-1171|-960|A42A186C
+Trading cards|Kyle Lewicki - Orange|Capri|-6927|171|7818D5A1
+Trading cards|Kyle Lewicki - Silver|Port Gellhorn|-6425|4205|BB4F7867
+Trading cards|Kyle Lewicki - Teal|Bayside, Vice City|-359|1503|AE1B4DDC
+Trading cards|L.Heavy - Standard|Watson Bay|-5256|-2895|0E13CD46
+Trading cards|Laki Maivia - Bronze|Mariana County|-3841|-4956|BD7CD441
+Trading cards|Laki Maivia - Gold|Rialto Islands|813|1411|48FD6808
+Trading cards|Laki Maivia - Silver|Ocean Beach, Vice Beach|1762|27|D682E892
+Trading cards|Lalo Velasco - Bronze|Ambrosia|-3155|4031|061FAC9B
+Trading cards|Lalo Velasco - Gold|Capri|-6810|-258|E608FF92
+Trading cards|Lalo Velasco - Silver|Ocean Beach, Vice Beach|1915|393|025ED890
+Trading cards|Lamont Berry - Standard|Little Cuba, Vice City|-1345|275|E429C235
+Trading cards|Lance - Standard|Ocean Beach, Vice Beach|2179|-496|CADF0A03
+Trading cards|Lavinia - Deep Red|Port Gellhorn|-7516|5394|54ECBC08
+Trading cards|Lavinia - Pink|Millport|-1130|6429|ABA0D2BC
+Trading cards|Lavinia - Purple|Redhill|-3805|7451|6E934365
+Trading cards|Lenora - Deep Red|Tequesta Retreat, Vice City|-291|-1050|E7257DA8
+Trading cards|Lenora - Pink|Rockridge, Vice City|-995|1054|C4B31622
+Trading cards|Lenora - Purple|Tequesta, Vice City|-1025|-806|CE57660E
+Trading cards|Leon Correo - Dusty Pink|Vice Beach|1142|2312|DE306013
+Trading cards|Leon Correo - Gold|Capri|-6645|-254|D6637F49
+Trading cards|Leon Correo - Silver|Peacock Bay, Vice City|-1372|-2332|BF69AAED
+Trading cards|Leroy Rook - Bronze|Watson Bay|-4575|-3235|149F5044
+Trading cards|Leroy Rook - Gold|Belville|-1182|2642|F77FB98D
+Trading cards|Leroy Rook - Silver|Peregrine Bay|-1838|-2879|6EAB07B0
+Trading cards|Lev Volkov - Bronze|La Perle, Vice City|-843|1394|675D1D14
+Trading cards|Lev Volkov - Gold|Leaf Links, Vice Beach|868|2401|F5C991F8
+Trading cards|Lev Volkov - Silver|Capri|-7330|521|2E558E5A
+Trading cards|Lexi Campbell - Bronze|Leonida|-2159|6138|582AE0B2
+Trading cards|Lexi Campbell - Gold|Port Gellhorn|-6534|3974|247EF803
+Trading cards|Lexi Campbell - Silver|Buckskin|-3338|863|2B56264F
+Trading cards|Lionel Taber - Standard|Key Lento|-1860|-5339|D0A1D183
+Trading cards|Lloyd Robinson - Standard|Tequesta, Vice City|-533|-698|A5E14F54
+Trading cards|Louise - Bronze|Salton Vice City|-1145|-637|FF1B0088
+Trading cards|Louise - Gold|Balsero, Vice City|-2415|426|97ED64CF
+Trading cards|Louise - Silver|Leonard County|-1574|4331|E599B358
+Trading cards|Lucky - Standard|La Perle|-735|1575|5EF96B24
+Trading cards|Luke X - Standard|Lummox County|-5621|6308|C49F48CC
+Trading cards|Lupin Juarez - Standard|Key Lento|-2167|-5276|9AEEF9FB
+Trading cards|MR.I - Light Blue|Buckskin|-4064|1028|3285F11F
+Trading cards|MR.I - Orange|Downtown, Vice City|-593|471|B9D063E0
+Trading cards|MR.I - Pink|Vice Decor District, Vice City|-149|2030|D4162E48
+Trading cards|Maleek Rivers - Bronze|Ambrosia|-2568|4250|71D8461D
+Trading cards|Maleek Rivers - Gold|Ocean Beach, Vice Beach|2035|-500|370E28E6
+Trading cards|Maleek Rivers - Silver|Ambrosia|-2762|4416|6922A899
+Trading cards|Malena - Deep Red|Belville|-1585|2950|C5E68CAF
+Trading cards|Malena - Pink|Lummox County|-3057|7102|743FD232
+Trading cards|Malena - Purple||-3170|1806|F2991444
+Trading cards|Manniken Stills - Standard|Leonida|-4274|-350|51DFCBA4
+Trading cards|Mario - Standard|Vice-Dale County|-2158|-1876|7DA1611B
+Trading cards|Mario Rugama - Deep Red|Vice Beach|1435|1825|8B3F214D
+Trading cards|Mario Rugama - Navy Blue|Waning Sands|-137|3353|2BD3BE62
+Trading cards|Mario Rugama - Silver|Millport|-1270|6360|5FDF0660
+Trading cards|Marquise Bernard - Standard|Key Lento|-2012|-5705|58818A33
+Trading cards|Mateo Caballero - Bronze|Kelly County|-4462|3906|03E0F65E
+Trading cards|Mateo Caballero - Gold|Watson Bay|-4917|-3238|0D580C72
+Trading cards|Mateo Caballero - Silver|La Perle, Vice City|-1126|1353|CFDDD462
+Trading cards|Maximus Goldbart - Deep Red|Salton, Vice City|-1423|-1137|87FD434F
+Trading cards|Maximus Goldbart - Silver|Southwind|-6296|-6372|DA23B97A
+Trading cards|Maximus Goldbart - Yellow|Waning Sands|610|3785|010FB75B
+Trading cards|Meghan - Bronze|Crosstown, Vice City|-664|1173|3D6B815E
+Trading cards|Meghan - Gold|Kelly County|-5293|1177|ABB12925
+Trading cards|Meghan - Silver|North Beaches|997|3407|4702FB2E
+Trading cards|Miguel Ayala - Standard|Lummox County|-2808|8017|2315BE52
+Trading cards|MonaLi$a - Bronze||-5374|257|2129973A
+Trading cards|MonaLi$a - Gold|Mariana County|-3606|-7919|91CC9C06
+Trading cards|MonaLi$a - Silver|Lummox County|-5240|8140|4089BABB
+Trading cards|Nevaeh - Standard|Lummox County|-3903|8337|5F1CB75A
+Trading cards|Nicky McVee - Bronze|Peacock Bay, Vice City|-1311|-1890|4D65D19B
+Trading cards|Nicky McVee - Gold|Ocean Beach, Vice Beach|1273|1063|E0E929CF
+Trading cards|Nicky McVee - Silver|Watson Bay|-4500|-3344|62CB5E4A
+Trading cards|Nicole - Standard|Hamlet|-2692|-3175|BFE4BC01
+Trading cards|Nikkander Orlov - Purple|Waning Sands|-21|3626|584B55A6
+Trading cards|Nikkander Orlov - Silver|Mariana County|-3906|-3038|BAF3CBA4
+Trading cards|Nikkander Orlov - Yellow|Southside, Vice City|-1695|-2007|0D88F318
+Trading cards|Noah Marcus - Bronze|Rialto Islands|612|1219|FB9AD7FD
+Trading cards|Noah Marcus - Gold|Mariana County|-8097|-6628|F3979BFC
+Trading cards|Noah Marcus - Silver|Tequesta Retreat, Vice City|-281|-806|C1892BD4
+Trading cards|Officer XXX - Standard|Interstate 404, Port Gellhorn|-6380|3586|
+Trading cards|Oluwa Mohammed - Standard|Rockridge, Vice City|-1207|801|CCAC60B4
+Trading cards|Oskar Wolff - Dusty Pink|Capri|-6655|601|E9409A85
+Trading cards|Oskar Wolff - Silver|Vice Beach|1545|1601|6B51E43E
+Trading cards|Oskar Wolff - Teal|Waning Sands|-37|3236|954E7F7A
+Trading cards|Otis Adams - Orange|Vice Beach|1635|2043|67B0D772
+Trading cards|Otis Adams - Silver|Downtown, Vice City|-863|-112|52203263
+Trading cards|Otis Adams - Teal|Vice City International Airport|-2314|-748|A5789394
+Trading cards|Perla - Standard|Vice-Dale County|-2336|1472|1E0BB066
+Trading cards|President Blunt - Blue|Port Gellhorn|-6251|4745|7D979B09
+Trading cards|President Blunt - Red|Port Gellhorn|-6231|3326|A8B0F874
+Trading cards|President Blunt - White|Capri|-6864|623|8129963C
+Trading cards|President Quinn - Blue|Lummox County|-1847|7615|F9AF6CB0
+Trading cards|President Quinn - Red|Hamlet|-2948|-3148|FDB60EF0
+Trading cards|President Quinn - White|Lummox County|-4752|5972|8E20947F
+Trading cards|Pricilla Pace - Bronze|Mount Kalaga National Park, Lummox County|-2804|7472|3A249E68
+Trading cards|Pricilla Pace - Gold|Capri|-6391|504|181E0D88
+Trading cards|Pricilla Pace - Silver|Mariana County|-5903|-6154|773DF4D1
+Trading cards|Quinton Allen - Bronze|Frampton Islands|-2202|7970|C4F5A57B
+Trading cards|Quinton Allen - Gold|Emerald Springs|-4084|2039|70587277
+Trading cards|Quinton Allen - Silver|Ambrosia|-2808|4507|0C673DB7
+Trading cards|Randolph Topolski - Bronze|Bluegrass|-2737|-2595|45C22C5F
+Trading cards|Randolph Topolski - Gold|Tequesta, Vice City|-604|-924|FF4754A5
+Trading cards|Randolph Topolski - Silver|Kelly County|-5828|5258|4D6E3AA6
+Trading cards|Ratface - Blue|Mariana County|-3559|-2861|C6643117
+Trading cards|Ratface - Bronze|La Perle|-1164|1216|E5D65D0F
+Trading cards|Ratface - Gold|Ocean Beach, Vice Beach|1482|413|6060D25B
+Trading cards|Ratface - Maroon|Capri|-7482|353|537C3602
+Trading cards|Ratface - Purple|Lummox County|-1173|7188|8E8B1D58
+Trading cards|Ratface - Silver|Hamlet|-2568|-3432|0B092B1F
+Trading cards|Red White & Boom - Blue|Balsero, Vice City|-1857|446|
+Trading cards|Red White & Boom - Red|Emerald Springs|-4009|2124|
+Trading cards|Red White & Boom - White|Port Gellhorn|-6381|4199|
+Trading cards|Reggie Pierce - Standard|Rockridge, Vice City|-1552|1149|C4D94EC3
+Trading cards|Remy Herbert - Bright Orange|Key Lento|-2778|-6437|3E31C434
+Trading cards|Remy Herbert - Navy Blue|Capri|-7093|444|9975B46E
+Trading cards|Remy Herbert - Silver|Little Cuba, Vice City|-1141|208|0903D073
+Trading cards|Renata Vasquez - Dusty Pink|Decor District, Vice City|-273|2276|71832F73
+Trading cards|Renata Vasquez - Silver|Bluegrass|-2206|-2307|B2247035
+Trading cards|Renata Vasquez - Teal|Capri|-6190|-619|122217E0
+Trading cards|Ricardo Zamudio - Standard|Tisha-Wocka, Vice City|-2765|746|2B0478B0
+Trading cards|Rider Butler - Bronze|Balsero, Vice City|-2725|491|2F319DC8
+Trading cards|Rider Butler - Gold|Ocean Beach, Vice Beach|1468|761|D0866A27
+Trading cards|Rider Butler - Silver|Millport|-754|6199|2C8E62A1
+Trading cards|Right Wing - Blue|Kelly County|-5937|1444|E24CAA3B
+Trading cards|Right Wing - Bronze|Key Lento|-2017|-5351|E98E7441
+Trading cards|Right Wing - Gold|Salton, Vice City|-1665|-558|38777C4E
+Trading cards|Right Wing - Red|Bayside, Vice City|-468|1236|34AB35E4
+Trading cards|Right Wing - Red|Mariana County|-4100|-2359|34AB35E4
+Trading cards|Right Wing - Silver|Peacock Bay, Vice City|-1249|-1743|B6E2A9A7
+Trading cards|Right Wing - White|Lummox County|-3157|6965|C09F63A6
+Trading cards|Right Wing's Truck - Blue|Ambrosia|-2996|4649|9680E62C
+Trading cards|Right Wing's Truck - Red|Kelly County|-3975|4995|61B0E851
+Trading cards|Right Wing's Truck - White|Vice City International Airport|-2863|-1576|902A86A0
+Trading cards|Right vs. Left - Blue|Watson Bay|-4986|-3290|8EE535C9
+Trading cards|Right vs. Left - Red|Port Gellhorn|-6553|3226|4A9A3058
+Trading cards|Right vs. Left - White|Lummox County|-1429|6813|E5F55BAB
+Trading cards|Rion Yapa - Bright Orange|Leonard County|749|3266|83EF8755
+Trading cards|Rion Yapa - Navy Blue|Vice Beach|1088|2192|3EEE66D2
+Trading cards|Rion Yapa - Silver|Crosstown, Vice City|-917|888|48B77985
+Trading cards|Robbie Stine - Bronze|Catalan Key|-249|-2547|04730232
+Trading cards|Robbie Stine - Gold|La Perle|-666|1544|283423CB
+Trading cards|Robbie Stine - Silver|Lummox County|-4046|6902|C100A92C
+Trading cards|Sammy Woodsworth - Standard|Port Gellhorn|-6484|3618|92B95C68
+Trading cards|Samuel Buono - Deep Red|Tequesta, Vice City|-837|-806|EB7BC886
+Trading cards|Samuel Buono - Navy Blue|Watson Bay|-4434|-3294|93D74D62
+Trading cards|Samuel Buono - Silver|Mariana County|-4005|-2416|CA0AB1D0
+Trading cards|Santiago Lopez - Standard|Key Lento|-2392|-5577|5967ECC3
+Trading cards|Sapphire - Bronze|Kelly County|-3762|4212|4B19D735
+Trading cards|Sapphire - Gold|Mariana County|-5110|-2426|D346EB10
+Trading cards|Sapphire - Silver|Moreau|-3813|7694|B4F81009
+Trading cards|Seo-Jun Kim - Standard|Ocean Beach, Vice Beach|1435|1071|2A243A3A
+Trading cards|Serena - Bronze|Lummox County|-2441|6472|C9F76DE5
+Trading cards|Serena - Gold|Vice City|-1097|-2775|BBE76628
+Trading cards|Serena - Silver|Grayson|-5890|6573|F8FA6AB5
+Trading cards|Shovel - Standard|Port Gellhorn|-7611|3024|249C15DB
+Trading cards|Si-Woo Choo - Standard|Washington Beach, Vice Beach|1701|2576|0DE6A29A
+Trading cards|Side Effect - Light Blue|Port Gellhorn|-6513|3808|577D19CF
+Trading cards|Side Effect - Orange|Rockridge, Vice City|-1282|1000|0183CAF3
+Trading cards|Side Effect - Pink|Lummox County|-1236|7075|2A31FB5B
+Trading cards|Silver Age Betrayal - Blue|Ocean Beach, Vice Beach|1605|114|E40CC153
+Trading cards|Silver Age Betrayal - Maroon|Bobcat Key, Mariana County|-6777|-1044|8A96CD39
+Trading cards|Silver Age Betrayal - Purple|Watson Bay|-4483|-3039|7002A2B0
+Trading cards|Sione Apa - Deep Red|Tequesta, Vice City|-1028|-981|5E111556
+Trading cards|Sione Apa - Silver|Rockridge, Vice City|-999|1077|D4447384
+Trading cards|Sione Apa - Yellow|Grayson|-5668|6832|4DCDC1FF
+Trading cards|Skyla - Standard|Tequesta, Vice City|-1130|-977|759B992E
+Trading cards|Steven Kendricks - Standard|Ocean Beach, Vice Beach|1894|574|ACA237ED
+Trading cards|Sue Prettyman - Standard|Southside, Vice City|-1740|-1878|CE7AA2D1
+Trading cards|Swallow - Blue|Salton, Vice City|-1419|-1246|6F4582EE
+Trading cards|Swallow - Maroon|Salton, Vice City|-2208|154|3942BADA
+Trading cards|Swallow - Purple|Port Gellhorn|-6760|3797|9EBE8542
+Trading cards|Taylor Blanc - Standard|Southside, Vice City|-1679|-2179|34933F66
+Trading cards|Tayson Briggs - Standard|Salton, Vice City|-1349|-676|D2BDB53B
+Trading cards|Terrance Ericks - Bronze|La Perle|-988|1353|808E9D20
+Trading cards|Terrance Ericks - Gold|Salton, Vice City|-1358|-504|89637F50
+Trading cards|Terrance Ericks - Silver|Vice Decor District, Vice City|-383|2243|437A3781
+Trading cards|Terrence Jackson - Deep Red|Leonard County|-581|2641|4A34C251
+Trading cards|Terrence Jackson - Navy Blue|Mariana County|-4362|-1899|E39DDD8B
+Trading cards|Terrence Jackson - Silver|Lummox County|-1185|7023|D6D65E91
+Trading cards|The Educated Woman - Blue|Crosstown, Vice City|-774|660|CFD49D2A
+Trading cards|The Educated Woman - Red|Stockyard, Vice City|-256|1774|6D8A2B11
+Trading cards|The Educated Woman - White|Key Lento|-2341|-5640|4F9D7C7A
+Trading cards|The Ratster - Blue|Capri|-6838|546|DC4F3EF7
+Trading cards|The Ratster - Maroon|Lummox County|-1318|6934|8BBC3D32
+Trading cards|The Ratster - Purple||-3838|1639|5D9CB39A
+Trading cards|Thelma - Standard|Key Lento|-2644|-6033|56239D87
+Trading cards|They - Blue|Little Cuba, Vice City|-1062|217|1639E31A
+Trading cards|They - Red|Balsero, Vice City|-2824|551|E94D3E71
+Trading cards|They - White|Peacock Bay, Vice City|-1414|-1958|B3EFC003
+Trading cards|Thien Trinh - Bronze|Grayson|-5481|6899|30EB9E71
+Trading cards|Thien Trinh - Gold|Watson Bay|-5253|-3367|89599BE2
+Trading cards|Thien Trinh - Silver|Kelly County|-4978|2430|3E52546C
+Trading cards|Thunder Lee - Standard|Belville|-1137|2718|5E1B9C6E
+Trading cards|Todd Lang - Blue|Tequesta, Vice City|-1112|-875|098AF602
+Trading cards|Todd Lang - Maroon|Sundown|-406|4285|7AB1667C
+Trading cards|Todd Lang - Purple|Leonard County|-117|5257|EC017107
+Trading cards|Tracy - Standard|Salton, Vice City|-1242|-412|B1546AE4
+Trading cards|Tusi Taufua - Dusty Pink|Tequesta, Vice City|-1031|-1280|3DC133A9
+Trading cards|Tusi Taufua - Green|Lummox County|-5371|6977|F81CBCBC
+Trading cards|Tusi Taufua - Silver|Lummox County|-1186|7621|2ED124E7
+Trading cards|Tyson Brooks - Standard|Millport|-983|5991|C1DB695D
+Trading cards|Ulysses Whitlock - Bronze|Capri|-6892|286|0CBF5643
+Trading cards|Ulysses Whitlock - Gold|Ambrosia|-3257|4194|7628B200
+Trading cards|Ulysses Whitlock - Silver|Tequesta, Vice City|-737|-1271|7975FC3D
+Trading cards|Vaccerine - Light Blue|Hamlet|-2406|-3391|F33D98B8
+Trading cards|Vaccerine - Orange|Capri|-6877|145|108C0AF3
+Trading cards|Vaccerine - Pink|Capri|-6263|-709|6F8C53E3
+Trading cards|Vanessa - Bronze|Leonida|-2311|5984|011BCD1E
+Trading cards|Vanessa - Gold|Bayside, Vice City|-399|1273|CC1C0C00
+Trading cards|Vanessa - Silver|Salton, Vice City|-1365|-1166|8B84904F
+Trading cards|Vicki - Standard|Southside, Vice City|-1841|-2043|A8C93E54
+Trading cards|Victor Maravilla - Standard|Ambrosia|-3363|4130|88099F20
+Trading cards|Wenyen Deng - Standard|Watson Bay|-5136|-3524|EA3C7CE9
+Trading cards|Wokester - Blue|Key Lento|-2935|-6394|8F37D463
+Trading cards|Wokester - Maroon|Watson Bay|-4849|-3370|0EB577A1
+Trading cards|Wokester - Purple|La Perle, Vice City|-832|1713|FEF89DDA
+Trading cards|Xavier Gomez - Standard|Hamlet|-3006|-3245|95ACE1AA
+Trading cards|Zander Paton - Standard|Vinewood Beach|278|5111|03AA1C8B
+Trading cards|Zaria "RI RI" Luckett - Bronze|Balsero, Vice City|-2012|805|265C5333
+Trading cards|Zaria "RI RI" Luckett - Gold|Leonard County|234|5654|C5677F21
+Trading cards|Zaria "RI RI" Luckett - Silver|Port Gellhorn|-6576|3498|A5F95E1F
+Trading cards|iFred - Blue|Shoreline, Vice City|-25|96|1D5221B4
+Trading cards|iFred - Maroon|Watson Bay|-4912|-2879|AF84929F
+Trading cards|iFred - Purple|Balsero, Vice City|-2652|640|B239231E
+Meteorites|Lummox County||-2827|9223|
+Meteorites|Meteorites||-3261|9163|
+Meteorites|Meteorites||-3242|9136|
+Meteorites|Meteorites||-3211|9089|
+Meteorites|Lummox County||-2150|8967|
+Meteorites|Lummox County||-4393|8908|
+Meteorites|Hyde Island||-2747|8898|
+Meteorites|Lummox County||-2328|8863|
+Meteorites|Lummox County||-3059|8781|
+Meteorites|Lummox County||-4421|8739|
+Meteorites|Lummox County||-4685|8705|
+Meteorites|Frampton Islands||-1994|8685|
+Meteorites|Lummox County||-3417|8576|
+Meteorites|Lummox County||-3190|8572|
+Meteorites|Lummox County||-4956|8513|
+Meteorites|Lummox County||-2990|8410|
+Meteorites|Lummox County||-4554|8393|
+Meteorites|Frampton Islands||-1027|8392|
+Meteorites|Meteorites||-4323|8385|
+Meteorites|Lummox County||-3009|8382|
+Meteorites|Lummox County||-3425|8335|
+Meteorites|Frampton Islands||-1984|8330|
+Meteorites|Meteorites||-4557|8297|
+Meteorites|Frampton Islands||-2035|8282|
+Meteorites|Lummox County||-5014|8256|
+Meteorites|Lummox County||-5272|8130|
+Meteorites|Frampton Islands||-2106|8085|
+Meteorites|Meteorites||-4676|8013|
+Meteorites|Meteorites||-4488|7971|
+Meteorites|Frampton Islands||-1061|7890|
+Meteorites|Lummox County||-5422|7885|
+Meteorites|Moreau||-4237|7813|
+Meteorites|Lummox County||-1573|7779|
+Meteorites|Moreau||-3823|7732|
+Meteorites|Lummox County||-1041|7724|
+Meteorites|Leonida||-4461|7710|
+Meteorites|Lummox County||-675|7689|
+Meteorites|Mount Kalaga National Park||-3511|7665|
+Meteorites|Lummox County||-5924|7659|
+Meteorites|Lummox County||-4802|7647|
+Meteorites|Lummox County||-968|7597|
+Meteorites|Lummox County||-4962|7539|
+Meteorites|Lummox County||-5021|7430|
+Meteorites|Lummox County||-2485|7428|
+Meteorites|Lummox County||-5326|7355|
+Meteorites|Lummox County||-4840|7348|
+Meteorites|Lummox County||-5476|7338|
+Meteorites|Lummox County||-5553|7300|
+Meteorites|Lummox County||-3488|7298|
+Meteorites|Lummox County||-5814|7200|
+Meteorites|Lummox County||-2427|7139|
+Meteorites|Millport||-672|7114|
+Meteorites|Lummox County||-3032|7084|
+Meteorites|Lummox County||-2485|7052|
+Meteorites|Lummox County||-2758|7037|
+Meteorites|Lummox County||-2579|7001|
+Meteorites|Leonida||-4507|6925|
+Meteorites|Lummox County||-2154|6921|
+Meteorites|Lummox County||-6023|6872|
+Meteorites|Millport||-618|6863|
+Meteorites|Lummox County||-6061|6841|
+Meteorites|Lummox County||-5020|6838|
+Meteorites|Lummox County||-5035|6825|
+Meteorites|Lummox County||-2997|6825|
+Meteorites|Lummox County||-6256|6761|
+Meteorites|Lummox County||-4299|6681|
+Meteorites|Grayson, Lummox County||-5266|6675|
+Meteorites|Lummox County||-2918|6647|
+Meteorites|Meteorites||-6546|6613|
+Meteorites|Meteorites||-4802|6578|
+Meteorites|Lummox County||-4314|6560|
+Meteorites|Lummox County||-3690|6556|
+Meteorites|Millport||-480|6541|
+Meteorites|Lummox County||-4783|6536|
+Meteorites|Lummox County||-2763|6534|
+Meteorites|Meteorites||-4815|6532|
+Meteorites|Millport||-466|6528|
+Meteorites|Lummox County||-3463|6484|
+Meteorites|Lummox County||-2434|6454|
+Meteorites|Lummox County||-2433|6453|
+Meteorites|Little Hardin Island||507|6441|
+Meteorites|Grayson||-5790|6417|
+Meteorites|Meteorites||-7160|6409|
+Meteorites|Lummox County||-4224|6382|
+Meteorites|Lummox County||-2576|6382|
+Meteorites|Lummox County||-4271|6350|
+Meteorites|Lummox County||-3446|6350|
+Meteorites|Lummox County||-3462|6327|
+Meteorites|Meteorite Fragment - Mountain Campsite|Lummox County|-3150|6290|
+Meteorites|Little Hardin Island||776|6270|
+Meteorites|Lummox County||-5577|6269|
+Meteorites|Lummox County||-2846|6225|
+Meteorites|Lummox County||-4447|6208|
+Meteorites|Lummox County||-3200|6128|
+Meteorites|Lummox County||-3192|6111|
+Meteorites|Meteorites||-7348|6096|
+Meteorites|Switchback Point, Lummox County||-2869|6087|
+Meteorites|Lummox County||-24|6004|
+Meteorites|Lummox County||-4018|5968|
+Meteorites|Lummox County||-68|5896|
+Meteorites|Lummox County||-4584|5851|
+Meteorites|Lummox County||-4603|5837|
+Meteorites|Lummox County||-6794|5819|
+Meteorites|Meteorites||-7228|5813|
+Meteorites|Zephyr Islands, Lummox County||-7513|5783|
+Meteorites|Leonard County||247|5582|
+Meteorites|Zephyr Islands, Lummox County||-8285|5557|
+Meteorites|Meteorites||880|5543|
+Meteorites|Meteorites||841|5491|
+Meteorites|Leonard County||726|5474|
+Meteorites|Meteorites||887|5396|
+Meteorites|Meteorites||875|5278|
+Meteorites|Meteorites||-8303|5099|
+Meteorites|Meteorites||-8491|4938|
+Meteorites|Meteorite Fragment (Pond)|Waning Sands|391|4463|
+Meteorites|Meteorites||-8486|4213|
+Meteorites|Meteorites||-8460|4136|
+Meteorites|Meteorites||-8404|4011|
+Meteorites|Meteorite Fragment - Blue Shell Oyster Farms|Kelly County|-9276|3921|
+Meteorites|Meteorites||-8270|3866|
+Meteorites|Port Gellhorn||-7943|3805|
+Meteorites|Port Gellhorn||-7922|3783|
+Meteorites|Port Gellhorn||-8047|3781|
+Meteorites|Port Gellhorn||-7996|3781|
+Meteorites|Meteorites||-8303|3714|
+Meteorites|Meteorites||-8286|3647|
+Meteorites|Meteorites||-8391|3574|
+Meteorites|Meteorites||-8356|3439|
+Meteorites|Meteorites||-9654|3388|
+Meteorites|Vice City||1388|3377|
+Meteorites|Meteorites||-9637|3373|
+Meteorites|Meteorites||-9708|3357|
+Meteorites|Meteorites||-9683|3352|
+Meteorites|Kelly County||-8680|3283|
+Meteorites|Vice Beach||1497|3273|
+Meteorites|Vice Beach||1577|3261|
+Meteorites|Vice Beach||1523|3167|
+Meteorites|Meteorites||-8166|3158|
+Meteorites|Vice Beach||1592|3157|
+Meteorites|Meteorites||-8408|3147|
+Meteorites|Meteorites||-8863|3044|
+Meteorites|Meteorites||2041|2990|
+Meteorites|Meteorite Fragment - Grace Avenue|Belville|-1506|2987|
+Meteorites|Meteorites||2065|2872|
+Meteorites|Meteorites||2005|2865|
+Meteorites|Washington Beach, Vice Beach||1996|2826|
+Meteorites|Emerald Springs||-4281|2815|
+Meteorites|Emerald Springs||-4467|2801|
+Meteorites|Kelly County||-7838|2743|
+Meteorites|Emerald Springs||-4131|2739|
+Meteorites|Emerald Springs||-4554|2732|
+Meteorites|Emerald Springs||-4280|2718|
+Meteorites|Meteorites||-8823|2711|
+Meteorites|Emerald Springs||-4409|2707|
+Meteorites|Emerald Springs||-4335|2705|
+Meteorites|Emerald Springs||-4584|2700|
+Meteorites|Emerald Springs||-4207|2698|
+Meteorites|Emerald Springs||-4134|2692|
+Meteorites|Kelly County||-7830|2663|
+Meteorites|Meteorites||-8928|2655|
+Meteorites|Meteorites||-7686|2551|
+Meteorites|Meteorites||-8915|2548|
+Meteorites|Kelly County||-9129|2343|
+Meteorites|Meteorites||-8890|2284|
+Meteorites|Kelly County||-8745|2274|
+Meteorites|Meteorites||-8927|2238|
+Meteorites|Meteorites||-8808|2220|
+Meteorites|Leonard County||-1064|2107|
+Meteorites|Leonida||-9220|2102|
+Meteorites|Emerald Springs||-4085|2036|
+Meteorites|Kelly County||-7988|1939|
+Meteorites|Kelly County||-7803|1930|
+Meteorites|Meteorites||-8011|1889|
+Meteorites|Leonida||-9126|1851|
+Meteorites|Meteorites||-8017|1817|
+Meteorites|Gellhorn International Raceway||-7361|1699|
+Meteorites|Kelly County||-8732|1698|
+Meteorites|Kelly County||-8747|1669|
+Meteorites|Kelly County||-8745|1559|
+Meteorites|Meteorites||-8519|1507|
+Meteorites|Meteorites||-7722|1474|
+Meteorites|Meteorites||-7800|1453|
+Meteorites|Meteorites||-7817|1405|
+Meteorites|Meteorites||-8550|1383|
+Meteorites|Meteorites||2635|1136|
+Meteorites|Ocean Beach, Vice Beach||2595|1109|
+Meteorites|Kelly County||-7172|1089|
+Meteorites|Meteorites||2629|1084|
+Meteorites|Kelly County||-7177|1065|
+Meteorites|Meteorites||2673|1024|
+Meteorites|Capri||-7322|958|
+Meteorites|Leonida||-8156|933|
+Meteorites|Leonida||-8301|920|
+Meteorites|Leonida||-8199|914|
+Meteorites|Capri||-7246|898|
+Meteorites|Capri||-7232|843|
+Meteorites|Kelly County||-6393|700|
+Meteorites|Meteorites||-8762|498|
+Meteorites|Meteorites||-7886|362|
+Meteorites|Meteorites||-7870|234|
+Meteorites|Capri||-7784|205|
+Meteorites|Meteorites||-5651|150|
+Meteorites|Ocean Beach, Vice Beach||2507|50|
+Meteorites|Capri||-7704|46|
+Meteorites|Ocean Beach, Vice Beach||2533|-90|
+Meteorites|Belpoint||-7762|-511|
+Meteorites|Belpoint||-7545|-515|
+Meteorites|Belpoint||-7577|-588|
+Meteorites|Belpoint||-7594|-645|
+Meteorites|Belpoint||-7608|-740|
+Meteorites|Belpoint||-7614|-753|
+Meteorites|Belpoint||-7682|-794|
+Meteorites|Mariana County||-6420|-937|
+Meteorites|Meteorites||-7687|-1191|
+Meteorites|Mariana County||-7583|-1262|
+Meteorites|Meteorites||-7654|-1314|
+Meteorites|Dalton Island||2530|-1374|
+Meteorites|Dalton Island||2348|-1733|
+Meteorites|Dalton Island||2382|-1760|
+Meteorites|Meteorites||-7611|-1845|
+Meteorites|Meteorites||-7572|-1966|
+Meteorites|Meteorites||1612|-2312|
+Meteorites|Meteorites||1664|-2312|
+Meteorites|Meteorites||1758|-2318|
+Meteorites|Meteorites||-7504|-2507|
+Meteorites|Bobcat Key||-6500|-2595|
+Meteorites|Meteorites||-6971|-2800|
+Meteorites|Meteorites||-6893|-2861|
+Meteorites|Watson Bay||-5746|-2982|
+Meteorites|Meteorites||-6885|-3086|
+Meteorites|Meteorites||-6538|-3165|
+Meteorites|Meteorites||-6676|-3306|
+Meteorites|Meteorites||-6437|-3507|
+Meteorites|Meteorites||-5865|-3756|
+Meteorites|Mariana County||-7304|-3905|
+Meteorites|Mariana County||-7264|-3916|
+Meteorites|Mariana County||-4545|-4610|
+Meteorites|Meteorites||-7331|-4696|
+Meteorites|Meteorites||-7598|-4726|
+Meteorites|Meteorites||-7447|-4743|
+Meteorites|Meteorites||-7551|-4782|
+Meteorites|Meteorites||-7625|-4806|
+Meteorites|Mariana County||-6055|-4910|
+Meteorites|Meteorites||-505|-4941|
+Meteorites|Meteorites||-447|-4971|
+Meteorites|Meteorites||-474|-5055|
+Meteorites|Meteorites||-6989|-5155|
+Meteorites|Meteorites||-432|-5173|
+Meteorites|Meteorites||-7058|-5240|
+Meteorites|Meteorites||-7016|-5240|
+Meteorites|Mariana County||-7833|-5405|
+Meteorites|Meteorites||-599|-5464|
+Meteorites|Meteorites||-1102|-5465|
+Meteorites|Mariana County||-7683|-5576|
+Meteorites|Meteorites||-4892|-5595|
+Meteorites|Meteorites||-4559|-5670|
+Meteorites|Mariana County||-1403|-5671|
+Meteorites|Meteorites||-4834|-5684|
+Meteorites|Meteorites||-1004|-5750|
+Meteorites|Meteorite Fragment - Goose Key|Goose Key|-6614|-5806|
+Meteorites|Mariana County||-1808|-5856|
+Meteorites|Meteorites||-4679|-5876|
+Meteorites|Mariana County||-1472|-5975|
+Meteorites|Meteorites||-4270|-6026|
+Meteorites|Mariana County||-7748|-6030|
+Meteorites|Meteorites||-4536|-6144|
+Meteorites|Meteorites||-1291|-6179|
+Meteorites|Mariana County||-5756|-6208|
+Meteorites|Meteorites||-947|-6249|
+Meteorites|Key Lento||-3003|-6284|
+Meteorites|Meteorites||-801|-6361|
+Meteorites|Southwind||-6107|-6483|
+Meteorites|Meteorites||-775|-6591|
+Meteorites|Mariana County||-5753|-6617|
+Meteorites|Mariana County||-2515|-6623|
+Meteorites|Meteorites||-8638|-6659|
+Meteorites|Meteorites||-1274|-6673|
+Meteorites|Meteorites||-1509|-6677|
+Meteorites|Meteorites||-5534|-6698|
+Meteorites|Meteorites||-8670|-6718|
+Meteorites|Meteorites||-8767|-6749|
+Meteorites|Meteorites||-8797|-6758|
+Meteorites|Meteorites||-1353|-6758|
+Meteorites|Meteorite - Underwater Research||-8796|-6759|
+Meteorites|Meteorites||-1404|-6855|
+Meteorites|Meteorites||-1445|-6873|
+Meteorites|Mariana County||-2849|-7023|
+Meteorites|Meteorites||-2427|-7027|
+Meteorites|Mariana County||-2870|-7070|
+Meteorites|Meteorites||-1527|-7084|
+Meteorites|Mariana County||-2911|-7185|
+Meteorites|Mariana County||-6011|-7258|
+Meteorites|Mariana County||-6013|-7312|
+Meteorites|Mariana County||-5861|-7372|
+Meteorites|Abismo Key||-4470|-7435|
+Meteorites|Abismo Key||-5106|-7545|
+Meteorites|Abismo Key||-5127|-7567|
+Meteorites|Abismo Key||-5194|-7572|
+Meteorites|Abismo Key||-5331|-7606|
+Meteorites|Abismo Key||-4032|-7650|
+Meteorites|Abismo Key||-4742|-7667|
+Meteorites|Abismo Key||-3970|-7675|
+Meteorites|Meteorites||-4630|-7693|
+Meteorites|Meteorites||-4574|-7749|
+Meteorites|Mariana County||-3296|-7958|
+Luxury watches|Novak Laurent Haute Grandeur - Platinum & Lacquered Blue|Millport|-918|7115|E04D3AA7
+Luxury watches|Crowex Ambassador Sprunk - Platinum|Lummox County|-1919|6997|
+Luxury watches|B&G Ark Royal Quantum - Red - Ambrosia|Ambrosia|-2591|4100|
+Luxury watches|B&G Ark Royal Ashore Titanic - Black Rose|Waning Sands|-12|3513|
+Luxury watches|Crowex Octane 'Orca' - Kingpin Bowling|Port Gellhorn|-6378|3204|
+Luxury watches|B&G Ark Royal Quantum - Navy|Leaf Links, Vice Beach|879|2394|
+Luxury watches|Crowex Octane Kaleidoscope - Sapphires & Gold|Rialto Islands|802|1411|
+Luxury watches|Crowex Ambassador - Diamonds & Gold|Rialto Islands|424|1409|
+Luxury watches|B&G Ark Royal Ashore - Silver|Washington Beach, Vice Beach|2111|1397|
+Luxury watches|B&G Ark Royal Ashore Chronograph - Rose|Rialto Islands|652|1151|
+Luxury watches|Novak - Rockridge|Rockridge, Vice City|-1058|761|
+Luxury watches|Crowex Octane 'Midas' - Leonida Carrier Warehouse|Balsero, Vice City|-2313|693|
+Luxury watches|Crowex Ambassador 'Breakfast' - Marbelle Hotel|Crosstown, Vice City|-644|659|
+Luxury watches|B&G Ark Royal Ashore - Saber Shipping Facility|Balsero, Vice City|-1563|600|
+Luxury watches|Novak Laurent Argonaut - Steel|Capri|-7077|454|4314CA46
+Luxury watches|Crowex Ambassador - Diamonds & Platinum|Capri|-7433|441|
+Luxury watches|Crowex Ambassador - Casa Guardia|Little Cuba, Vice City|-1134|400|
+Luxury watches|Crowex Submerge - Yellow Gold & Green|Balsero, Vice City|-1748|338|1DBC24AC
+Luxury watches|B&G Ark Royal Ashore Croc-O-Dial - Seafoam|Capri|-7362|287|
+Luxury watches|Crowex Octane Bobby Ambrose|Capri|-6847|177|3CA00518
+Luxury watches|Crowex Submerge Ratface - Steel & Black|Ocean Beach, Vice Beach|1446|110|96BCBC6A
+Luxury watches|B&G Ark Royal Quantum - Red - Capri|Capri|-6632|67|
+Luxury watches|B&G Ark Royal Quantum - Red - West Capri|Capri|-6742|22|
+Luxury watches|Novak - Little Cuba|Little Cuba, Vice City|-1208|-40|
+Luxury watches|Novak Laurent Haute Grandeur - Platinum & Lacquered Green|Ocean Beach, Vice Beach|1586|-183|2DABD563
+Luxury watches|B&G Ark Royal Ashore Chronograph - Navy|Capri|-6657|-246|
+Luxury watches|Crowex Ambassador - Rose Gold|Port Vice City|241|-323|0F864F0D
+Luxury watches|B&G Ark Royal Ashore - Capri Sound||-8354|-327|
+Luxury watches|Crowex Octane Plutus - Platinum|Salton, Vice City|-1640|-581|2C012721
+Luxury watches|B&G Ark Royal Ashore Commodore - Battleship|Vice City International Airport|-2340|-804|
+Luxury watches|Novak Laurent Haute Grandeur - Platinum & Lacquered Red|Tequesta, Vice City|-1097|-836|1FAA9401
+Luxury watches|B&G Ark Royal Ashore Charlie - Ocean Fog|Dalton Island|1911|-1646|
+Luxury watches|Novak Laurent Argonaut - Kamar Devon Community Center|Southside, Vice City|-1692|-1968|
+Luxury watches|B&G Ark Royal Ashore - Southside Trap House|Southside, Vice City|-1714|-2156|
+Luxury watches|Novak Laurent Argonaut - Haute Fantaisie|Catalan Key|-447|-2788|
+Luxury watches|B&G Ark Royal Quantum - Watson Bay Safehouse|Mariana County|-4578|-2927|
+Luxury watches|Crowex Octane Elite - Palmer Fishing Warehouse|Watson Bay|-5388|-3113|
+Luxury watches|Novak Laurent Alcazar - Steel & Opaline Salmon|Key Lento|-1862|-5334|
+Luxury watches|B&G Ark Royal Quantum - Red - Key Lento|Key Lento|-1937|-5433|
+Doubloons|Lummox County||-117|6790|
+Doubloons|Lummox County||-118|6781|
+Doubloons|Lummox County||-123|6775|
+Doubloons|Lummox County||-127|6771|
+Doubloons|Lummox County||-150|6770|
+Doubloons|Leonard County||629|5067|
+Doubloons|Leonard County||658|5045|
+Doubloons|Doubloons||925|4726|
+Doubloons|Doubloons||899|4706|
+Doubloons|Doubloons||931|4683|
+Doubloons|Leonard County||1290|4045|
+Doubloons|Leonard County||1278|3940|
+Doubloons|Port Gellhorn||-7858|3805|
+Doubloons|Doubloons||-8159|3708|
+Doubloons|Doubloons||-8147|3331|
+Doubloons|Kelly County||-8339|2558|
+Doubloons|Kelly County||-8371|2289|
+Doubloons|Vice-Dale County||2415|2126|
+Doubloons|Vice-Dale County||2436|2079|
+Doubloons|Washington Beach, Vice Beach||2342|2002|
+Doubloons|Ocean Beach, Vice Beach||2376|1717|
+Doubloons|Doubloons||-8231|1447|
+Doubloons|Doubloons||-8529|1427|
+Doubloons|Doubloons||-8061|1374|
+Doubloons|Doubloons||-7916|440|
+Doubloons|Doubloons||-7901|409|
+Doubloons|Capri||-7699|-38|
+Doubloons|Capri||-7629|-74|
+Doubloons|Ocean Beach, Vice Beach||2564|-720|
+Doubloons|Ocean Beach, Vice Beach||2448|-871|
+Doubloons|Mariana County||-7228|-1514|
+Doubloons|Mariana County||-7253|-1670|
+Doubloons|Dalton Island||1404|-1911|
+Doubloons|Gloriana Key||1158|-2075|
+Doubloons|Gloriana Key||1116|-2092|
+Doubloons|Gloriana Key||1111|-2134|
+Doubloons|Gloriana Key||1023|-2249|
+Doubloons|Gloriana Key||1060|-2279|
+Doubloons|Gloriana Key||903|-2379|
+Doubloons|Mariana County||-6545|-2382|
+Doubloons|Mariana County||-6547|-2398|
+Doubloons|Mariana County||-6546|-2415|
+Doubloons|Catalan Key||198|-2427|
+Doubloons|Catalan Key||168|-2444|
+Doubloons|Catalan Key||173|-2449|
+Doubloons|Catalan Key||183|-2460|
+Doubloons|Gloriana Key||240|-2468|
+Doubloons|Doubloons||-6495|-2934|
+Doubloons|Doubloons||-6168|-3524|
+Doubloons|Doubloons||-420|-4244|
+Doubloons|Doubloons||-489|-4314|
+Doubloons|Doubloons||-440|-4344|
+Doubloons|Doubloons||-504|-4352|
+Doubloons|Doubloons||-6934|-4371|
+Doubloons|Doubloons||-445|-4426|
+Doubloons|Doubloons||-460|-4438|
+Doubloons|Doubloons||-406|-4472|
+Doubloons|Doubloons||-6832|-4498|
+Doubloons|Doubloons||-7116|-4599|
+Doubloons|Doubloons||-6466|-4655|
+Doubloons|Doubloons||-6467|-4686|
+Doubloons|Doubloons||-857|-4881|
+Doubloons|Doubloons||-860|-4918|
+Doubloons|Doubloons||-969|-4952|
+Doubloons|Key Lento||-1618|-5447|
+Doubloons|Key Lento||-1615|-5468|
+Doubloons|Mariana County||-1552|-5580|
+Doubloons|Doubloons||-1219|-5642|
+Doubloons|Doubloons||-4457|-5663|
+Doubloons|Doubloons||-1179|-5663|
+Doubloons|Doubloons||-4322|-5858|
+Doubloons|Doubloons||-4266|-5870|
+Doubloons|Doubloons||-4237|-5933|
+Doubloons|Doubloons||-4048|-6196|
+Doubloons|Doubloons||-1304|-6286|
+Doubloons|Doubloons||-1343|-6287|
+Doubloons|Doubloons||-1368|-6288|
+Doubloons|Doubloons||-1367|-6297|
+Doubloons|Doubloons||-1341|-6299|
+Doubloons|Doubloons||-3992|-6313|
+Doubloons|Doubloons||-4385|-6315|
+Doubloons|Maroon Key||-4064|-6642|
+Doubloons|Key Lento||-3605|-6707|
+Doubloons|Maroon Key||-4208|-6709|
+Doubloons|Mariana County||-2602|-6935|
+Doubloons|Mariana County||-2667|-6970|
+Doubloons|Mariana County||-2595|-6988|
+Doubloons|Mariana County||-2529|-6989|
+Doubloons|Doubloons||-2494|-7026|
+Doubloons|Mariana County||-3531|-7065|
+Doubloons|Mariana County||-3855|-7079|
+Doubloons|Mariana County||-3667|-7153|
+Doubloons|Mariana County||-3375|-7687|
+Doubloons|Mariana County||-3732|-7875|
+Doubloons|Mariana County||-3611|-7994|
+Doubloons|Mariana County||-3616|-8026|
+Doubloons|Mariana County||-3635|-8054|
+Doubloons|Mariana County||-3640|-8058|
+Doubloons|Mariana County||-3704|-8081|
+Cocaine flamingos|Cocaine flamingos||-4231|9407|
+Cocaine flamingos|Lummox County||-4074|8539|
+Cocaine flamingos|Lummox County||-3055|8371|
+Cocaine flamingos|Lummox County||-3052|8370|
+Cocaine flamingos|Lummox County||-5444|8327|
+Cocaine flamingos|Lummox County||-5433|8214|
+Cocaine flamingos|Lummox County||-5260|8110|
+Cocaine flamingos|Lummox County||-5293|8104|
+Cocaine flamingos|Lummox County||-5357|8100|
+Cocaine flamingos|Lummox County||-5319|8097|
+Cocaine flamingos|Lummox County||-5337|8090|
+Cocaine flamingos|Lummox County||-2570|8089|
+Cocaine flamingos|Cocaine flamingos||-4702|8014|
+Cocaine flamingos|Redhill||-3846|7463|
+Cocaine flamingos|Redhill||-3813|7439|
+Cocaine flamingos|Lummox County||-5500|6976|
+Cocaine flamingos|Lummox County||-3548|6566|
+Cocaine flamingos|Little Hardin Island||639|6123|
+Cocaine flamingos|Little Hardin Island||633|6114|
+Cocaine flamingos|Lummox County||-50|5768|
+Cocaine flamingos|Lummox County||-66|5745|
+Cocaine flamingos|Ambrosia||-2049|5102|
+Cocaine flamingos|Port Gellhorn||-5801|4871|
+Cocaine flamingos|Port Gellhorn||-6311|4432|
+Cocaine flamingos|Kelly County||-8077|4283|
+Cocaine flamingos|Ambrosia||-2667|4274|
+Cocaine flamingos|Port Gellhorn||-6455|4174|
+Cocaine flamingos|Ambrosia||-3411|4149|
+Cocaine flamingos|Port Gellhorn||-6414|4039|
+Cocaine flamingos|Ambrosia||-3307|4015|
+Cocaine flamingos|Port Gellhorn||-6761|3936|
+Cocaine flamingos|Waning Sands||112|3815|
+Cocaine flamingos|Ambrosia||-2322|3813|
+Cocaine flamingos|Port Gellhorn||-6952|3722|
+Cocaine flamingos|Port Gellhorn||-6512|3717|
+Cocaine flamingos|Leonida||-6286|3626|
+Cocaine flamingos|Vinewood Beach||875|3539|
+Cocaine flamingos|Vinewood Beach||810|3510|
+Cocaine flamingos|Waning Sands||5|3423|
+Cocaine flamingos|Waning Sands||12|3422|
+Cocaine flamingos|Port Gellhorn||-6474|3357|
+Cocaine flamingos|Ambrosia||-2288|3355|
+Cocaine flamingos|Waning Sands||106|3291|
+Cocaine flamingos|Belville||-1306|2987|
+Cocaine flamingos|Kelly County||-2873|2939|
+Cocaine flamingos|Port Gellhorn||-6451|2828|
+Cocaine flamingos|Belville||-1416|2708|
+Cocaine flamingos|Vice Decor District, Vice City||-273|2158|
+Cocaine flamingos|Vice Beach||1597|2025|
+Cocaine flamingos|La Perle, Vice City||-699|1837|
+Cocaine flamingos|Leonida||-1229|1595|
+Cocaine flamingos|La Perle, Vice City||-878|1474|
+Cocaine flamingos|Cocaine flamingos||-3903|1391|
+Cocaine flamingos|Cocaine flamingos||-3855|1346|
+Cocaine flamingos|La Perle, Vice City||-913|1242|
+Cocaine flamingos|Ocean Beach, Vice Beach||1559|1121|
+Cocaine flamingos|Rialto Islands||666|1052|
+Cocaine flamingos|Crosstown, Vice City||-561|1034|
+Cocaine flamingos|Crosstown, Vice City||-720|955|
+Cocaine flamingos|Balsero, Vice City||-1730|905|
+Cocaine flamingos|Tisha-Wocka, Vice City||-2829|825|
+Cocaine flamingos|Bayside, Vice City||-403|804|
+Cocaine flamingos|Tisha-Wocka, Vice City||-2889|726|
+Cocaine flamingos|Tisha-Wocka, Vice City||-2847|718|
+Cocaine flamingos|Rockridge, Vice City||-1185|697|
+Cocaine flamingos|Ocean Beach, Vice Beach||1667|662|
+Cocaine flamingos|Capri||-7200|619|
+Cocaine flamingos|Balsero, Vice City||-2766|607|
+Cocaine flamingos|Capri||-6996|599|
+Cocaine flamingos|Capri||-7116|583|
+Cocaine flamingos|Cocaine flamingos||-8757|499|
+Cocaine flamingos|Cocaine flamingos||-8750|488|
+Cocaine flamingos|Capri||-7131|442|
+Cocaine flamingos|Mariana County||-4835|217|
+Cocaine flamingos|Capri||-7056|134|
+Cocaine flamingos|Ocean Beach, Vice Beach||1680|108|
+Cocaine flamingos|Shoreline, Vice City||6|67|
+Cocaine flamingos|Capri||-6654|49|
+Cocaine flamingos|Vice City International Airport||-3772|22|
+Cocaine flamingos|Little Cuba, Vice City||-1277|-23|
+Cocaine flamingos|Cocaine flamingos||-8358|-327|
+Cocaine flamingos|Cocaine flamingos||-8644|-332|
+Cocaine flamingos|Cocaine flamingos||-8645|-344|
+Cocaine flamingos|Cocaine flamingos||-8672|-370|
+Cocaine flamingos|Belpoint||-7882|-496|
+Cocaine flamingos|Belpoint||-7977|-502|
+Cocaine flamingos|Belpoint||-8004|-513|
+Cocaine flamingos|Belpoint||-7978|-519|
+Cocaine flamingos|Salton, Vice City||-1151|-592|
+Cocaine flamingos|Salton, Vice City||-1357|-799|
+Cocaine flamingos|Tequesta, Vice City||-729|-1169|
+Cocaine flamingos|Gloriana Key||810|-1499|
+Cocaine flamingos|Catalan Key||17|-1648|
+Cocaine flamingos|Catalan Key||14|-1649|
+Cocaine flamingos|Peacock Bay, Vice City||-1135|-1903|
+Cocaine flamingos|Southside, Vice City||-1717|-1918|
+Cocaine flamingos|Southside, Vice City||-1954|-1960|
+Cocaine flamingos|Southside, Vice City||-1865|-2173|
+Cocaine flamingos|Peacock Bay, Vice City||-1384|-2322|
+Cocaine flamingos|Mariana County||-4756|-2409|
+Cocaine flamingos|Bluegrass||-2225|-2417|
+Cocaine flamingos|Watson Bay||-4936|-2977|
+Cocaine flamingos|Watson Bay||-4775|-2985|
+Cocaine flamingos|Watson Bay||-5090|-3028|
+Cocaine flamingos|Hamlet||-2736|-3063|
+Cocaine flamingos|Mariana County||-3992|-3077|
+Cocaine flamingos|Hamlet||-2698|-3280|
+Cocaine flamingos|Leonida||-3503|-3370|
+Cocaine flamingos|Mariana County||-3528|-3379|
+Cocaine flamingos|Watson Bay||-4771|-3418|
+Cocaine flamingos|Watson Bay||-5169|-3479|
+Cocaine flamingos|Hamlet||-2702|-3560|
+Cocaine flamingos|Peregrine Bay||-1939|-3827|
+Cocaine flamingos|Key Lento||-1638|-4849|
+Cocaine flamingos|Cocaine flamingos||-3861|-4970|
+Cocaine flamingos|Key Lento||-2130|-5192|
+Cocaine flamingos|Key Lento||-2182|-5797|
+Cocaine flamingos|Key Lento||-2757|-6105|
+Cocaine flamingos|Mariana County||-5926|-6178|
+Cocaine flamingos|Key Lento||-3000|-6317|
+Cocaine flamingos|Key Lento||-2897|-6539|
+Cocaine flamingos|Mariana County||-8047|-6790|
+Cocaine flamingos|Mariana County||-6159|-6978|
+Cocaine flamingos|Mariana County||-6173|-6991|
+Cocaine flamingos|Abismo Key||-4138|-7423|
+Hidden packages|Speed Boat Cocaine|Shoeless Keys|-3942|-4592|
+Hidden packages|Shrooms Stash (toilet)|Corsair Key|-947|-3997|
+Hidden packages|Three Bags of Cocaine (floating box)|Frampton Islands|-1222|8384|
+Hidden packages|Swamp Car Trunk Stash|Shoeless Keys|-3180|-4671|
+Hidden packages|Stranded Boat Cocaine|Buckskin Swamp|-3894|1610|
+Hidden packages|Weed Stash (boarded-up shack)|Emerald Springs|-3612|2075|
+Hidden packages|Tower Stash|Bobcat Key|-5188|-2061|
+Hidden packages|Dead Man's Wallet|Little Hardin Island|205|5381|
+Hidden packages|Pills Stash (gold mine)|Bonanza|-3896|8386|
+Hidden packages|Shrooms Stash|Emerald Springs|-4286|1948|
+Hidden packages|Cash Box|Bluegrass|-2627|-2134|
+Hidden packages|Cash in box south side of this building|Emerald Springs|-4028|2657|
+Hidden packages|Cocaine Bags (underwater)|Riquezas Keys|-7458|-5364|
+Hidden packages|Secret Bunker (tank)|Bobcat Key|-5710|-1639|
+Hidden packages|Weed (table behind the house)|Abismo Key|-5409|-7265|
+Hidden packages|Donnie's Sunken Boat (cocaine)|Corsair Key|-141|-3487|
+Hidden packages|Weed Packages|Ambrosia|-3936|4195|
+Hidden packages|Cocaine (underwater)|Corsair Key|-1001|-3968|
+Hidden packages|Weed (table with a bong)|Port Gellhorn|-6240|4768|
+Hidden packages|Cocaine (hot rod trunk)|Stockyard|-268|1867|
+Hidden packages|Shrooms (under the logs)|Grayson|-4846|6457|
+Hidden packages|Crate|Draper Island|-8515|4773|
+Hidden packages|Cash Box and Scuba Gear (garage)|Salton|-1098|-670|
+Hidden packages|Weed Bag|Rialto Islands|614|1169|
+Hidden packages|Weed (treehouse)|Emerald Springs|-4285|1982|
+Hidden packages|Dolphin Mailbox|Maroon Key|-2874|-6555|
+Hidden packages|Weed Stash (cabin)|Watson Bay|-4535|-2382|
+Hidden packages|Cocaine (green luggage bag)|Bobcat Key|-6810|-1064|
+Hidden packages|Harvest Market|Peacock Bay|-858|-1860|
+Hidden packages|Cash in fireplace|Moreau|-3648|7927|
+Hidden packages|Cash|Capri|-5749|-72|CD1039BD
+Hidden packages|Metal Box (with weed)|Frampton Islands|-2238|7948|
+Hidden packages|Cocaine (in the tree)|Shoeless Keys|-3321|-5298|
+Hidden packages|Weed Stash (big tree)|Little Hardin Island|535|6103|
+Hidden packages|Wooden Crate (Trauma Kit and Adrenaline)|Buckskin Swamp|-5135|423|
+Hidden packages|Four Bags of Cocaine (plane wreck)|Watson Bay|-6555|-4485|
+Hidden packages|Cocaine in Shallow Water|Frampton Islands|-2117|8035|
+Hidden packages|Toolbox (car wash)|Capri|-6873|566|
+Hidden packages|Drugs (on the table)|Bobcat Key|-4818|-1702|
+Hidden packages|Drugs (hovercraft)|Shoeless Keys|-3550|-5248|
+Hidden packages|Weed Package (shoreline)|Hamlet|-3959|-3400|
+Hidden packages|Cocaine Bag (boat)|Frampton Islands|-1060|8417|
+Hidden packages|EJ's Loot Bag|Ambrosia|-4801|4916|
+Hidden packages|Drug Camp|Shoeless Keys|-3231|-4829|
+Hidden packages|Cash Box (staff-only pallet room)|Downtown|-509|292|
+Hidden packages|Stash Bag (cartel boat, lower deck)|Bobcat Key|-7155|-2412|
+Hidden packages|Weed (ruins)|Grayson|-4616|6213|
+Hidden packages|Cocaine (bag in the bushes)|Frampton Islands|-2032|7596|
+Hidden packages|Cocaine (underwater pallet)|Abismo Key|-4990|-7361|
+Hidden packages|Pills Stash (by the railway)|Moreau|-4275|7545|
+Hidden packages|Drugs (backyard table)|North Beaches|328|4678|
+Hidden packages|Cocaine (sunken boat)|Millport|-218|6159|
+Hidden packages|Cocaine (grounded red boat)|Gloriana Key|857|-1686|
+Hidden packages|Shrooms (overturned truck)|Grayson|-4773|6564|
+Hidden packages|Wallet (yacht)|Vice Beach|1067|904|
+Hidden packages|Hanging Sofa|Moreau|-2775|6861|
+Hidden packages|Ecstasy (Burg Facility 3 vessel)|Sandbars|-9699|3314|
+Hidden packages|Shrooms (in the water)|Little Hardin Island|291|5616|
+Hidden packages|Cocaine in Sunken Car|Maroon Key|-3634|-6637|
+Hidden packages|Cocaine (two half bricks)|Vice Beach|1790|737|
+Hidden packages|Mailbox|Port Gellhorn|-6423|2730|
+Yellow loot boxes|Yellow box in Capri #8|Capri|-6585|895|
+Yellow loot boxes|Yellow box in Mariana County #33|Shoeless Keys|-3784|-5008|
+Yellow loot boxes|Yellow box in Thrillbilly Mud Club #4|Ambrosia|-4309|4040|
+Yellow loot boxes|Yellow box in Hamlet #11|Hamlet|-3214|-3050|
+Yellow loot boxes|Yellow box in Kelly County #54|Buckskin Swamp|-4829|572|
+Yellow loot boxes|Yellow box in Mariana County #34|Bluegrass|-4315|-1937|
+Yellow loot boxes|Yellow box in Kelly County #55|Buckskin Swamp|-3953|1875|
+Yellow loot boxes|Yellow box in Salton #5|Salton|-1570|-330|
+Yellow loot boxes|Yellow box in Mariana County #36|Key Lento|-3113|-6405|
+Yellow loot boxes|Yellow box in Port Gellhorn #42|Draper Island|-7668|5307|
+Yellow loot boxes|Yellow box in Stockyard #5|Stockyard|-390|1592|
+Yellow loot boxes|Yellow box in Leonard County #4|Little Hardin Island|500|6018|
+Yellow loot boxes|Yellow box in Lummox County #36|Millport|-1907|6291|
+Yellow loot boxes|Yellow box in Mount Kalaga #5|Moreau|-2757|7131|
+Yellow loot boxes|Yellow box (top of the tower)|Crosstown|-816|1155|
+Yellow loot boxes|Yellow box #302|Capri|-5425|398|
+Yellow loot boxes|Yellow box (behind the house)|Millport|-1130|7038|
+Yellow loot boxes|Yellow box (phone box, top floor)|Bluegrass|-3720|-651|
+Yellow loot boxes|Yellow box (side of the shed)|Millport|-936|6217|
+Yellow loot boxes|Yellow box (flower cart)|Zephyr Islands|-5855|5235|
+Yellow loot boxes|Yellow box (next to the container)|Vice City|434|373|
+Yellow loot boxes|Yellow box (small island)|Crude Islands|-8338|1976|
+Yellow loot boxes|Yellow box (billboard)|Maroon Key|-3435|-6745|
+Yellow loot boxes|Yellow box #326|Balsero|-2703|1445|
+Yellow loot boxes|Yellow box (construction site)|Waning Sands|-101|4254|
+Yellow loot boxes|Yellow box (warehouse)|La Perle|-1791|1833|
+Yellow loot boxes|Yellow box (BBQ)|Key Lento|-2093|-5777|
+Yellow loot boxes|Yellow box|Buckskin Swamp|-4827|1067|
+Yellow loot boxes|Yellow box (chair)|Port Gellhorn|-6480|4424|
+Yellow loot boxes|Yellow box (inside the building)|Bobcat Key|-4862|-1670|
+Yellow loot boxes|Yellow box (high up)|Belville|-2353|2607|
+Yellow loot boxes|Yellow box (upstairs)|Emerald Springs|-4260|1938|
+Yellow loot boxes|Yellow box #349|Capri|-7243|186|
+Yellow loot boxes|Yellow box|Hyde Island|-3045|8746|
+Yellow loot boxes|Yellow box (helipad)|Hamlet|-1979|-3540|
+Yellow loot boxes|Yellow box (desk)|Ambrosia|-3556|4027|
+Yellow loot boxes|Yellow box (back porch)|Grayson|-5620|6786|
+Yellow loot boxes|Yellow box (bridge station stairs)|Capri|-6822|708|
+Yellow loot boxes|Yellow box (La Perle)|Stockyard|-536|1607|
+Yellow loot boxes|Yellow box (shed)|Ambrosia|-3596|3633|
+Yellow loot boxes|Yellow box (flag)|Watson Bay|-4801|-3543|
+Yellow loot boxes|Yellow box (portable toilet)|Bobcat Key|-6542|-1242|
+Yellow loot boxes|Yellow box (fitting rooms)|Downtown|-252|431|
+Yellow loot boxes|Yellow box (pallets)|Ambrosia|-3459|5379|
+Yellow loot boxes|Yellow box (pier edge)|Little Hardin Island|490|6259|
+Yellow loot boxes|Yellow box (bucket and spade)|Dalton Island|2040|-1556|
+Yellow loot boxes|Yellow box (ladder)|Starfish Island|873|629|
+Yellow loot boxes|Yellow box (sunken boat)|Rialto Islands|584|1727|
+Yellow loot boxes|Yellow box (picnic spot)|Little Hardin Island|-126|5458|
+Yellow loot boxes|Yellow box (billboard on the hill)|Port Gellhorn|-6212|3420|
+Yellow loot boxes|Yellow box (under the bridge) #420|Shoeless Keys|-1759|-5115|
+Yellow loot boxes|Yellow box (pier piling)|Bonanza|-4506|8273|
+Yellow loot boxes|Yellow box #426|Balsero|-2399|1171|
+Yellow loot boxes|Yellow box (billboard)|Frampton Islands|-1872|7637|
+Yellow loot boxes|Yellow box (wooden shack)|Bonanza|-4127|8450|
+Yellow loot boxes|Yellow box (tanks)|Balsero|-1965|865|
+Yellow loot boxes|Yellow box (under the bridge)|Decor District|-715|2009|
+Yellow loot boxes|Yellow box (Sundown Private Airfield)|Waning Sands|-734|4321|
+Yellow loot boxes|Yellow box (small building)|Belville|-1016|3620|
+Yellow loot boxes|Yellow box (cave)|Little Hardin Island|458|5648|
+Yellow loot boxes|Yellow box #439|Balsero|-2620|479|
+Yellow loot boxes|Yellow box (lifeguard tower)|North Beaches|333|5013|
+Yellow loot boxes|Yellow box (Paper Boys factory)|Belville|-1043|2961|
+Yellow loot boxes|Yellow box #443|Bluegrass|-3152|-2671|
+Yellow loot boxes|Yellow box|Rockridge|-1096|646|
+Yellow loot boxes|Yellow box (red tent)|Zephyr Islands|-6555|6479|
+Yellow loot boxes|Yellow box (under the bridge) #455|Shoeless Keys|-2166|-4268|
+Yellow loot boxes|Yellow box (phone box, behind Ride & Glide)|Little Cuba|-1672|115|
+Yellow loot boxes|Yellow box #461|Millport|-1947|6946|
+Yellow loot boxes|Yellow box (horse stables)|Emerald Springs|-3738|2374|
+Yellow loot boxes|Yellow box (rooftop phone box)|Peacock Bay|-1590|-1804|
+Yellow loot boxes|Yellow box (large shed)|Emerald Springs|-3489|2570|
+Yellow loot boxes|Yellow box (sun house)|Emerald Springs|-3550|2458|
+Yellow loot boxes|Yellow box (horse training watch tower)|Emerald Springs|-3684|2623|
+Yellow loot boxes|Yellow box (mansion backyard bar)|Southside|-1453|-2541|
+Yellow loot boxes|Yellow box (2nd floor balcony)|Watson Bay|-4980|-3536|
+Yellow loot boxes|Yellow box (phone box) #474|Crude Islands|-8551|2259|
+Yellow loot boxes|Yellow box (in front of a small house)|Ambrosia|-3427|4583|
+Yellow loot boxes|Yellow box #483|Ambrosia|-4342|4730|
+Yellow loot boxes|Yellow box (behind two planks)|Grayson|-5819|6389|
+Yellow loot boxes|Yellow box (rooftop, up the ladder)|Salton|-1387|-461|
+Yellow loot boxes|Yellow box|Southwind|-7007|-5856|
+Yellow loot boxes|Yellow box (phone box on the wall)|Downtown|-63|24|
+Yellow loot boxes|Yellow box (behind a locked door)|Bluegrass|-2514|-2349|
+Yellow loot boxes|Yellow box (side of the building)|Catalan Key|-448|-1883|
+Yellow loot boxes|Yellow box (by the steel stairs)|Maroon Key|-4236|-6833|
+Yellow loot boxes|Yellow box (rooftop, take the lift)|Little Cuba|-1650|329|
+Yellow loot boxes|Yellow box (roof) #508|Ambrosia|-3286|4343|
+Yellow loot boxes|Yellow box (docks)|Tequesta Retreat|534|-710|
+Yellow loot boxes|Yellow box (on top of the construction)|La Perle|-643|1797|
+Yellow loot boxes|Yellow box (under the bridge, wrecked car)|Moreau|-2717|7479|
+Yellow loot boxes|Yellow box (under the racks)|Hamlet|-2907|-3419|
+Yellow loot boxes|Yellow box (between two cars)|Ambrosia|-3363|4400|
+Yellow loot boxes|Yellow box (jetty)|Watson Bay|-4322|-4141|
+Yellow loot boxes|Yellow box (Zephyr Islands campsite)|Zephyr Islands|-6520|6032|
+Yellow loot boxes|Yellow box (between the condos)|North Beaches|614|3864|
+Yellow loot boxes|Yellow box (radio tower phone box)|Bluegrass|-3016|-2030|
+Yellow loot boxes|Yellow box (homeless camp under the bridge)|Southside|-1655|-2579|
+Yellow loot boxes|Yellow box (under the wooden footbridge)|Buckskin Swamp|-4227|1677|
+Yellow loot boxes|Yellow box (shed)|Bluegrass|-2853|-2549|
+Yellow loot boxes|Yellow box (red container, construction site)|Capri|-5641|-40|
+Yellow loot boxes|Yellow box #544|Balsero|-2164|679|
+Yellow loot boxes|Yellow box|Port Gellhorn|-6478|3170|
+Yellow loot boxes|Yellow box in Port Vice City (Bus Station)|Waxman Island|448|-371|
+Yellow loot boxes|Yellow box (fresh eggs stall)|Port Gellhorn|-5757|4533|
+Yellow loot boxes|Yellow box (top of the antenna)|Waning Sands|-283|3638|
+Yellow loot boxes|Yellow box (near a campfire)|Zephyr Islands|-7000|5854|
+Yellow loot boxes|Yellow box (shed)|Moreau|-3486|7429|
+Yellow loot boxes|Yellow box (roof)|Bluegrass|-3257|-1262|
+Yellow loot boxes|Yellow box (in front of the vendor)|Belville|-1905|2799|
+Yellow loot boxes|Yellow box #569|Bluegrass|-4255|-1819|
+Yellow loot boxes|Yellow box (abandoned building entrance)|Hamlet|-3741|-2996|
+Yellow loot boxes|Yellow box (Lazer hangar)|Goose Key|-7258|-6454|
+Yellow loot boxes|Yellow box (construction site)|Ambrosia|-3353|3726|
+Yellow loot boxes|Yellow box (billboard)|Port Gellhorn|-6116|4468|
+Yellow loot boxes|Yellow box (top of the silo)|Balsero|-1783|834|
+Yellow loot boxes|Yellow box (12th floor, construction site)|Washington Beach|2001|1735|
+Yellow loot boxes|Yellow box #580|Balsero|-2109|540|
+Yellow loot boxes|Yellow box (sugar factory roof)|Ambrosia|-2794|3926|
+Yellow loot boxes|Yellow box|Downtown|-855|346|
+Yellow loot boxes|Yellow box (phone box)|Gloriana Key|198|-1686|
+Yellow loot boxes|Yellow box (small camp)|Frampton Islands|-2175|8110|
+Yellow loot boxes|Yellow box (beach)|Frampton Islands|-2007|8426|
+Yellow loot boxes|Yellow box (tunnel)|Ambrosia|-4038|5271|
+Yellow loot boxes|Yellow box (workshop)|La Perle|-1007|1184|
+Yellow loot boxes|Yellow box (beach, by The Steel Drop)|Frampton Islands|-1805|8034|
+Yellow loot boxes|Yellow box (rooftop)|Downtown|-548|-135|
+Yellow loot boxes|Yellow box (roof, left side)|Downtown|-803|416|
+Yellow loot boxes|Yellow box (behind the Mount Kalaga sign)|Moreau|-2699|6629|
+Yellow loot boxes|Yellow box (picnic table)|Catalan Key|-120|-2251|
+Yellow loot boxes|Yellow box (shed)|Emerald Springs|-4175|3697|
+Yellow loot boxes|Yellow box (top of the cell tower)|Downtown|-708|-17|
+Yellow loot boxes|Yellow box (portable toilet)|Rialto Islands|535|1204|
+Yellow loot boxes|Yellow box (camp by the river)|Port Gellhorn|-5574|4722|
+Yellow loot boxes|Yellow box (outside the building)|Gloriana Key|428|-1370|
+Yellow loot boxes|Yellow box #616|Millport|-429|6227|
+Yellow loot boxes|Yellow box #620|Millport|-1243|7239|
+Yellow loot boxes|Yellow box (tunnel)|Moreau|-2574|7277|
+Yellow loot boxes|Yellow box (dock, by the fuel pumps)|Peacock Bay|-834|-2165|
+Yellow loot boxes|Yellow box (beach, by the sunken boat)|Gloriana Key|1136|-1252|
+Yellow loot boxes|Yellow box (turtle toilet paper billboard)|Hamlet|-2260|-3263|
+Yellow loot boxes|Yellow box|Frampton Islands|-1955|8133|
+Yellow loot boxes|Yellow box (phone box) #641|Crude Islands|-8459|1990|
+Yellow loot boxes|Yellow box (inside a SCOOP container)|Tequesta Retreat|562|-805|
+Yellow loot boxes|Yellow box (campsite jetty)|Bobcat Key|-6426|-1399|
+Yellow loot boxes|Yellow box (billboard)|Salton|-923|-305|
+Yellow loot boxes|Yellow box (phone box)|Belville|-1150|2742|
+Yellow loot boxes|Yellow box (open barn)|Bluegrass|-2977|-1637|
+Yellow loot boxes|Yellow box (top of the tank)|Draper Island|-7504|5002|
+Yellow loot boxes|Yellow box (NOOSE station roof)|Draper Island|-7630|4790|
+Yellow loot boxes|Yellow box - (mansion beach chairs)|Peacock Bay|-925|-2768|
+Yellow loot boxes|Yellow box (shack)|Emerald Springs|-3929|3162|
+Yellow loot boxes|Yellow box (rail wagon)|Bonanza|-3955|8073|
+Yellow loot boxes|Yellow box (rooftop)|Tequesta Retreat|422|-735|
+Yellow loot boxes|Yellow box (Waning Sands)|Waning Sands|-66|4063|
+Yellow loot boxes|Yellow box (garage)|Bluegrass|-2998|-1761|
+Yellow loot boxes|Yellow box (roof)|Buckskin Swamp|-3457|718|
+Yellow loot boxes|Yellow box (rooftop)|Balsero|-2266|777|
+Yellow loot boxes|Yellow box (washed-up trash)|Zephyr Islands|-6611|6936|
+Yellow loot boxes|Yellow box (old mill tower)|Moreau|-3478|7630|
+Yellow loot boxes|Yellow box (trash near the bridge)|Zephyr Islands|-6301|5319|
+Yellow loot boxes|Yellow box (on the barrels)|Rialto Islands|852|1447|
+Yellow loot boxes|Yellow box (blue barrels)|Ambrosia|-3694|5596|
+Yellow loot boxes|Yellow box (roadside)|Millport|-2016|6305|
+Yellow loot boxes|Yellow box (large pier)|Dalton Island|1486|-1589|
+Yellow loot boxes|Yellow box (porch phone box)|Zephyr Islands|-5474|4995|
+Yellow loot boxes|Yellow box (riverside shack)|Buckskin Swamp|-2745|1914|
+Yellow loot boxes|Yellow box (phone box)|Corsair Key|-788|-3516|
+Yellow loot boxes|Yellow box (garage)|Vice City|376|424|
+Yellow loot boxes|Yellow box (phone box)|Watson Bay|-4913|-2491|
+Yellow loot boxes|Yellow box (rooftop phone box)|Balsero|-2391|370|
+Yellow loot boxes|Yellow box (pier phone boxes)|Dalton Island|1561|-1712|
+Yellow loot boxes|Yellow box (balcony corner)|Dalton Island|1515|-702|
+Yellow loot boxes|Yellow box (garage)|Dalton Island|1425|-688|
+Yellow loot boxes|Yellow box (riverbank)|Frampton Islands|-1782|7767|
+Yellow loot boxes|Yellow box (small tin boxes)|Draper Island|-8398|4873|
+Yellow loot boxes|Yellow box (gravestone)|Millport|-1225|6646|
+Yellow loot boxes|Yellow box (phone box)|Balsero|-2274|13|
+Yellow loot boxes|Yellow box (power station)|Capri|-6532|825|
+Yellow loot boxes|Yellow box (roof across from Caffe Bello)|Capri|-6683|279|
+Yellow loot boxes|Yellow box (roof, on top of a wall)|Bayside|-534|1535|
+Yellow loot boxes|Yellow box (Ride & Glide roof)|Balsero|-1780|119|
+Yellow loot boxes|Yellow box (tower by the train car)|Ambrosia|-2572|3481|
+Yellow loot boxes|Yellow box (dock corner)|Ambrosia|-2530|4346|
+Yellow loot boxes|Yellow box (by the yellow container)|Buckskin Swamp|-2957|1811|
+Yellow loot boxes|Yellow box (top of the arch)|Vice Beach|1250|613|
+Yellow loot boxes|Yellow box (phone box, loading bay)|Little Cuba|-1623|348|
+Yellow loot boxes|Yellow box (shed)|Capri|-6181|877|
+Yellow loot boxes|Yellow box (by the tires)|Buckskin Swamp|-2981|1824|
+Yellow loot boxes|Yellow box (house corner)|Leaf Links|774|3294|
+Yellow loot boxes|Yellow box (Millport, top of the stairs)|Millport|-649|6512|
+Yellow loot boxes|Yellow box (phone box)|Hamlet|-2087|-2966|
+Yellow loot boxes|Yellow box #784|Ambrosia|-3462|5102|
+Yellow loot boxes|Yellow box (end of the pier)|Ambrosia|-1630|4451|
+Yellow loot boxes|Yellow box (desk)|Millport|-437|5799|
+Yellow loot boxes|Yellow box (top of the sign)|Buckskin Swamp|-4964|71|
+Yellow loot boxes|Yellow box (rooftop phone box)|Vice Beach|1321|1326|
+Yellow loot boxes|Yellow box (roof) #799|Ambrosia|-2297|4015|
+Yellow loot boxes|Yellow box (fallen log)|Ambrosia|-4912|4660|
+Yellow loot boxes|Yellow box (garage shelf)|Gloriana Key|837|-2173|
+Yellow loot boxes|Yellow box (hall table)|Little Cuba|-1400|290|
+Yellow loot boxes|Yellow box (house by the orange farm)|Emerald Springs|-3834|3072|
+Yellow loot boxes|Yellow box (construction site, behind the pallet)|Waning Sands|-654|4733|
+Yellow loot boxes|Yellow box (roof, under the stairs)|Tequesta|-1110|-1175|
+Yellow loot boxes|Yellow box (rocks)|Grayson|-5707|6820|
+Yellow loot boxes|Yellow box (inside, by the pipes)|Bluegrass|-2617|-2699|
+Yellow loot boxes|Yellow box (outdoors)|Bluegrass|-2421|-2469|
+Yellow loot boxes|Yellow box (woods)|Ambrosia|-2748|5913|
+Yellow loot boxes|Yellow box (powerplant shed)|Belville|-1650|2998|
+Yellow loot boxes|Yellow box (in front of the house)|Millport|-1147|6236|
+Yellow loot boxes|Yellow box (Hog House billboard)|Buckskin Swamp|-5516|986|
+Yellow loot boxes|Yellow box (top of the tower)|Rockridge|-1043|708|
+Yellow loot boxes|Yellow box (Ledford Motorcycle Workshop)|Grayson|-5354|6794|
+Yellow loot boxes|Yellow box (Balsero billboard)|Balsero|-2158|292|
+Yellow loot boxes|Yellow box (ledge under the bridge)|Ambrosia|-2548|5347|
+Yellow loot boxes|Yellow box (electrical room)|Bobcat Key|-5297|-1132|
+Yellow loot boxes|Yellow box (behind the wall by the power box)|Peacock Bay|-1292|-2348|
+Yellow loot boxes|Yellow box (glowing portacabin)|Little Hardin Island|-294|5524|
+Yellow loot boxes|Yellow box (phone box)|Moreau|-3160|7289|
+Yellow loot boxes|Yellow box (dock)|Frampton Islands|-2057|7163|
+Yellow loot boxes|Yellow box (phone box on the white shed)|Catalan Key|-563|-3022|
+Yellow loot boxes|Yellow box (top of the silo)|Ambrosia|-2507|3937|
+Yellow loot boxes|Yellow box (billboard corner)|Crosstown|-571|989|
+Yellow loot boxes|Yellow box (start of the pier)|Frampton Islands|-1861|7169|
+Yellow loot boxes|Yellow box (roof)|Southside|-1956|-2418|
+Yellow loot boxes|Yellow box (top of the stairs)|Buckskin Swamp|-4257|-836|
+Yellow loot boxes|Yellow box (employee-only shed)|Hamlet|-3517|-2949|
+Yellow loot boxes|Yellow box (silo wall)|Balsero|-1878|773|
+Yellow loot boxes|Yellow box (crate by the red garage)|Ambrosia|-3706|5571|
+Yellow loot boxes|Yellow box (Chomp Stop shoreline)|Buckskin Swamp|-3294|1305|
+Yellow loot boxes|Yellow box (porch)|Bluegrass|-3244|-1814|
+Yellow loot boxes|Yellow box (top of the tank)|Balsero|-2487|697|
+Yellow loot boxes|Yellow box (hangar)|Goose Key|-7290|-6381|
+Yellow loot boxes|Yellow box (fuel storage)|Goose Key|-7165|-6760|
+Yellow loot boxes|Yellow box (APC hangar)|Goose Key|-7287|-6935|
+Yellow loot boxes|Yellow box (portable toilet)|Watson Bay|-4355|-3362|
+Yellow loot boxes|Yellow box (water tower)|Watson Bay|-5009|-2500|
+Yellow loot boxes|Yellow box (next to two chairs)|Capri|-6855|1160|
+Yellow loot boxes|Yellow box (phone box)|Key Lento|-2551|-5978|
+Yellow loot boxes|Yellow box #911|Capri|-6796|1719|
+SCOOP containers|SCOOP containers||-4238|9414|
+SCOOP containers|Lummox County||-3149|8633|
+SCOOP containers|Frampton Islands||-1662|8443|
+SCOOP containers|Lummox County||-5254|8090|
+SCOOP containers|Lummox County||-5371|8085|
+SCOOP containers|Lummox County||-3578|7850|
+SCOOP containers|Lummox County||-1124|7612|
+SCOOP containers|Mount Kalaga National Park||-3484|7552|
+SCOOP containers|Lummox County||-5314|7347|
+SCOOP containers|Lummox County||-1465|7322|
+SCOOP containers|Millport||-837|7107|
+SCOOP containers|Millport||-888|7049|
+SCOOP containers|Lummox County||-3690|6945|
+SCOOP containers|Lummox County||-5454|6921|
+SCOOP containers|Lummox County||-4164|6890|
+SCOOP containers|Grayson||-5407|6861|
+SCOOP containers|Leonida||-4558|6860|
+SCOOP containers|Millport||-689|6648|
+SCOOP containers|Millport||-870|6612|
+SCOOP containers|Millport||-1038|6592|
+SCOOP containers|Millport||-1095|6502|
+SCOOP containers|Lummox County||-1931|6485|
+SCOOP containers|Millport||-1273|6399|
+SCOOP containers|Lummox County||-1967|6014|
+SCOOP containers|Leonida||-2461|5889|
+SCOOP containers|Zephyr Islands, Lummox County||-7509|5767|
+SCOOP containers|Leonida||-2452|5737|
+SCOOP containers|Kelly County||-3702|5642|
+SCOOP containers|Kelly County||-4309|5590|
+SCOOP containers|Kelly County||-4395|5585|
+SCOOP containers|Kelly County||-3873|5358|
+SCOOP containers|Kelly County||-5571|5334|
+SCOOP containers|Kelly County||-6119|5230|
+SCOOP containers|Port Gellhorn||-7302|5185|
+SCOOP containers|Port Gellhorn||-7577|5148|
+SCOOP containers|Kelly County||-4054|5044|
+SCOOP containers|SCOOP containers||-8484|4830|
+SCOOP containers|Ambrosia||-2750|4771|
+SCOOP containers|Port Gellhorn||-5970|4760|
+SCOOP containers|Port Gellhorn||-6356|4480|
+SCOOP containers|Ambrosia||-3223|4467|
+SCOOP containers|Ambrosia||-3369|4447|
+SCOOP containers|Sundown, Waning Sands||-795|4421|
+SCOOP containers|Port Gellhorn||-6081|4370|
+SCOOP containers|Port Gellhorn||-7854|4330|
+SCOOP containers|Waning Sands||113|4314|
+SCOOP containers|Kelly County||-5711|4259|
+SCOOP containers|SCOOP containers||-4652|4195|
+SCOOP containers|Port Gellhorn||-7838|4121|
+SCOOP containers|Ambrosia||-2835|4106|
+SCOOP containers|Waning Sands||-271|4083|
+SCOOP containers|Kelly County||-5172|4069|
+SCOOP containers|Port Gellhorn||-6741|4031|
+SCOOP containers|Ambrosia||-3010|4010|
+SCOOP containers|Ambrosia||-2477|4008|
+SCOOP containers|Port Gellhorn||-6743|3925|
+SCOOP containers|Port Gellhorn||-6525|3901|
+SCOOP containers|Leonard County||-688|3835|
+SCOOP containers|Port Gellhorn||-6653|3716|
+SCOOP containers|Kelly County||-5435|3713|
+SCOOP containers|Port Gellhorn||-6430|3707|
+SCOOP containers|Port Gellhorn||-6229|3680|
+SCOOP containers|Leonard County||-1037|3660|
+SCOOP containers|Allied Crystal, Ambrosia||-3563|3639|
+SCOOP containers|Port Gellhorn||-6652|3638|
+SCOOP containers|Port Gellhorn||-6400|3522|
+SCOOP containers|Port Gellhorn||-7225|3467|
+SCOOP containers|Port Gellhorn||-6235|3458|
+SCOOP containers|Port Gellhorn||-6404|3415|
+SCOOP containers|Port Gellhorn||-6354|3370|
+SCOOP containers|Port Gellhorn||-6560|3328|
+SCOOP containers|Waning Sands||394|3314|
+SCOOP containers|Port Gellhorn||-6406|3248|
+SCOOP containers|Allied Crystal, Ambrosia||-2864|3245|
+SCOOP containers|Waning Sands||109|3235|
+SCOOP containers|Kelly County||-7752|3187|
+SCOOP containers|Kelly County||-4130|3124|
+SCOOP containers|Allied Crystal, Ambrosia||-3079|3118|
+SCOOP containers|Allied Crystal, Ambrosia||-3001|3069|
+SCOOP containers|Kelly County||-3893|3003|
+SCOOP containers|Port Gellhorn||-6385|2980|
+SCOOP containers|Catalan Bay||963|2844|
+SCOOP containers|Catalan Bay||981|2780|
+SCOOP containers|Organic Food Market, Belville||-1471|2775|
+SCOOP containers|Kelly County||-3152|2773|
+SCOOP containers|Port Gellhorn||-6343|2732|
+SCOOP containers|SCOOP containers||-5042|2725|
+SCOOP containers|SCOOP containers||-5070|2709|
+SCOOP containers|Kelly County||-9395|2696|
+SCOOP containers|Port Gellhorn||-6646|2649|
+SCOOP containers|Ambrosia||-2386|2555|
+SCOOP containers|Port Gellhorn||-6739|2497|
+SCOOP containers|Gellhorn International Raceway||-5187|2386|
+SCOOP containers|Port Gellhorn||-6774|2341|
+SCOOP containers|Vice Decor District, Vice City||-240|2275|
+SCOOP containers|Vice Decor District, Vice City||-407|2266|
+SCOOP containers|Leonard County||-577|2264|
+SCOOP containers|Vice Decor District, Vice City||34|2257|
+SCOOP containers|Leonard County||-834|2242|
+SCOOP containers|Port Gellhorn||-6027|2183|
+SCOOP containers|Vice Beach||943|2169|
+SCOOP containers|Vice Decor District, Vice City||48|2114|
+SCOOP containers|Vice Decor District, Vice City||-175|2016|
+SCOOP containers|Leonard County||-1796|2005|
+SCOOP containers|Kelly County||-7702|1973|
+SCOOP containers|Kelly County||-7563|1945|
+SCOOP containers|Kelly County||-7475|1892|
+SCOOP containers|Kelly County||-4763|1865|
+SCOOP containers|Kelly County||-4703|1861|
+SCOOP containers|Kelly County||-5103|1820|
+SCOOP containers|Kelly County||-5100|1820|
+SCOOP containers|Kelly County||-5101|1819|
+SCOOP containers|Washington Beach, Vice Beach||1993|1762|
+SCOOP containers|Kelly County||-5310|1623|
+SCOOP containers|Kelly County||-5308|1622|
+SCOOP containers|Kelly County||-5098|1621|
+SCOOP containers|Kelly County||-4994|1618|
+SCOOP containers|Kelly County||-5099|1609|
+SCOOP containers|Kelly County||-5098|1608|
+SCOOP containers|Emerald Springs||-3210|1496|
+SCOOP containers|Crosstown, Vice City||-656|1477|
+SCOOP containers|Vice-Dale County||-2339|1472|
+SCOOP containers|Crosstown, Vice City||-471|1465|
+SCOOP containers|La Perle||-1302|1366|
+SCOOP containers|Crosstown, Vice City||-572|1343|
+SCOOP containers|La Perle, Vice City||-999|1328|
+SCOOP containers|La Perle, Vice City||-949|1251|
+SCOOP containers|Crosstown, Vice City||-545|1164|
+SCOOP containers|La Perle, Vice City||-1023|1151|
+SCOOP containers|Gellhorn International Raceway||-6240|1150|
+SCOOP containers|Leonard County||-2476|1144|
+SCOOP containers|La Perle, Vice City||-962|1142|
+SCOOP containers|Leonard County||-2189|1137|
+SCOOP containers|Ocean Beach, Vice Beach||1535|1075|
+SCOOP containers|Rockridge, Vice City||-971|1052|
+SCOOP containers|Balsero, Vice City||-2105|920|
+SCOOP containers|Balsero||-2319|858|
+SCOOP containers|Rockridge, Vice City||-1628|829|
+SCOOP containers|Tisha-Wocka, Vice City||-2525|817|
+SCOOP containers|Balsero, Vice City||-1673|797|
+SCOOP containers|Balsero, Vice City||-1695|786|
+SCOOP containers|Balsero, Vice City||-1666|758|
+SCOOP containers|Balsero, Vice City||-1657|757|
+SCOOP containers|Balsero, Vice City||-2232|750|
+SCOOP containers|Rockridge, Vice City||-1554|742|
+SCOOP containers|Rockridge, Vice City||-1523|732|
+SCOOP containers|Balsero, Vice City||-1847|695|
+SCOOP containers|Balsero, Vice City||-2330|685|
+SCOOP containers|Crosstown, Vice City||-593|666|
+SCOOP containers|Rockridge, Vice City||-1481|635|
+SCOOP containers|Balsero, Vice City||-2816|554|
+SCOOP containers|Starfish Island||1007|547|
+SCOOP containers|Ocean Beach, Vice Beach||1360|547|
+SCOOP containers|Balsero, Vice City||-1648|543|
+SCOOP containers|Balsero, Vice City||-2313|508|
+SCOOP containers|Capri||-6769|504|
+SCOOP containers|Buckskin||-4097|470|
+SCOOP containers|Buckskin||-3992|458|
+SCOOP containers|Balsero, Vice City||-2149|456|
+SCOOP containers|Downtown, Vice City||-829|444|
+SCOOP containers|Balsero, Vice City||-2144|441|
+SCOOP containers|Balsero, Vice City||-1995|440|
+SCOOP containers|Balsero, Vice City||-2145|427|
+SCOOP containers|Balsero, Vice City||-1755|420|
+SCOOP containers|Downtown, Vice City||-498|328|
+SCOOP containers|Balsero, Vice City||-2095|318|
+SCOOP containers|Salton, Vice City||-1583|298|
+SCOOP containers|Little Cuba, Vice City||-1431|273|
+SCOOP containers|Salton, Vice City||-1530|264|
+SCOOP containers|Downtown, Vice City||-847|253|
+SCOOP containers|Downtown, Vice City||-646|235|
+SCOOP containers|SCOOP containers||-4253|198|
+SCOOP containers|Vice-Dale County||1079|2|
+SCOOP containers|Vice City International Airport||-3282|-11|
+SCOOP containers|Vice City||-4071|-24|
+SCOOP containers|Salton, Vice City||-1389|-29|
+SCOOP containers|Ocean Beach, Vice Beach||1613|-49|
+SCOOP containers|Mariana County||-5388|-64|
+SCOOP containers|Salton, Vice City||-1411|-129|
+SCOOP containers|Capri||-6263|-168|
+SCOOP containers|Salton, Vice City||-1342|-185|
+SCOOP containers|Salton, Vice City||-1324|-229|
+SCOOP containers|Port Vice City||932|-253|
+SCOOP containers|Downtown, Vice City||-972|-265|
+SCOOP containers|Mariana County||-6044|-270|
+SCOOP containers|SCOOP containers||-4935|-293|
+SCOOP containers|Port Vice City||242|-326|
+SCOOP containers|Capri||-6345|-328|
+SCOOP containers|Salton, Vice City||-1265|-341|
+SCOOP containers|Port Vice City||384|-363|
+SCOOP containers|Downtown, Vice City||-1158|-380|
+SCOOP containers|SCOOP containers||-4820|-391|
+SCOOP containers|Port Vice City||1152|-410|
+SCOOP containers|Downtown, Vice City||-1139|-423|
+SCOOP containers|SCOOP containers||-4737|-425|
+SCOOP containers|Port Vice City||720|-481|
+SCOOP containers|Downtown, Vice City||-1125|-484|
+SCOOP containers|Downtown, Vice City||-1117|-492|
+SCOOP containers|Mariana County||-6242|-537|
+SCOOP containers|Mariana County||-5479|-556|
+SCOOP containers|Salton, Vice City||-1154|-589|
+SCOOP containers|Capri||-5972|-593|
+SCOOP containers|Port Vice City||1300|-643|
+SCOOP containers|Tequesta, Vice City||-663|-726|
+SCOOP containers|Port Vice City||503|-735|
+SCOOP containers|Mariana County||-3723|-765|
+SCOOP containers|Salton, Vice City||-1532|-806|
+SCOOP containers|Dalton Island||1774|-893|
+SCOOP containers|Tequesta Retreat, Vice City||-147|-899|
+SCOOP containers|Dalton Island||1605|-905|
+SCOOP containers|Tequesta Retreat, Vice City||-153|-911|
+SCOOP containers|Tequesta Retreat, Vice City||-159|-913|
+SCOOP containers|Dalton Island||1777|-922|
+SCOOP containers|Salton, Vice City||-1582|-969|
+SCOOP containers|Vice City||-1613|-970|
+SCOOP containers|Dalton Island||1862|-1015|
+SCOOP containers|Vice City International Airport||-1828|-1024|
+SCOOP containers|Dalton Island||1966|-1030|
+SCOOP containers|Vice City International Airport||-1852|-1037|
+SCOOP containers|SCOOP containers||-5865|-1044|
+SCOOP containers|Mariana County||-3540|-1050|
+SCOOP containers|Dalton Island||1945|-1056|
+SCOOP containers|Mariana County||-5034|-1086|
+SCOOP containers|Mariana County||-5476|-1090|
+SCOOP containers|Dalton Island||2030|-1095|
+SCOOP containers|Dalton Island||2014|-1150|
+SCOOP containers|Gloriana Key||579|-1223|
+SCOOP containers|Bobcat Key, Mariana County||-6514|-1245|
+SCOOP containers|Gloriana Key||447|-1332|
+SCOOP containers|Gloriana Key||402|-1394|
+SCOOP containers|Mariana County||-4023|-1396|
+SCOOP containers|Vice City International Airport||-1870|-1491|
+SCOOP containers|SCOOP containers||-4821|-1674|
+SCOOP containers|Gloriana Key||783|-1775|
+SCOOP containers|Gloriana Key||799|-1777|
+SCOOP containers|Gloriana Key||783|-1785|
+SCOOP containers|Catalan Key||156|-1830|
+SCOOP containers|Peacock Bay, Vice City||-1396|-1831|
+SCOOP containers|Mariana County||-3534|-2023|
+SCOOP containers|Mariana County||-4422|-2027|
+SCOOP containers|Southside, Vice City||-2019|-2034|
+SCOOP containers|Southside, Vice City||-2038|-2049|
+SCOOP containers|Southside, Vice City||-2028|-2056|
+SCOOP containers|Mariana County||-3945|-2058|
+SCOOP containers|Mariana County||-3901|-2060|
+SCOOP containers|Bluegrass||-3030|-2069|
+SCOOP containers|Bluegrass||-2575|-2171|
+SCOOP containers|Bluegrass||-3122|-2205|
+SCOOP containers|Southside, Vice City||-1892|-2217|
+SCOOP containers|Mariana County||-3733|-2218|
+SCOOP containers|SCOOP containers||-5261|-2238|
+SCOOP containers|Southside, Vice City||-1729|-2303|
+SCOOP containers|Southside, Vice City||-1697|-2410|
+SCOOP containers|Bluegrass||-2166|-2424|
+SCOOP containers|Watson Bay||-6005|-2442|
+SCOOP containers|Bluegrass||-2245|-2542|
+SCOOP containers|Mariana County||-5781|-2596|
+SCOOP containers|Bluegrass||-2595|-2611|
+SCOOP containers|Peacock Bay, Vice City||-1476|-2658|
+SCOOP containers|Mariana County||-5714|-2699|
+SCOOP containers|Hamlet||-2870|-2762|
+SCOOP containers|Hamlet||-2871|-2763|
+SCOOP containers|Hamlet||-2395|-2822|
+SCOOP containers|Prison, Hamlet||-2640|-2844|
+SCOOP containers|Prison, Hamlet||-2643|-2845|
+SCOOP containers|Peregrine Bay||-1830|-2852|
+SCOOP containers|Watson Bay||-5233|-2857|
+SCOOP containers|Hamlet||-2235|-2862|
+SCOOP containers|Catalan Key||-669|-2866|
+SCOOP containers|Hamlet||-2815|-2880|
+SCOOP containers|Hamlet||-2813|-2880|
+SCOOP containers|Catalan Key||-655|-2882|
+SCOOP containers|Mariana County||-3572|-2934|
+SCOOP containers|Vice City||-1195|-2984|
+SCOOP containers|Mariana County||-4150|-2985|
+SCOOP containers|Hamlet||-2043|-3022|
+SCOOP containers|Watson Bay||-4992|-3084|
+SCOOP containers|Hamlet||-2412|-3111|
+SCOOP containers|Watson Bay||-5171|-3156|
+SCOOP containers|Watson Bay||-5164|-3187|
+SCOOP containers|Watson Bay||-4559|-3230|
+SCOOP containers|Watson Bay||-4582|-3247|
+SCOOP containers|Watson Bay||-4978|-3304|
+SCOOP containers|Vice-Dale County||-1408|-3367|
+SCOOP containers|Peregrine Bay||-1902|-3403|
+SCOOP containers|Hamlet||-2767|-3517|
+SCOOP containers|Hamlet||-2843|-3524|
+SCOOP containers|Hamlet||-2900|-3527|
+SCOOP containers|Hamlet||-2927|-3532|
+SCOOP containers|Hamlet||-3065|-3546|
+SCOOP containers|Hamlet||-2319|-3566|
+SCOOP containers|Hamlet||-2654|-3618|
+SCOOP containers|Hamlet||-2572|-3709|
+SCOOP containers|Hamlet||-2523|-3918|
+SCOOP containers|Peregrine Bay||-1877|-4053|
+SCOOP containers|Peregrine Bay||-1931|-4085|
+SCOOP containers|Mariana County||-3947|-4113|
+SCOOP containers|Grassrivers||-3281|-5202|
+SCOOP containers|Grassrivers||-3298|-5232|
+SCOOP containers|Key Lento||-1939|-5520|
+SCOOP containers|Key Lento||-2197|-5584|
+SCOOP containers|Key Lento||-2256|-5659|
+SCOOP containers|Key Lento||-2554|-6155|
+SCOOP containers|Mariana County||-7330|-6206|
+SCOOP containers|Mariana County||-7728|-6540|
+SCOOP containers|Mariana County||-7993|-6640|
+SCOOP containers|Key Lento||-3228|-6751|
+SCOOP containers|Mariana County||-6269|-6781|
+SCOOP containers|Mariana County||-8091|-6804|
+Ahol street art|Geographies of Trash - TVs|Vice Decor District, Vice City|-383|2289|
+Ahol street art|Geographies of Trash - Cones|Vice Decor District, Vice City|1|2255|
+Ahol street art|Geographies of Trash - Buckets|Vice Decor District, Vice City|-244|2239|
+Ahol street art|Geographies of Trash - Containers|Vice Beach|1492|2181|
+Ahol street art|Geographies of Trash - Containers|Decor District, Vice City|-432|2140|
+Ahol street art|Geographies of Trash - TVs|Vice Beach|1547|2077|
+Ahol street art|Geographies of Trash - Chairs|Vice Decor District, Vice City|-181|2044|
+Ahol street art|Geographies of Trash - Wheels|La Perle, Vice City|-602|1912|
+Ahol street art|Geographies of Trash - Containers|Stockyard, Vice City|-437|1864|
+Ahol street art|Geographies of Trash - Chairs|Vice Beach|1546|1766|
+Ahol street art|Geographies of Trash - Cones|La Perle, Vice City|-572|1754|
+Ahol street art|Geographies of Trash - Containers|Vice Beach|1747|1750|
+Ahol street art|Geographies of Trash - Buckets|Washington Beach, Vice Beach|1910|1702|
+Ahol street art|Geographies of Trash - Containers|La Perle, Vice City|-681|1683|
+Ahol street art|Geographies of Trash - Cones|Crosstown, Vice City|-453|1665|
+Ahol street art|Geographies of Trash - TVs|La Perle|-941|1644|
+Ahol street art|Geographies of Trash - Buckets|La Perle, Vice City|-1060|1564|
+Ahol street art|Geographies of Trash - Wheels|Crosstown, Vice City|-614|1496|
+Ahol street art|Geographies of Trash - Containers|Washington Beach, Vice Beach|2075|1470|
+Ahol street art|Geographies of Trash - Mattresses|La Perle, Vice City|-1141|1468|
+Ahol street art|Geographies of Trash - Mattresses|Crosstown, Vice City|-448|1465|
+Ahol street art|Geographies of Trash - Pallets|Ocean Beach, Vice Beach|1373|1441|
+Ahol street art|Geographies of Trash - Mattresses|La Perle, Vice City|-860|1382|
+Ahol street art|Geographies of Trash - TVs|Ocean Beach, Vice Beach|1686|1378|
+Ahol street art|Geographies of Trash - Armchairs|Bayside, Vice City|-348|1369|
+Ahol street art|Geographies of Trash - Fridges|La Perle, Vice City|-1019|1345|
+Ahol street art|Geographies of Trash - Tires|La Perle, Vice City|-1166|1282|
+Ahol street art|Geographies of Trash - Fridges|Ocean Beach, Vice Beach|1820|1273|
+Ahol street art|Geographies of Trash - Fridges|Ocean Beach, Vice Beach|1595|1271|
+Ahol street art|Geographies of Trash - Armchairs|Ocean Beach, Vice Beach|1359|1245|
+Ahol street art|Geographies of Trash - Chairs|Crosstown, Vice City|-725|1219|
+Ahol street art|Geographies of Trash - Chairs|La Perle, Vice City|-1317|1212|
+Ahol street art|Geographies of Trash - Tires|La Perle, Vice City|-945|1184|
+Ahol street art|Geographies of Trash - Wheels|La Perle, Vice City|-1052|1182|
+Ahol street art|Geographies of Trash - Containers|Crosstown, Vice City|-568|1171|
+Ahol street art|Geographies of Trash - Fridges|Crosstown, Vice City|-586|1143|
+Ahol street art|Geographies of Trash - Armchairs|Ocean Beach, Vice Beach|1686|1141|
+Ahol street art|Geographies of Trash - Containers|Ocean Beach, Vice Beach|1690|1092|
+Ahol street art|Geographies of Trash - Buckets|Ocean Beach, Vice Beach|1828|1087|
+Ahol street art|Geographies of Trash - Pallets|Ocean Beach, Vice Beach|1528|1071|
+Ahol street art|Geographies of Trash - TVs|Bayside, Vice City|-467|1037|
+Ahol street art|Geographies of Trash - Wheels|Rockridge, Vice City|-1271|1003|
+Ahol street art|Geographies of Trash - Chairs|Ocean Beach, Vice Beach|1642|964|
+Ahol street art|Geographies of Trash - Tires|Crosstown, Vice City|-774|940|
+Ahol street art|Geographies of Trash - Pallets|Ocean Beach, Vice Beach|1966|910|
+Ahol street art|Geographies of Trash - Wheels|Downtown, Vice City|-887|852|
+Ahol street art|Geographies of Trash - Armchairs|Bayside, Vice City|-497|829|
+Ahol street art|Geographies of Trash - Tires|Rockridge, Vice City|-1393|825|
+Ahol street art|Geographies of Trash - TVs|Ocean Beach, Vice Beach|1685|807|
+Ahol street art|Geographies of Trash - Mattresses|Ocean Beach, Vice Beach|1952|799|
+Ahol street art|Geographies of Trash - Cones|Rockridge, Vice City|-1087|788|
+Ahol street art|Geographies of Trash - Containers|Ocean Beach, Vice Beach|1796|769|
+Ahol street art|Geographies of Trash - Tires|Ocean Beach, Vice Beach|1377|679|
+Ahol street art|Geographies of Trash - Armchairs|Rockridge, Vice City|-1308|667|
+Ahol street art|Geographies of Trash - Pallets|Crosstown, Vice City|-583|650|
+Ahol street art|Geographies of Trash - TVs|Ocean Beach, Vice Beach|1351|639|
+Ahol street art|Geographies of Trash - Wheels|Rockridge, Vice City|-1239|587|
+Ahol street art|Geographies of Trash - Buckets|Ocean Beach, Vice Beach|1800|580|
+Ahol street art|Geographies of Trash - Pallets|Ocean Beach, Vice Beach|1477|495|
+Ahol street art|Geographies of Trash - Chairs|Downtown, Vice City|-800|458|
+Ahol street art|Geographies of Trash - Fridges|Downtown, Vice City|-733|454|
+Ahol street art|Geographies of Trash - Buckets|Ocean Beach, Vice Beach|1366|428|
+Ahol street art|Geographies of Trash - Armchairs|Little Cuba, Vice City|-1226|413|
+Ahol street art|Geographies of Trash - Fridges|Balsero, Vice City|-1710|386|
+Ahol street art|Geographies of Trash - Cones|Ocean Beach, Vice Beach|1624|386|
+Ahol street art|Geographies of Trash - Cones|Downtown, Vice City|-560|377|
+Ahol street art|Geographies of Trash - Mattresses|Little Cuba, Vice City|-1291|330|
+Ahol street art|Geographies of Trash - Pallets|Ocean Beach, Vice Beach|1466|318|
+Ahol street art|Geographies of Trash - Containers|Ocean Beach, Vice Beach|1868|318|
+Ahol street art|Geographies of Trash - Containers|Downtown, Vice City|-673|303|
+Ahol street art|Geographies of Trash - Cones|Downtown, Vice City|-851|258|
+Ahol street art|Geographies of Trash - Armchairs|Ocean Beach, Vice Beach|1780|257|
+Ahol street art|Geographies of Trash - Containers|Little Cuba, Vice City|-1090|108|
+Ahol street art|Geographies of Trash - Cones|Ocean Beach, Vice Beach|1645|90|
+Ahol street art|Geographies of Trash - Mattresses|Ocean Beach, Vice Beach|1855|34|
+Ahol street art|Geographies of Trash - Mattresses|Salton, Vice City|-1527|-30|
+Ahol street art|Geographies of Trash - Buckets|Ocean Beach, Vice Beach|1596|-32|
+Ahol street art|Geographies of Trash - Wheels|Little Cuba, Vice City|-1216|-45|
+Ahol street art|Geographies of Trash - Wheels|Downtown, Vice City|-591|-70|
+Ahol street art|Geographies of Trash - Wheels|Little Cuba, Vice City|-1170|-95|
+Ahol street art|Geographies of Trash - Containers|Downtown, Vice City|-686|-118|
+Ahol street art|Geographies of Trash - Chairs|Downtown, Vice City|-493|-171|
+Ahol street art|Geographies of Trash - Containers|Ocean Beach, Vice Beach|1885|-236|
+Ahol street art|Geographies of Trash - Pallets|Downtown, Vice City|-696|-277|
+Ahol street art|Geographies of Trash - Tires|Downtown, Vice City|-899|-290|
+Ahol street art|Geographies of Trash - Cones|Downtown, Vice City|-1028|-363|
+Ahol street art|Geographies of Trash - Pallets|Downtown, Vice City|-464|-378|
+Ahol street art|Geographies of Trash - Cones|Salton, Vice City|-1355|-435|
+Ahol street art|Geographies of Trash - Fridges|Salton, Vice City|-1315|-466|
+Ahol street art|Geographies of Trash - Pallets|Ocean Beach, Vice Beach|2005|-483|
+Ahol street art|Geographies of Trash - Cones|Downtown, Vice City|-707|-544|
+Ahol street art|Geographies of Trash - Mattresses|Salton, Vice City|-1234|-700|
+Ahol street art|Geographies of Trash - Pallets|Salton, Vice City|-1195|-709|
+Ahol street art|Geographies of Trash - Tires|Salton, Vice City|-1583|-715|
+Ahol street art|Geographies of Trash - Buckets|Tequesta, Vice City|-1117|-885|
+Ahol street art|Geographies of Trash - Buckets|Salton, Vice City|-1315|-965|
+Ahol street art|Geographies of Trash - Chairs|Tequesta, Vice City|-868|-983|
+Ahol street art|Geographies of Trash - Mattresses|Tequesta, Vice City|-1181|-1013|
+Ahol street art|Geographies of Trash - Tires|Tequesta, Vice City|-650|-1246|
+Ahol street art|Geographies of Trash - TVs|Tequesta, Vice City|-1209|-1285|
+Ahol street art|Geographies of Trash - Buckets|Salton, Vice City|-1460|-1317|
+Ahol street art|Geographies of Trash - Cones|Tequesta, Vice City|-952|-1428|
+Ahol street art|Geographies of Trash - Containers|Peacock Bay, Vice City|-1299|-1484|
+Ahol street art|Geographies of Trash - Fridges|Peacock Bay|-1135|-1588|
+Ahol street art|Geographies of Trash - Pallets|Peacock Bay, Vice City|-1250|-1721|
+Ahol street art|Geographies of Trash - Pallets|Southside, Vice City|-1719|-1762|
+Ahol street art|Geographies of Trash - Fridges|Peacock Bay, Vice City|-1149|-1776|
+Ahol street art|Geographies of Trash - Buckets|Peacock Bay, Vice City|-1361|-1871|
+Ahol street art|Geographies of Trash - Cones|Southside, Vice City|-1804|-2061|
+Ahol street art|Geographies of Trash - Mattresses|Southside, Vice City|-1894|-2098|
+Ahol street art|Geographies of Trash - Pallets|Southside, Vice City|-1773|-2179|
+Ahol street art|Geographies of Trash - Chairs|Peacock Bay|-1114|-2239|
+1010 murals|Ocean Beach, Vice Beach||1385|1369|
+1010 murals|Downtown, Vice City||-664|964|
+1010 murals|Rockridge, Vice City||-1331|741|
+1010 murals|Downtown, Vice City||-483|-122|
+1010 murals|Downtown, Vice City||-495|-476|
+WAiNK scans|Landmarks: Bonanza Giant|Moreau|-4123|8147|
+WAiNK scans|Landmarks: Outlaw's Cabin|Lummox County|-3574|8128|
+WAiNK scans|Curiosities: Wreck of the Meerwunder|Lummox County|-5357|8080|
+WAiNK scans|Curiosities: C0-B8 Fairing|Lummox County|-5421|7891|
+WAiNK scans|Curiosities: C0-B8 Engine|Moreau|-4215|7817|
+WAiNK scans|Curiosities: C0-B8 Debris|Lummox County|-5932|7656|
+WAiNK scans|Sculptures: Junkyard T-Rex|Lummox County|-2658|7541|
+WAiNK scans|Landmarks: Lawton Co. Paper Mill|Lummox County|-4078|7394|
+WAiNK scans|Curiosities: Fossilized Prints|Leonida|-4388|7376|
+WAiNK scans|Sculptures: Chariot to Valhalla|Leonida|-4839|7055|
+WAiNK scans|Landmarks: Tallaloko Amphitheater|Lummox County|-2499|7049|
+WAiNK scans|Curiosities: Intriguing Substance|Lummox County|-1299|6927|
+WAiNK scans|Landmarks: Grayson Assembly|Grayson|-5497|6894|
+WAiNK scans|Sculptures: Mother Rushwood|Millport|-949|6850|
+WAiNK scans|Curiosities: Pet Cemetery|Lummox County|-5625|6603|
+WAiNK scans|Curiosities: Fairy Lane|Grayson, Lummox County|-5448|6587|
+WAiNK scans|Peewees Billboards: Peewees Billboard - Lummox County|Lummox County|-5019|6513|
+WAiNK scans|Landmarks: Kalaga Lookout|Lummox County|-4110|6433|
+WAiNK scans|Landmarks: Grayson Cairns|Lummox County|-4259|6344|
+WAiNK scans|Landmarks: St. Lucia Lighthouse|Little Hardin Island|659|6321|
+WAiNK scans|Curiosities: Imperial Spanish Ruins|Lummox County|-4592|6197|
+WAiNK scans|Curiosities: Lovers Lookout|Lummox County|-4990|5964|
+WAiNK scans|Sculptures: Monument of Leonidan Supremacy|Kelly County|-5871|5543|
+WAiNK scans|Peewees Billboards: Peewees Billboard - Leonard County|Leonard County|-1561|5485|
+WAiNK scans|Landmarks: Hoffman Observatory|Kelly County|-4426|5358|
+WAiNK scans|Landmarks: Unidentified Building|Leonard County|132|5294|
+WAiNK scans|Landmarks: Farmer Scrumpy's Apple Orchard|Kelly County|-5835|5293|
+WAiNK scans|Sculptures: Thrillbilly Mascot|Kelly County|-4838|4356|
+WAiNK scans|Landmarks: Old Goliath|Ambrosia|-3365|4244|
+WAiNK scans|Curiosities: Spaceship House|Ambrosia|-3197|4074|
+WAiNK scans|Curiosities: Dino Golf|Kelly County|-4514|3829|
+WAiNK scans|Curiosities: Anti Sugar Residence|Allied Crystal, Ambrosia|-3192|3745|
+WAiNK scans|Sculptures: Monument Of Leonida|Kelly County|-5926|3591|
+WAiNK scans|Landmarks: Howe Dairy Farm's Big Udder|Kelly County|-5047|3387|
+WAiNK scans|Landmarks: Wild Hog Point Radar Base|Port Gellhorn|-7515|3243|
+WAiNK scans|Landmarks: Gellhorn Fun Fair|Port Gellhorn|-6528|3233|
+WAiNK scans|Landmarks: Tucker's Citrus Farms Water Tower|Kelly County|-3914|2967|
+WAiNK scans|Sculptures: Neptune Rises|Washington Beach, Vice Beach|1285|2749|
+WAiNK scans|Curiosities: Selkie Hole|Emerald Springs|-4527|2690|
+WAiNK scans|Curiosities: Belville Topiary|Belville|-1109|2633|
+WAiNK scans|Landmarks: Sky Ride|Emerald Springs|-4185|2630|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Washington Beach 1|Washington Beach, Vice Beach|1319|2566|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Washington Beach 2|Washington Beach, Vice Beach|1670|2280|
+WAiNK scans|Curiosities: Deserted Home|Emerald Springs|-4082|2036|
+WAiNK scans|Sculptures: Gimme All Your Oil|Vice Decor District, Vice City|-115|2021|
+WAiNK scans|Curiosities: Camp Moonflower|Emerald Springs|-4116|1879|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Washington Beach 3|Washington Beach, Vice Beach|2015|1854|
+WAiNK scans|Curiosities: Hovercraft Crash|Leonida|-9114|1795|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Washington Beach 4|Vice Beach|1618|1795|
+WAiNK scans|Sculptures: Catalan Blvd Garden|Bayside, Vice City|-211|1640|
+WAiNK scans|Sculptures: Princess Robot Bubblegum Statue|Washington Beach, Vice Beach|1987|1563|
+WAiNK scans|Sculptures: Vice Museum of Art Sculpture|Washington Beach, Vice Beach|1831|1449|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Washington Beach 5|Washington Beach, Vice Beach|2022|1444|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Ocean Beach 1|Ocean Beach, Vice Beach|1336|1276|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Ocean Beach 2|Ocean Beach, Vice Beach|1599|1226|
+WAiNK scans|Sculptures: Buckskin Swamp Totem|Buckskin|-4145|1163|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Ocean Beach 3|Ocean Beach, Vice Beach|1840|1133|
+WAiNK scans|Landmarks: Fleeca Field|Rockridge, Vice City|-1475|1017|
+WAiNK scans|Peewees Billboards: Peewees Billboard - Vice-Dale County|Vice-Dale County|-2807|977|
+WAiNK scans|Sculptures: Blanco Memorial|Salton Memorial Island, Vice-Dale County|792|930|
+WAiNK scans|Sculptures: FLAM Gummies|Bayside, Vice City|-113|692|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Ocean Beach 4|Ocean Beach, Vice Beach|1755|654|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Ocean Beach 5|Ocean Beach, Vice Beach|1292|646|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Ocean Beach 6|Ocean Beach, Vice Beach|1644|499|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Ocean Beach 7|Ocean Beach, Vice Beach|1943|483|
+WAiNK scans|Landmarks: Sahara Arena|Shoreline, Vice City|-367|477|
+WAiNK scans|Sculptures: The Grand Turkey of Capri|Capri|-6631|396|
+WAiNK scans|Curiosities: Promotional Sand Vehicles|Ocean Beach, Vice Beach|2007|316|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Ocean Beach 8|Ocean Beach, Vice Beach|1513|144|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Ocean Beach 9|Ocean Beach, Vice Beach|1908|132|
+WAiNK scans|Landmarks: Dock Ring|Shoreline, Vice City|21|131|
+WAiNK scans|Curiosities: Halloween House|Capri|-6698|60|
+WAiNK scans|Landmarks: IAA's Friends of Freedom|Downtown, Vice City|-371|-84|
+WAiNK scans|No Flusher Tags: No Flusher Tag - Ocean Beach 10|Ocean Beach, Vice Beach|1895|-264|
+WAiNK scans|Sculptures: Large Lure|Ocean Beach, Vice Beach|1565|-318|
+WAiNK scans|Landmarks: Downtown Periscope|Shoreline, Vice City|-332|-327|
+WAiNK scans|Sculptures: Leonida Snow|Shoreline, Vice City|-380|-388|
+WAiNK scans|Landmarks: Vice City Sign|Vice City International Airport|-3767|-458|
+WAiNK scans|Landmarks: Belpoint Lighthouse|Belpoint|-7977|-500|
+WAiNK scans|Sculptures: Pixel Fountain|Tequesta|-755|-870|
+WAiNK scans|Curiosities: Big Entrance|Dalton Island|1861|-1349|
+WAiNK scans|Peewees Billboards: Peewees Billboard - Mariana County||-4594|-1624|
+WAiNK scans|Curiosities: Mermaid Display|Catalan Key|184|-1641|
+WAiNK scans|Landmarks: Aqua Stadium|Gloriana Key|605|-1870|
+WAiNK scans|Sculptures: Colossus|Peacock Bay, Vice City|-1165|-1914|
+WAiNK scans|Landmarks: Courtland Park Stadium|Catalan Key|-251|-1931|
+WAiNK scans|Landmarks: Bobcat Key Experimental Home|Mariana County|-6514|-2414|
+WAiNK scans|Landmarks: Pelican Valley Observation Tower|Mariana County|-3749|-2711|
+WAiNK scans|Curiosities: Unidentified Animal Pen (UAP)|Watson Bay|-4902|-2883|
+WAiNK scans|Curiosities: NoFlusher Homestead||-4813|-4242|
+WAiNK scans|Curiosities: Wetman Bay Carcass|Mariana County|-4544|-4605|
+WAiNK scans|Sculptures: TriAngler Sculpture|Mariana County|-1450|-4717|
+WAiNK scans|Sculptures: Grassrivers Visitor Center Statue|Mariana County|-2707|-4723|
+WAiNK scans|Curiosities: Dead Sharks|Mariana County|-4123|-4853|
+WAiNK scans|Curiosities: Vibrant Pond|Grassrivers|-3407|-5180|
+WAiNK scans|Curiosities: Desert Island Piano||-3868|-5523|
+WAiNK scans|Curiosities: Goose Key Carcass|Goose Key|-6619|-5803|
+WAiNK scans|Landmarks: Badger R&D Tower|Key Lento|-2648|-6031|
+WAiNK scans|Curiosities: Christmas House|Key Lento|-2777|-6145|
+WAiNK scans|Curiosities: Beach Party Site|Mariana County|-5895|-6168|
+WAiNK scans|Curiosities: Fingerpost|Mariana County|-5965|-6240|
+WAiNK scans|Curiosities: Plunge Masters Deep Sea Chalet|Key Lento|-2921|-6300|
+WAiNK scans|Sculptures: The Wonder Whale|Key Lento|-2937|-6427|
+WAiNK scans|Curiosities: Derelict Spy Vessel||-5553|-6719|
+WAiNK scans|Landmarks: Riquezas Keys Radome|Mariana County|-8083|-6803|
+WAiNK scans|Sculptures: Fatal Incursion Plaque|Key Lento|-3394|-6847|
+WAiNK scans|Landmarks: Thicc Herbie|Abismo Key|-4915|-7170|
+WAiNK scans|Curiosities: Abismo Key Carcass|Abismo Key|-4472|-7431|
+Magazines, books and comics|The Cowboy's Prayer Is To Die Young|Lummox County|-4236|7349|
+Magazines, books and comics|Remote Strike|Lummox County|-1905|7060|0D6325BA
+Magazines, books and comics|The Cowboy's Prayer Is To Die Young|Lummox County|-1951|7047|
+Magazines, books and comics|Trigger Happy (Millport)|Lummox County|-1425|6805|344E2600
+Magazines, books and comics|11:59 (Dawson Dam)|Lummox County|-2619|6790|F3CD501D
+Magazines, books and comics|The Cowboy's Prayer Is To Die Young|Millport|-1107|6489|
+Magazines, books and comics|The Cowboy's Prayer Is To Die Young|Lummox County|-5622|6300|
+Magazines, books and comics|Manly Gaze (Scrumpy's Red Apple Orchard)|Kelly County|-5831|5260|7D70AE29
+Magazines, books and comics|DriveShaft (Draper Island)|Port Gellhorn|-7302|5185|B47DD6D2
+Magazines, books and comics|Orca: A Whole Different Animal|Leonard County|120|5014|01AC89A4
+Magazines, books and comics|Ashes of Glory|Waning Sands|342|4437|664BD2E1
+Magazines, books and comics|Off the Hook (Washburn Avenue)|Port Gellhorn|-6379|4201|FBD6EFC8
+Magazines, books and comics|Trigger Happy (Gellhorn Avenue)|Port Gellhorn|-6859|3883|344E2600
+Magazines, books and comics|Ashes of Glory|Allied Crystal, Ambrosia|-3023|3874|664BD2E1
+Magazines, books and comics|Dicked Down in Deep Space: An Alien Love Saga|Port Gellhorn|-6758|3810|F0E6ECBE
+Magazines, books and comics|Help Me Help You Help Me|Port Gellhorn|-6798|3737|FB198127
+Magazines, books and comics|The Johnsons (Gellhorn)|Kelly County|-5287|3587|07A10EED
+Magazines, books and comics|Help Me Help You Help Me|Kelly County|-5342|3509|FB198127
+Magazines, books and comics|Endowed (Waning Sands)|Waning Sands|-7|3506|0E4A22CD
+Magazines, books and comics|Ashes of Glory|Port Gellhorn|-6246|3474|664BD2E1
+Magazines, books and comics|Children of Wizard Wang|Starlet Motel, Kelly County|-5329|3445|ADAE640A
+Magazines, books and comics|Help Me Help You Help Me|Belville|-1416|2992|FB198127
+Magazines, books and comics|Foiled (Grace Avenue)|Belville|-1504|2989|A63DA5F9
+Magazines, books and comics|Endowed (Leaf Links)|Leaf Links, Vice Beach|534|2878|0E4A22CD
+Magazines, books and comics|Help Me Help You Help Me|Belville|-1394|2793|FB198127
+Magazines, books and comics|Drive Shaft (Belville)|Belville|-1416|2520|B47DD6D2
+Magazines, books and comics|Pêche (Belville)|Belville|-1415|2520|DF5E8555
+Magazines, books and comics|Two Pricks In The Bush|Vice Decor District, Vice City|-168|2184|7578F39C
+Magazines, books and comics|Ratface (La Perle)|La Perle, Vice City|-628|1920|C13689A4
+Magazines, books and comics|Special Friends Force (La Perle)|La Perle, Vice City|-628|1920|E1163526
+Magazines, books and comics|Law & Litigation In Leonida|Washington Beach, Vice Beach|1840|1878|1F58499C
+Magazines, books and comics|Help Me Help You Help Me|Vice Beach|1669|1864|FB198127
+Magazines, books and comics|Children of Wizard Wang|Stockyard, Vice City|-385|1819|ADAE640A
+Magazines, books and comics|Lights, Camera, Affirmative Action|Stockyard, Vice City|-471|1802|313AED61
+Magazines, books and comics|Body Copy (Ajax Gym)|Vice Beach|1428|1747|21A159BD
+Magazines, books and comics|Remote Strike|Vice Beach|1430|1747|0D6325BA
+Magazines, books and comics|Lethal By Design|Y Vice Beach, Washington Beach, Vice Beach|1911|1579|5C80BF4B
+Magazines, books and comics|Help Me Help You Help Me|Washington Beach, Vice Beach|1993|1574|FB198127
+Magazines, books and comics|Ashes of Glory|La Perle, Vice City|-874|1570|664BD2E1
+Magazines, books and comics|¡Bombazo! (Caledonia Boulevard)|La Perle|-728|1567|BDBE8182
+Magazines, books and comics|Endowed (Vespucci Island)|Rialto Islands|429|1411|0E4A22CD
+Magazines, books and comics|Two Pricks In The Bush|Bayside, Vice City|-469|1242|7578F39C
+Magazines, books and comics|Passion B.C.|Bayside, Vice City|-477|1236|39A9FE47
+Magazines, books and comics|DriveShaft (Neptune Circle)|Rialto Islands|612|1220|B47DD6D2
+Magazines, books and comics|High Rollerz (Jack of Hearts)|Crosstown, Vice City|-699|1209|4C7FE17C
+Magazines, books and comics|Lights, Camera, Affirmative Action|Crosstown, Vice City|-677|1202|313AED61
+Magazines, books and comics|Lethal By Design|Ocean Beach, Vice Beach|1503|1174|5C80BF4B
+Magazines, books and comics|Passion B.C.|Rialto Islands|648|1152|39A9FE47
+Magazines, books and comics|Lethal By Design|Ocean Beach, Vice Beach|1680|1130|5C80BF4B
+Magazines, books and comics|Children of Wizard Wang|Crosstown, Vice City|-576|1104|ADAE640A
+Magazines, books and comics|Ashes of Glory|Kelly County|-5300|1089|664BD2E1
+Magazines, books and comics|DriveShaft (Dolos)|Crosstown, Vice City|-770|886|B47DD6D2
+Magazines, books and comics|Pêche (Cougar's Cave)|Buckskin|-3331|856|DF5E8555
+Magazines, books and comics|Two Pricks In The Bush|Capri|-7426|547|7578F39C
+Magazines, books and comics|Lights, Camera, Affirmative Action|Balsero, Vice City|-2724|478|313AED61
+Magazines, books and comics|Remote Strike|Balsero, Vice City|-1717|420|0D6325BA
+Magazines, books and comics|Lethal By Design|Downtown, Vice City|-893|314|5C80BF4B
+Magazines, books and comics|Passion B.C.|Little Cuba, Vice City|-1126|240|39A9FE47
+Magazines, books and comics|Dicked Down in Deep Space: An Alien Love Saga|Little Cuba, Vice City|-1039|110|F0E6ECBE
+Magazines, books and comics|Dicked Down in Deep Space: An Alien Love Saga|Ocean Beach, Vice Beach|1816|38|F0E6ECBE
+Magazines, books and comics|Orca: A Whole Different Animal|Downtown, Vice City|-888|-134|01AC89A4
+Magazines, books and comics|¡Bombazo! (Little Cuba)|Little Cuba, Vice City|-1163|-202|BDBE8182
+Magazines, books and comics|High Rollerz (Port Vice City)|Port Vice City|349|-274|4C7FE17C
+Magazines, books and comics|Body Copy (Zenith Gym)|Downtown, Vice City|-826|-558|21A159BD
+Magazines, books and comics|Dicked Down in Deep Space: An Alien Love Saga|Vice City|-1519|-642|F0E6ECBE
+Magazines, books and comics|Children of Wizard Wang|Salton, Vice City|-1300|-767|ADAE640A
+Magazines, books and comics|High Rollerz (Lotus Two)|Tequesta Retreat, Vice City|-281|-806|4C7FE17C
+Magazines, books and comics|Orca: A Whole Different Animal|Tequesta Retreat, Vice City|-9|-920|01AC89A4
+Magazines, books and comics|Lights, Camera, Affirmative Action|Tequesta Retreat, Vice City|-6|-939|313AED61
+Magazines, books and comics|Remote Strike|Tequesta Retreat, Vice City|-15|-962|0D6325BA
+Magazines, books and comics|Lights, Camera, Affirmative Action|Peacock Bay, Vice City|-1249|-1606|313AED61
+Magazines, books and comics|Two Pricks In The Bush|Peacock Bay, Vice City|-1419|-1956|7578F39C
+Magazines, books and comics|Help Me Help You Help Me|Southside, Vice City|-1660|-2050|FB198127
+Magazines, books and comics|11:59 (Peacock Estates)|Vice City|-1238|-2600|F3CD501D
+Magazines, books and comics|Lights, Camera, Affirmative Action|Catalan Key|-362|-2633|313AED61
+Magazines, books and comics|Pêche (Peacock Estates)|Vice City|-1103|-2774|DF5E8555
+Magazines, books and comics|Help Me Help You Help Me|Watson Bay|-5126|-3075|FB198127
+Magazines, books and comics|¡Bombazo! (Hamlet)|Hamlet|-2725|-3168|BDBE8182
+Magazines, books and comics|Law & Litigation In Leonida|Hamlet|-2695|-3176|1F58499C
+Magazines, books and comics|Foiled (Gullet Marsh)|Mariana County|-4237|-3698|A63DA5F9
+Magazines, books and comics|Pêche (Dolphin Drive)|Key Lento|-1863|-5335|DF5E8555
+Magazines, books and comics|RX-Men (Key Lento)|Key Lento|-1999|-5345|
+Magazines, books and comics|Body Copy (Peach Palm Drive)|Key Lento|-2351|-5518|21A159BD
+Magazines, books and comics|Off the Hook|Key Lento|-2349|-5521|FBD6EFC8
+Magazines, books and comics|Lethal By Design|Key Lento|-2349|-5526|5C80BF4B
+Magazines, books and comics|Orca: A Whole Different Animal|Key Lento|-2347|-5528|01AC89A4
+Magazines, books and comics|Ashes of Glory|Key Lento|-2354|-5533|664BD2E1
+Magazines, books and comics|Passion B.C.|Key Lento|-2475|-5653|39A9FE47
+Magazines, books and comics|The Cowboy's Prayer Is To Die Young|Key Lento|-2551|-5862|
+Magazines, books and comics|Off the Hook (Surfside Drive)|Key Lento|-2268|-5917|FBD6EFC8
+Magazines, books and comics|Trigger Happy (Sunset Drive)|Key Lento|-2826|-6219|344E2600
+Magazines, books and comics|Dicked Down in Deep Space: An Alien Love Saga|Key Lento|-2945|-6524|F0E6ECBE
+Style magazines|Magazine 9 (Lucia)|Port Gellhorn|-6134|4379|
+Style magazines|Magazine 1 (Jason, Hair)|Port Gellhorn|-6973|3743|
+Style magazines|Magazine 7 (Lucia, Hair)|Starlet Motel, Kelly County|-5310|3469|
+Style magazines|Magazine 10 (Lucia)|Belville|-1572|2947|
+Style magazines|Magazine 10 (Jason)|Vice Decor District, Vice City|-244|2186|
+Style magazines|Magazine 3 (Lucia, Hair)|Vice Decor District, Vice City|-233|2031|
+Style magazines|Magazine 4 (Lucia, Hair)|Washington Beach, Vice Beach|1946|1829|
+Style magazines|Magazine 14 (Lucia)|Stockyard, Vice City|-458|1815|
+Style magazines|Magazine 5 (Lucia, Hair)|La Perle, Vice City|-977|1507|
+Style magazines|Magazine 6 (Jason, Hair)|Bayside, Vice City|-289|1100|
+Style magazines|Magazine 4 (Jason, Hair)|Ocean Beach, Vice Beach|1700|1045|
+Style magazines|Magazine 11 (Jason)|Balsero, Vice City|-2621|661|
+Style magazines|Magazine 7 (Jason, Hair)|Balsero, Vice City|-2648|463|
+Style magazines|Magazine 8 (Lucia)|Balsero, Vice City|-1625|456|
+Style magazines|Magazine 1 (Lucia, Hair)|Capri|-7362|291|
+Style magazines|Magazine 11 (Lucia)|Ocean Beach, Vice Beach|1487|77|
+Style magazines|Magazine 2 (Lucia, Hair)|Ocean Beach, Vice Beach|1747|-203|
+Style magazines|Magazine 8 (Jason)|Tequesta, Vice City|-1228|-1442|
+Style magazines|Magazine 3 (Jason, Hair)|Southside, Vice City|-1832|-2444|
+Style magazines|Magazine 5 (Jason, Hair)|Catalan Key|-343|-2583|
+Style magazines|Magazine 13 (Jason)|Watson Bay|-4931|-2989|
+Style magazines|Magazine 9 (Jason)|Watson Bay|-5147|-3123|
+Style magazines|Magazine 6 (Lucia, Hair)|Hamlet|-2804|-3327|
+Style magazines|Magazine 13 (Lucia)|Hamlet|-2628|-3472|
+Style magazines|Magazine 12 (Jason)|Key Lento|-2177|-5281|
+Style magazines|Magazine 2 (Jason, Hair)|Key Lento|-1871|-5418|
+Style magazines|Magazine 12 (Lucia)|Key Lento|-2744|-6078|
+Style magazines|Magazine 15 (Lucia)|Abismo Key|-5235|-7273|
+Tattoo magazines|Wandering Cowboy & Wandering Cowgirl|Lummox County|-3981|8450|
+Tattoo magazines|Tattoo Magazine - Okchiloha Bay|Lummox County|-5304|8094|
+Tattoo magazines|Tattoo Magazine - Grayson|Grayson|-5708|6790|
+Tattoo magazines|Tattoo Magazine - Mount Kalaga National Park|Lummox County|-4249|6546|
+Tattoo magazines|Even Death Can't Part Us & One Life, One Love|Lummox County|-2682|6542|
+Tattoo magazines|Tattoo Magazine - South West Lummox County|Lummox County|-5434|6511|
+Tattoo magazines|The Tower Tarot & The High Priestess Tarot|Kelly County|-4428|5361|
+Tattoo magazines|Tattoo Magazine - Port Gellhorn|Port Gellhorn|-6337|4368|
+Tattoo magazines|Men From Mars & Women From Venus|Ambrosia|-3203|4092|
+Tattoo magazines|Tattoo Magazine - Kelly River|Kelly County|-5090|3890|
+Tattoo magazines|Tattoo Magazine - Frogswater|Kelly County|-4497|3842|
+Tattoo magazines|Tattoo Magazine - Gellhorn|Kelly County|-6001|3321|
+Tattoo magazines|Tattoo Magazine - Washington Beach|Washington Beach, Vice Beach|1293|2730|
+Tattoo magazines|Tattoo Magazine - Sandbars|Leonida|-9090|1821|
+Tattoo magazines|Humanatee & Seductive Mermaid|Catalan Key|189|-1651|
+Tattoo magazines|Backyard Wrestler Belt & Luchadora|Hamlet|-2820|-3353|
+Tattoo magazines|Tattoo Magazine - Permit Keys|Mariana County|-5929|-6149|
+Book swaps|Ambrosia||-2681|4403|
+Book swaps|Waning Sands||63|3688|
+Book swaps|Rialto Islands||572|1248|
+Book swaps|Capri||-6658|57|
+Book swaps|Southside, Vice City||-1965|-2015|
+Book swaps|Watson Bay||-5030|-3157|
+Book swaps|Key Lento||-1942|-5486|
+Unique playlists|La Perle, Vice City||-1011|1491|
+Unique playlists|La Perle, Vice City||-1057|1395|
+Unique playlists|La Perle, Vice City||-942|1312|
+Unique playlists|Crosstown, Vice City||-683|1199|
+Unique playlists|Downtown, Vice City||-795|482|
+Unique playlists|Downtown, Vice City||-759|482|
+Unique playlists|Downtown, Vice City||-789|476|
+Kenton's relics|Lover's Grail||-7639|-847|1F3E1C7A
+Kenton's relics|Ancient Bracelet||-7659|-855|DA6C12D7
+Kenton's relics|Avian Plate||-7603|-866|A57B2A1E
+Kenton's relics|Golden Fish||-7621|-878|616F20DB
+Kenton's relics|Ceramic Pirate||-7091|-2542|28568D2B
+Kenton's relics|Astrolabe||-7065|-2545|A2E48245
+Kenton's relics|Captain's Whistle||-7048|-2569|18299E05
+Kenton's relics|Naval Hourglass||-7101|-2575|36F6DB9F
+Kenton's relics|Pirate's Buckle||-7057|-2582|0D03D686
+Kenton's relics|Ceremonial Plate|Mariana County|-2575|-6797|37EA4EFA
+Kenton's relics|Golden Glove|Mariana County|-2563|-6805|09D9F1B2
+Kenton's relics|Jade-Eye Cup|Mariana County|-2588|-6807|FCA95751
+Kenton's relics|Rusty Doubloon|Mariana County|-2577|-6811|104BDBD5
+Kenton's relics|Sacred Necklace|Mariana County|-2564|-6816|DFEB1EFD
+Kenton's relics|Ancient Ceremonial Mask|Mariana County|-2575|-6821|53348466
+Kenton's relics|Ceremonial Knife|Mariana County|-2795|-6889|FC805827
+Kenton's relics|Shiny Doubloon|Mariana County|-2817|-6898|1C9DF479
+Kenton's relics|Golden Statuette|Mariana County|-2783|-6900|C21EE365
+Kenton's relics|Jade-Lobe Tankard|Mariana County|-2796|-6904|45A7EA75
+Kenton's relics|Golden Llama|Mariana County|-2772|-6906|B34045A8
+Kenton's relics|Ceremonial Bowl|Mariana County|-2764|-6920|FF7BBB76
+Kenton's relics|Worn Doubloon|Mariana County|-1867|-6984|35F3A724
+Kenton's relics|Ornate Pocket Watch|Mariana County|-1871|-6998|51F0E05F
+Kenton's relics|Santa Sierra Bell|Mariana County|-1881|-7013|22A3B2F9
+Kenton's relics|Dividing Compass|Mariana County|-1882|-7022|F19F1FBD
+Kenton's relics|Silver Hip Flask|Mariana County|-1867|-7027|4B390423
+Kenton's relics|Brass Spyglass|Mariana County|-1875|-7035|48287E02
+Kenton's relics|Pewter Gauntlet|Mariana County|-2641|-7153|B39FC53F
+Kenton's relics|Ivory Saint|Mariana County|-2631|-7153|EDA94909
+Kenton's relics|Stained Doubloon|Mariana County|-2597|-7158|48EFCD1C
+Kenton's relics|Serpentine Statue|Mariana County|-2651|-7160|32F543E8
+Kenton's relics|Purple Gemstone|Mariana County|-2614|-7160|364D2918
+Kenton's relics|Dragon Pipe|Mariana County|-2625|-7166|FFEEED94
+Kenton's relics|Antique Candlestick|Mariana County|-2643|-7168|1AC57209
+Kenton's relics|Ancient Snuff Box||-3252|-7490|0B3A759B
+Kenton's relics|Golden Chalice||-3250|-7491|2E0BBA15
+Kenton's relics|Golden Pendant||-3246|-7498|EEBCBCA0
+Kenton's relics|Ceremonial Spoon||-3227|-7506|19011128
+Kenton's relics|Battered Doubloon||-3243|-7520|EAD810EE
+Kenton dive sites|Belpoint Strait||-7624|-867|
+Kenton dive sites|Bobcat Dive Site||-7078|-2580|
+Kenton dive sites|Urca de Cinco Torres|Mariana County|-2578|-6808|
+Kenton dive sites|Nuestra Señora Lujuriosa|Mariana County|-2780|-6906|
+Kenton dive sites|Urca de Santa Sierra|Mariana County|-1872|-7023|
+Kenton dive sites|Nuestra Señora de la Noche|Mariana County|-2636|-7160|
+Kenton dive sites|Nuestra Señora de la Ética Laxa||-3247|-7504|
+Underwater discoveries|Burg Facility 2||840|5490|
+Underwater discoveries|Burg Facility 3||-9680|3353|
+Underwater discoveries|Selfie Circle|Kelly County|-7989|1947|
+Underwater discoveries|Capri Sound Carcass|Belpoint|-7761|-515|
+Underwater discoveries|Kraken Sculpture|Dalton Island|2427|-1753|
+Underwater discoveries|Aquatic Bones||-7463|-2823|
+Underwater discoveries|Bobcat Key Carcass|Watson Bay|-5746|-2979|
+Underwater discoveries|Leonida Bay Carcass||-5869|-3757|
+Underwater discoveries|Burg Facility 4||-7625|-4806|
+Underwater discoveries|Nuestra Señora del Ocio||-494|-5278|
+Underwater discoveries|Sunken Fighter Plane||-1102|-5463|
+Underwater discoveries|Sailboat Wreck||-598|-5465|
+Underwater discoveries|Sunken Yacht|Mariana County|-1407|-5672|
+Underwater discoveries|Wrecked Sailing Ship||-1012|-5749|
+Underwater discoveries|Trolley Car Reefs||-4295|-5833|
+Underwater discoveries|Sunken Helicopter|Mariana County|-1471|-5976|
+Underwater discoveries|Freighter Wreck||-1293|-6192|
+Underwater discoveries|Submerged Fishing Boat||-946|-6248|
+Underwater discoveries|Underwater Hotel|Key Lento|-3006|-6281|
+Underwater discoveries|Old Shipwreck||-802|-6363|
+Underwater discoveries|Sunken Passenger Jet||-774|-6591|
+Underwater discoveries|Burg Facility 1||-8773|-6754|
+Underwater discoveries|Urca de Cinco Torres|Mariana County|-2575|-6808|
+Underwater discoveries|Burg Facility 5||-1444|-6873|
+Underwater discoveries|Nuestra Señora Lujuriosa|Mariana County|-2779|-6906|
+Underwater discoveries|Urca de Santa Sierra|Mariana County|-1875|-7019|
+Underwater discoveries|Sunken Fishing Vessel||-2426|-7026|
+Underwater discoveries|Wrecked Submarine||-1523|-7081|
+Underwater discoveries|Nuestra Señora de la Noche|Mariana County|-2633|-7159|
+Underwater discoveries|Nuestra Señora de las Ética Laxa||-3246|-7501|
+Underwater discoveries|Coral Farm|Abismo Key|-3889|-7562|
+Underwater discoveries|Downed Private Jet|Mariana County|-3296|-7961|
+Underwater discoveries|Wrecked Galleon||-4355|-8107|
+Messages in bottles|Bottle 2|Maroon Key|-3747|-5866|
+Messages in bottles|Bottle 1|Key Lento|-3142|-5962|
+Messages in bottles|Bottle 6|Key Lento|-2867|-5635|
+Messages in bottles|Bottle 3|Shoeless Keys|-2835|-5472|
+Messages in bottles|Bottle 4|Shoeless Keys|-2538|-5101|
+Messages in bottles|Bottle 5|Shoeless Keys|-1974|-4659|
+Kirk's effigies|Effigy 01|Mariana County|-4012|-3581|
+Kirk's effigies|Effigy 05|Mariana County|-3810|-3837|
+Kirk's effigies|Effigy 06|Mariana County|-4062|-4049|
+Kirk's effigies|Effigy 08|Mariana County|-4191|-4092|
+Kirk's effigies|Effigy 09|Mariana County|-4013|-4278|
+Clothing pickups|Half Respirator|Capri|-7197|620|
+Clothing pickups|Dino Golf Cap|Emerald Springs|-4479|3898|
+Clothing pickups|Big Bucks Cap|Moreau|-2608|6887|
+Clothing pickups|Hollow Earth Cap|Washington Beach|1678|1842|
+Clothing pickups|Cone Castle Cap|Bluegrass|-4103|-2474|
+Clothing pickups|Tuff Baseball Cap|Hamlet|-2589|-3130|
+Clothing pickups|Luchador Mask|Hamlet|-2828|-3349|
+Clothing pickups|US Flag Aviators|Permit Keys|-5523|-5987|
+Clothing pickups|Verdant Shades|Capri|-6129|388|
+Kitty Litter labs|Synthetics Lab - Decor District|Decor District, Vice City|-421|2111|
+Kitty Litter labs|Synthetics Lab - La Perle 2|La Perle, Vice City|-1181|1346|
+Kitty Litter labs|Synthetics Lab - Crosstown 3|Crosstown, Vice City|-764|1247|
+Kitty Litter labs|Synthetics Lab - Rockridge 4|La Perle, Vice City|-1061|1139|
+Kitty Litter labs|Synthetics Lab - Crosstown 2|Crosstown, Vice City|-649|1113|
+Kitty Litter labs|Synthetics Lab - Crosstown 4|Crosstown, Vice City|-606|1054|
+Kitty Litter labs|Synthetics Lab - Rockridge 1|Rockridge, Vice City|-1248|991|
+Kitty Litter labs|Synthetics Lab - Crosstown 1|Crosstown, Vice City|-734|946|
+Kitty Litter labs|Synthetics Lab - Crosstown 5|Crosstown, Vice City|-910|913|
+Kitty Litter labs|Synthetics Lab - Balsero 2|Balsero, Vice City|-1980|838|
+Kitty Litter labs|Synthetics Lab - Rockridge 3|Rockridge, Vice City|-1432|803|
+Kitty Litter labs|Synthetics Lab - Rockridge 2|Rockridge, Vice City|-1088|796|
+Kitty Litter labs|Synthetics Lab - Balsero 1|Balsero, Vice City|-2676|547|
+Kitty Litter labs|Synthetics Lab - Balsero 3|Balsero, Vice City|-1864|492|
+Kitty Litter labs|Synthetics Lab - Little Cuba|Little Cuba, Vice City|-1034|93|
+Kitty Litter labs|Synthetics Lab - Salton 2|Salton, Vice City|-1679|-11|
+Kitty Litter labs|Synthetics Lab - VCIA|Salton, Vice City|-1523|-699|
+Kitty Litter labs|Synthetics Lab - Tequesta|Tequesta, Vice City|-1107|-972|
+Kitty Litter labs|Synthetics Lab - Salton 1|Salton, Vice City|-1454|-1306|
+Meditation spots|Waterfall Meditation|Lummox County|-2275|7634|
+Meditation spots|Water Wheel Meditation|Lummox County|-4054|7405|
+Meditation spots|Jutting Cliff Meditation|Lummox County|-3060|7141|
+Meditation spots|Ascent Meditation|Lummox County|-3407|6322|
+Meditation spots|Red Rocks Meditation|Kelly County|-5179|5097|
+Meditation spots|Seaside Meditation|Vinewood Beach|402|4888|
+Meditation spots|Learn to Meditate Together|Kelly County|-5920|3389|
+Meditation spots|Worn Stone Meditation|Kelly County|-4354|1978|
+Meditation spots|Swamp Meditation||-3803|1639|
+Meditation spots|Smooth Sand Meditation||-8692|1086|
+Meditation spots|Meditation (Jason's House)|Key Lento|-2348|-5517|
+Unique weapons|Cursed Knife: sunken wreck|Little Hardin Island|900|6333|
+Unique weapons|Smuggler Gorse 425|Permit Keys|-6120|-5906|
+Unique weapons|Redneck W-22|Moreau, Lummox County|-3824|7464|
+Rare animals|Unique Swamp Alligator|Buckskin Swamp|-3770|1380|
+Rare animals|Albino American Alligator|Buckskin Swamp|-4068|1492|
+Easter eggs|Ghost Ship: boat with scuba gear|Little Hardin Island|546|6398|
+Easter eggs|Kraken and sailboat|Gloriana Key|1038|-2653|
+Easter eggs|Kraken and plane|Dalton Island|1668|-2308|
+Easter eggs|Kenton’s freighter|Watson Bay|-6454|-4316|
+Easter eggs|Atlantis ruins|Leonida Bay|-5344|-5088|
+Easter eggs|Manhunt - Hyde Island|Lummox County|-2490|9120|
+Easter eggs|Frampton Island Bunker|Frampton Islands|-1782|8536|
+Easter eggs|Moreau Mysteries: Abandoned Mine|Moreau|-3930|7880|
+Easter eggs|Moreau Mysteries: Moreau Watchtower|Moreau|-3794|7781|
+Easter eggs|Mario Block - Lawton Paper Mill|Lummox County|-4083|7390|
+Easter eggs|Grayson Ghost Cat: Ghost Cat - Ledford Motorcycles|Lummox County|-5518|6949|
+Easter eggs|Grayson Ghost Cat: Ghost Cat - Marlin's Bait Shop|Grayson|-5757|6711|
+Easter eggs|Hidden Party Cave|Lummox County|-3554|6561|
+Easter eggs|Wishing Well|Lummox County|-4980|5965|
+Easter eggs|UFO Abduction: Abandoned Car|Kelly County|-5651|5691|
+Easter eggs|Freddie's Bunker: Freddie’s Compound|Kelly County|-2528|5451|
+Easter eggs|Presidential Bunkers: Sharktooth Island Bunker|Leonard County|133|5294|
+Easter eggs|2. Circles of Hell Campsite|Kelly County|-4849|5096|
+Easter eggs|1. Circles of Hell House|Port Gellhorn|-6345|4374|
+Easter eggs|Fireworks Under the Bridge|Kelly County|-5268|4290|
+Easter eggs|UFO Sighting - Spaceship House|Ambrosia|-3206|4073|
+Easter eggs|Vercetti Gnome|Kelly County|-5340|3515|
+Easter eggs|Vice City Portal: 06. LPL Substation (A)|Port Gellhorn|-6496|3472|
+Easter eggs|Belville Mystery House|Belville|-1500|2982|
+Easter eggs|Arthur Morgan's Hat: Orchard Avenue Yard Sale|Port Gellhorn|-6518|2958|
+Easter eggs|Vice City Portal: 10. LPL Substation (Me)|Port Gellhorn|-6485|2725|
+Easter eggs|Vice City Portal: 04. LPL Substation (S)|Vice Beach|1044|2263|
+Easter eggs|Dexter: Trinity Apartments - Rooftop|Vice Beach|1428|2201|
+Easter eggs|Vice City Portal: 05. LPL Substation (P)|Crosstown, Vice City|-607|1536|
+Easter eggs|Exploding Beached Whale|Gellhorn International Raceway|-7221|1466|
+Easter eggs|GTA Themes in the Garage|Rialto Islands|553|1399|
+Easter eggs|UFO Abduction: Abandoned Car (South Gellhorn)|Gellhorn International Raceway|-6147|1235|
+Easter eggs|Vice City Portal: 02. LPL Substation (iF)|Tisha-Wocka, Vice City|-2710|973|
+Easter eggs|Classic GTA Keyboard Demos|Tisha-Wocka, Vice City|-2876|723|
+Easter eggs|Haunted Marbelle Hotel: Marbelle Hotel|Crosstown, Vice City|-652|663|
+Easter eggs|Scarface - Sunlite Motel|Ocean Beach, Vice Beach|1921|414|
+Easter eggs|Domestobot|Balsero, Vice City|-1731|339|
+Easter eggs|Prosthetic Leg - Radio Tower|Leonida|-5209|303|
+Easter eggs|Halloween House|Capri|-6653|52|
+Easter eggs|Presidential Bunkers: Friends of Freedom Memorial|Downtown, Vice City|-364|-84|
+Easter eggs|Vice City Portal: 01. LPL Substation (L)|Downtown, Vice City|-940|-652|
+Easter eggs|Vice City Portal: 08. LPL Substation (iN)|Gloriana Key|728|-1360|
+Easter eggs|Presidential Bunkers: Big Pine Bunker|Mariana County|-5644|-1604|
+Easter eggs|Vice City Portal: 12. LPL Substation (Y)|Goliath, Mariana County|-3760|-1704|
+Easter eggs|Bluegrass Radio Mast|Bluegrass|-2547|-2337|
+Easter eggs|Vice City Portal: 09. LPL Substation (G)|Hamlet|-2995|-3168|
+Easter eggs|Vice City Portal: 07. LPL Substation (Ss)|Hamlet|-2193|-3387|
+Easter eggs|Skunk Ape: Cottonmouth Lake Trail|Mariana County|-4008|-3500|
+Easter eggs|Vice City Portal: 11. LPL Substation (B)|Hamlet|-2826|-3587|
+Easter eggs|Vice City Portal (Reactor 2)|Peregrine Bay|-1585|-3592|
+Easter eggs|Prosthetic Leg|Mariana County|-2853|-3717|
+Easter eggs|Skunk Ape: Kirk's Flyer at Skeeter's|Hamlet|-2594|-3886|
+Easter eggs|Giant Crab: Research Station|Mariana County|-3974|-4097|
+Easter eggs|Giant Crab: Boathouse|Mariana County|-4005|-4131|
+Easter eggs|Abandoned Narco Sub|Mariana County|-3956|-4594|
+Easter eggs|Bay Viewing Scope|Mariana County|-2660|-4734|
+Easter eggs|Flamingo Garage|Key Lento|-2001|-5533|
+Easter eggs|Los Santos on the GPS|Key Lento|-2344|-5551|
+Easter eggs|Vice City Portal: 03. LPL Substation (Ei)|Key Lento|-2060|-5626|
+Easter eggs|Vice City Portal (Badger R&D Tower)|Key Lento|-2650|-6030|
+Easter eggs|Dexter’s Garage|Key Lento|-2769|-6497|
+Easter eggs|Bird Shrine - Riquezas Keys|Mariana County|-8050|-6785|
+Stunt jumps|Lummox County||-3972|8476|
+Stunt jumps|Lummox County||-3424|8353|
+Stunt jumps|Moreau||-3858|7949|
+Stunt jumps|Lummox County||-3072|7741|
+Stunt jumps|Lummox County||-3170|7701|
+Stunt jumps|Lummox County||-3004|7679|
+Stunt jumps|Lummox County||-3334|7439|
+Stunt jumps|Lummox County||-5027|7038|
+Stunt jumps|Lummox County||-3606|6943|
+Stunt jumps|Lummox County||-3592|6836|
+Stunt jumps|Lummox County||-3258|6835|
+Stunt jumps|Millport||-868|6812|
+Stunt jumps|Lummox County||-4083|6735|
+Stunt jumps|Lummox County||-4672|6286|
+Stunt jumps|Lummox County||-1960|6283|
+Stunt jumps|Leonard County||-2557|6088|
+Stunt jumps|Leonard County||-2451|6008|
+Stunt jumps|Lummox County||-2729|5831|
+Stunt jumps|Lummox County||-454|5756|
+Stunt jumps|Lummox County||-399|5566|
+Stunt jumps|Leonida||-2533|5250|
+Stunt jumps|Kelly County||-5304|5187|
+Stunt jumps|Port Gellhorn||-7730|5113|
+Stunt jumps|Port Gellhorn||-7340|5074|
+Stunt jumps|Kelly County||-4283|4918|
+Stunt jumps|Kelly County||-5208|4847|
+Stunt jumps|Kelly County||-4617|4791|
+Stunt jumps|Kelly County||-5374|4787|
+Stunt jumps|Ambrosia||-2607|4741|
+Stunt jumps|Kelly County||-3903|4688|
+Stunt jumps|Leonard County||-1384|4636|
+Stunt jumps|Kelly County||-4934|4409|
+Stunt jumps|Waning Sands||-166|4260|
+Stunt jumps|Ambrosia||-2402|4076|
+Stunt jumps|Port Gellhorn||-6507|4021|
+Stunt jumps|Port Gellhorn||-6231|4013|
+Stunt jumps|Ambrosia||-2155|3981|
+Stunt jumps|Port Gellhorn||-6042|3928|
+Stunt jumps|Ambrosia||-3386|3866|
+Stunt jumps|Port Gellhorn||-6519|3773|
+Stunt jumps|Kelly County||-5445|3673|
+Stunt jumps|Kelly County||-5317|3522|
+Stunt jumps|Waning Sands||-150|3405|
+Stunt jumps|Kelly County||-5010|3338|
+Stunt jumps|Port Gellhorn||-7453|3243|
+Stunt jumps|Waning Sands||135|3199|
+Stunt jumps|Kelly County||-3598|3167|
+Stunt jumps|Kelly County||-3523|3166|
+Stunt jumps|Port Gellhorn||-6009|3020|
+Stunt jumps|Kelly County||-5590|2985|
+Stunt jumps|Kelly County||-3145|2954|
+Stunt jumps|Leonard County||-1985|2455|
+Stunt jumps|Ambrosia||-2323|2404|
+Stunt jumps|Vice Decor District, Vice City||64|2279|
+Stunt jumps|Leonard County||-2312|2169|
+Stunt jumps|Vice Decor District, Vice City||-578|2133|
+Stunt jumps|Vice Decor District, Vice City||-546|2078|
+Stunt jumps|Vice Beach||1183|1976|
+Stunt jumps|Vice-Dale County||-2278|1765|
+Stunt jumps|Washington Beach, Vice Beach||2052|1757|
+Stunt jumps|Stockyard, Vice City||-496|1731|
+Stunt jumps|Leonida||-1140|1560|
+Stunt jumps|Ocean Beach, Vice Beach||1548|1492|
+Stunt jumps|Ocean Beach, Vice Beach||1422|1310|
+Stunt jumps|Crosstown, Vice City||-476|1295|
+Stunt jumps|Gellhorn International Raceway||-6306|1256|
+Stunt jumps|Ocean Beach, Vice Beach||1474|1215|
+Stunt jumps|Gellhorn International Raceway||-6158|1210|
+Stunt jumps|Ocean Beach, Vice Beach||1769|1144|
+Stunt jumps|The Hog House|Kelly County|-5447|1129|
+Stunt jumps|Leonard County||-2068|1035|
+Stunt jumps|Balsero, Vice City||-1948|818|
+Stunt jumps|Crosstown, Vice City||-832|768|
+Stunt jumps|Ocean Beach, Vice Beach||1805|683|
+Stunt jumps|Ocean Beach, Vice Beach||1480|485|
+Stunt jumps|Buckskin||-4018|479|
+Stunt jumps|Ocean Beach, Vice Beach||1849|397|
+Stunt jumps|Ocean Beach, Vice Beach||1610|364|
+Stunt jumps|Ocean Beach, Vice Beach||1448|357|
+Stunt jumps|Ocean Beach, Vice Beach||1414|317|
+Stunt jumps|Ocean Beach, Vice Beach||1681|317|
+Stunt jumps|Vice City International Airport||-3531|263|
+Stunt jumps|Leonida||-5011|139|
+Stunt jumps|Vice City International Airport||-3718|11|
+Stunt jumps|VCIA North Central Gate|Vice City International Airport|-2814|-36|
+Stunt jumps|Vice City||-153|-197|
+Stunt jumps|Little Cuba, Vice City||-1110|-279|
+Stunt jumps|Little Cuba, Vice City||-1076|-280|
+Stunt jumps|Mariana County||-5011|-289|
+Stunt jumps|Ocean Beach Marina|Ocean Beach, Vice Beach|1523|-295|
+Stunt jumps|Port Vice City||228|-488|
+Stunt jumps|Downtown, Vice City||-989|-507|
+Stunt jumps|Vice City||-12|-516|
+Stunt jumps|Downtown, Vice City||-447|-531|
+Stunt jumps|Leonida||-4203|-673|
+Stunt jumps|Salton, Vice City||-1662|-719|
+Stunt jumps|Tequesta, Vice City||-986|-739|
+Stunt jumps|Vice City International Airport||-2167|-766|
+Stunt jumps|Vice City International Airport||-1915|-917|
+Stunt jumps|Tequesta Retreat, Vice City||-249|-996|
+Stunt jumps|Stunt jumps||-4731|-1026|
+Stunt jumps|Vice City International Airport||-3220|-1044|
+Stunt jumps|Salton, Vice City||-1426|-1071|
+Stunt jumps|Mariana County||-4019|-1111|
+Stunt jumps|Tequesta, Vice City||-784|-1193|
+Stunt jumps|Mariana County||-4280|-1200|
+Stunt jumps|Vice City International Airport||-1826|-1241|
+Stunt jumps|Vice City||-1619|-1267|
+Stunt jumps|Dalton Island||1844|-1271|
+Stunt jumps|Tequesta, Vice City||-1044|-1537|
+Stunt jumps|Vice City||-1744|-1595|
+Stunt jumps|Mariana County||-4072|-1685|
+Stunt jumps|Vice-Dale County||-2165|-1932|
+Stunt jumps|Mariana County||-4392|-2006|
+Stunt jumps|Southside, Vice City||-1896|-2426|
+Stunt jumps|Vice City||-1322|-2613|
+Stunt jumps|Peregrine Bay||-1938|-2718|
+Stunt jumps|Hamlet||-2226|-2959|
+Stunt jumps|Hamlet||-2936|-3141|
+Stunt jumps|Peregrine Bay||-1861|-4031|
+Stunt jumps|Mariana County||-1402|-4684|
+Stunt jumps|Mariana County||-2782|-4693|
+Stunt jumps|Grassrivers||-3230|-4933|
+Stunt jumps|Key Lento||-2726|-6191|
+Stunt jumps|Mariana County||-3646|-6960|
+Stunt jumps|Mariana County||-6669|-6981|
+Stunt jumps|Mariana County||-6063|-6989|
+Stunt jumps|Mariana County||-3791|-7044|
+Stunt jumps|Stunt jumps||-7230|-7153|
+Stunt jumps|Mariana County||-5525|-7238|
+Under the bridges|Lummox County||-2030|7663|
+Under the bridges|Lummox County||-1636|7484|
+Under the bridges|Lummox County||-3489|7478|
+Under the bridges|Lummox County||-2674|7460|
+Under the bridges|Lummox County||-2460|7455|
+Under the bridges|Lummox County||-3957|7444|
+Under the bridges|Leonida||-4439|7388|
+Under the bridges|Lummox County||-1254|7308|
+Under the bridges|Leonida||-4407|7268|
+Under the bridges|Lummox County||-4391|7210|
+Under the bridges|Lummox County||-4372|7154|
+Under the bridges|Lummox County||-2767|7031|
+Under the bridges|Lummox County||-1268|6908|
+Under the bridges|Lummox County||-1032|6781|
+Under the bridges|Lummox County||-2910|6770|
+Under the bridges|Lummox County||-2546|6645|
+Under the bridges|Leonard County||-1733|6186|
+Under the bridges|Millport||-1388|6161|
+Under the bridges|Lummox County||-5138|6072|
+Under the bridges|Lummox County||-4002|5854|
+Under the bridges|Leonard County||-492|5720|
+Under the bridges|Leonard County||-515|5702|
+Under the bridges|Leonida||-2728|5653|
+Under the bridges|Leonida||-2722|5602|
+Under the bridges|Port Gellhorn||-6508|5414|
+Under the bridges|Leonida||-2596|5326|
+Under the bridges|Leonida||-2523|5266|
+Under the bridges|Leonida||-2703|5186|
+Under the bridges|Kelly County||-3671|5154|
+Under the bridges|Kelly County||-5110|5101|
+Under the bridges|Leonard County||-269|5083|
+Under the bridges|Leonard County||-225|5078|
+Under the bridges|Leonard County||13|5053|
+Under the bridges|Port Gellhorn||-6922|5007|
+Under the bridges|Port Gellhorn||-6297|5001|
+Under the bridges|Kelly County||-3371|4974|
+Under the bridges|Port Gellhorn||-6647|4961|
+Under the bridges|Port Gellhorn||-5859|4860|
+Under the bridges|Ambrosia||-2800|4856|
+Under the bridges|Port Gellhorn||-6077|4833|
+Under the bridges|Port Gellhorn||-6212|4827|
+Under the bridges|Leonard County||-1213|4643|
+Under the bridges|Leonard County||-1293|4628|
+Under the bridges|Kelly County||-5026|4536|
+Under the bridges|Kelly County||-5341|4521|
+Under the bridges|Port Gellhorn||-7152|4301|
+Under the bridges|Kelly County||-5265|4265|
+Under the bridges|Waning Sands||224|4219|
+Under the bridges|Waning Sands||143|4104|
+Under the bridges|Waning Sands||-660|4037|
+Under the bridges|Waning Sands||312|4032|
+Under the bridges|Kelly County||-5083|3930|
+Under the bridges|Ambrosia||-2460|3884|
+Under the bridges|Ambrosia||-2173|3808|
+Under the bridges|Leonard County||-474|3787|
+Under the bridges|Ambrosia||-2166|3718|
+Under the bridges|Ambrosia||-2438|3717|
+Under the bridges|Kelly County||-4500|3674|
+Under the bridges|Waning Sands||-234|3470|
+Under the bridges|Waning Sands||-148|3445|
+Under the bridges|Starlet Motel, Kelly County||-5266|3345|
+Under the bridges|Vice-Dale County||875|3221|
+Under the bridges|Leonard County||-380|3192|
+Under the bridges|Waning Sands||117|3176|
+Under the bridges|Waning Sands||214|3080|
+Under the bridges|Kelly County||-3090|2993|
+Under the bridges|Kelly County||-2995|2952|
+Under the bridges|Vice-Dale County||368|2948|
+Under the bridges|Kelly County||-2782|2941|
+Under the bridges|Belville||-2159|2902|
+Under the bridges|Leaf Links, Vice Beach||710|2889|
+Under the bridges|Vice-Dale County||-384|2872|
+Under the bridges|Vice Beach||1245|2844|
+Under the bridges|Vice Beach||1075|2842|
+Under the bridges|Kelly County||-2663|2839|
+Under the bridges|Vice-Dale County||-52|2800|
+Under the bridges|Gellhorn International Raceway||-5863|2748|
+Under the bridges|Belville||-2102|2740|
+Under the bridges|Kelly County||-2776|2729|
+Under the bridges|Vice-Dale County||1170|2686|
+Under the bridges|Gellhorn International Raceway||-6262|2526|
+Under the bridges|Port Gellhorn||-6562|2499|
+Under the bridges|Vice Beach||1037|2415|
+Under the bridges|Washington Beach, Vice Beach||1303|2412|
+Under the bridges|Leonard County||-780|2379|
+Under the bridges|Vice Decor District, Vice City||-101|2376|
+Under the bridges|Vice Decor District, Vice City||-463|2368|
+Under the bridges|Leonard County||-1286|2290|
+Under the bridges|Leonida||-2656|2245|
+Under the bridges|Leonard County||-680|2231|
+Under the bridges|Leonida||-2774|2221|
+Under the bridges|Leonard County||-847|2131|
+Under the bridges|Vice Beach||1613|2125|
+Under the bridges|Gellhorn International Raceway||-6347|2120|
+Under the bridges|Gellhorn International Raceway||-6540|2106|
+Under the bridges|Vice Beach||1368|2017|
+Under the bridges|Vice-Dale County||533|2016|
+Under the bridges|Vice Beach||1714|2012|
+Under the bridges|Leonida||-2654|1964|
+Under the bridges|Vice Beach||1554|1899|
+Under the bridges|Gellhorn International Raceway||-7106|1889|
+Under the bridges|Vice Beach||1360|1766|
+Under the bridges|Vice City||-956|1763|
+Under the bridges|Kelly County||-4460|1719|
+Under the bridges|Leonida||-2798|1675|
+Under the bridges|Vice Beach||1773|1667|
+Under the bridges|Gellhorn International Raceway||-7019|1636|
+Under the bridges|Gellhorn International Raceway||-6230|1581|
+Under the bridges|Leonida||-1236|1577|
+Under the bridges|Gellhorn International Raceway||-6676|1552|
+Under the bridges|Gellhorn International Raceway||-6379|1551|
+Under the bridges|Leonard County||-2780|1467|
+Under the bridges|Rialto Islands||1225|1412|
+Under the bridges|Leonard County||-2065|1311|
+Under the bridges|Leonard County||-2758|1302|
+Under the bridges|Gellhorn International Raceway||-6386|1219|
+Under the bridges|Leonard County||-2027|1082|
+Under the bridges|Rialto Islands||-116|1040|
+Under the bridges|Leonard County||-2504|1038|
+Under the bridges|Leonard County||-2377|1007|
+Under the bridges|Balsero, Vice City||-1872|981|
+Under the bridges|Vice-Dale County||-2954|966|
+Under the bridges|Kelly County||-4838|951|
+Under the bridges|Tisha-Wocka, Vice City||-2478|945|
+Under the bridges|Buckskin||-3340|931|
+Under the bridges|Tisha-Wocka, Vice City||-3040|864|
+Under the bridges|Kelly County||-6834|855|
+Under the bridges|Tisha-Wocka, Vice City||-2920|852|
+Under the bridges|Tisha-Wocka, Vice City||-2961|837|
+Under the bridges|Tisha-Wocka, Vice City||-2998|831|
+Under the bridges|Balsero, Vice City||-2589|762|
+Under the bridges|Tisha-Wocka, Vice City||-2993|723|
+Under the bridges|Kelly County||-5886|644|
+Under the bridges|Capri||-7126|560|
+Under the bridges|Vice-Dale County||-110|505|
+Under the bridges|Vice-Dale County||-3721|483|
+Under the bridges|Balsero, Vice City||-2902|483|
+Under the bridges|Little Cuba, Vice City||-1463|464|
+Under the bridges|Capri||-6230|341|
+Under the bridges|Under the bridges||-3709|290|
+Under the bridges|Mariana County||-4845|282|
+Under the bridges|Balsero, Vice City||-2690|191|
+Under the bridges|Vice-Dale County||642|186|
+Under the bridges|Vice City International Airport||-2944|176|
+Under the bridges|Vice City International Airport||-3084|163|
+Under the bridges|Vice City International Airport||-2953|130|
+Under the bridges|Vice-Dale County||1190|61|
+Under the bridges|Vice City||-1397|39|
+Under the bridges|Leonida||-5011|9|
+Under the bridges|Vice City||-1253|-318|
+Under the bridges|Capri||-6300|-403|
+Under the bridges|Capri||-6411|-466|
+Under the bridges|Mariana County||-6038|-516|
+Under the bridges|Vice City||-45|-518|
+Under the bridges|Leonida||-4261|-581|
+Under the bridges|Vice City||-540|-656|
+Under the bridges|Vice City||-709|-670|
+Under the bridges|Mariana County||-6432|-859|
+Under the bridges|Port Vice City||1082|-1011|
+Under the bridges|Under the bridges||-4459|-1015|
+Under the bridges|Tequesta Retreat, Vice City||-487|-1121|
+Under the bridges|Vice City International Airport||-3290|-1199|
+Under the bridges|Mariana County||-5526|-1321|
+Under the bridges|Vice-Dale County||254|-1556|
+Under the bridges|Mariana County||-4061|-1641|
+Under the bridges|Vice City||-690|-1720|
+Under the bridges|Vice-Dale County||-2185|-1816|
+Under the bridges|Mariana County||-4385|-1924|
+Under the bridges|Leonida||-3144|-1942|
+Under the bridges|Southside, Vice City||-2175|-1985|
+Under the bridges|Bluegrass||-2811|-2051|
+Under the bridges|Vice-Dale County||189|-2059|
+Under the bridges|Bluegrass||-2765|-2062|
+Under the bridges|Leonida||-3333|-2112|
+Under the bridges|Mariana County||-3981|-2229|
+Under the bridges|Mariana County||-3786|-2265|
+Under the bridges|Mariana County||-3985|-2294|
+Under the bridges|Watson Bay||-6031|-2299|
+Under the bridges|Leonida||-3197|-2374|
+Under the bridges|Mariana County||-4997|-2747|
+Under the bridges|Mariana County||-3967|-2811|
+Under the bridges|Hamlet||-3335|-2848|
+Under the bridges|Leonida||-449|-2879|
+Under the bridges|Hamlet||-2411|-2893|
+Under the bridges|Watson Bay||-5031|-2944|
+Under the bridges|Watson Bay||-5353|-3049|
+Under the bridges|Hamlet||-2120|-3115|
+Under the bridges|Leonida||-3432|-3116|
+Under the bridges|Watson Bay||-4557|-3184|
+Under the bridges|Mariana County||-3960|-3234|
+Under the bridges|Mariana County||-688|-3243|
+Under the bridges|Mariana County||-4195|-3247|
+Under the bridges|Hamlet||-2124|-3543|
+Under the bridges|Hamlet||-2499|-3562|
+Under the bridges|Mariana County||-917|-3809|
+Under the bridges|Mariana County||-1497|-4549|
+Under the bridges|Key Lento||-2279|-4653|
+Under the bridges|Grassrivers||-3069|-5059|
+Under the bridges|Key Lento||-1772|-5156|
+Under the bridges|Mariana County||-6041|-6931|
+Under the bridges|Mariana County||-3767|-7033|
+Under the bridges|Mariana County||-5718|-7183|
+BASE jumps|Lummox County||-3061|7143|
+BASE jumps|Lummox County||-3462|6482|
+BASE jumps|Kelly County||-5238|5567|
+BASE jumps|Washington Beach, Vice Beach||1628|2517|
+BASE jumps|Washington Beach, Vice Beach||1858|1953|
+BASE jumps|Bayside, Vice City||-484|1129|
+BASE jumps|Bayside, Vice City||-412|1101|
+BASE jumps|Delphino Cir, Bayside, Vice City||-290|853|
+BASE jumps|Downtown, Vice City||-520|556|
+BASE jumps|Downtown, Vice City||-559|113|
+BASE jumps|Downtown, Vice City||-637|80|
+BASE jumps|Downtown, Vice City||-917|62|
+BASE jumps|Little Cuba, Vice City||-1112|-286|
+BASE jumps|Ocean Beach, Vice Beach||1982|-334|
+BASE jumps|Downtown, Vice City||-794|-427|
+BASE jumps|Downtown, Vice City||-497|-476|
+BASE jumps|Downtown, Vice City||-577|-550|
+BASE jumps|Tequesta, Vice City||-432|-788|
+BASE jumps|Tequesta, Vice City||-502|-804|
+BASE jumps|Tequesta, Vice City||-490|-861|
+BASE jumps|Tequesta, Vice City||-651|-934|
+BASE jumps|Tequesta, Vice City||-793|-1115|
+BASE jumps|Tequesta, Vice City||-1193|-1401|
+BASE jumps|Tequesta, Vice City||-841|-1531|
+BASE jumps|Bluegrass||-2553|-2331|
+Knife flights|Washington Beach, Vice Beach||1484|2524|
+Knife flights|Washington Beach, Vice Beach||1611|2441|
+Knife flights|Washington Beach, Vice Beach||1651|2301|
+Knife flights|Washington Beach, Vice Beach||1743|2112|
+Knife flights|Washington Beach, Vice Beach||1783|2056|
+Knife flights|Washington Beach, Vice Beach||1928|1909|
+Knife flights|Bayside, Vice City||-399|1416|
+Knife flights|Bayside, Vice City||-500|1085|
+Knife flights|Ocean Beach, Vice Beach||1982|984|
+Knife flights|Bayside, Vice City||-499|883|
+Knife flights|Downtown, Vice City||-531|562|
+Knife flights|Downtown, Vice City||-544|515|
+Knife flights|Downtown, Vice City||-537|447|
+Knife flights|Ocean Beach, Vice Beach||1294|258|
+Knife flights|Downtown, Vice City||-609|129|
+Knife flights|Downtown, Vice City||-508|-193|
+Knife flights|Downtown, Vice City||-511|-261|
+Knife flights|Ocean Beach, Vice Beach||1761|-281|
+Knife flights|Downtown, Vice City||-788|-487|
+Knife flights|Downtown, Vice City||-650|-504|
+Knife flights|Downtown, Vice City||-227|-512|
+Knife flights|Downtown, Vice City||-455|-529|
+Knife flights|Downtown, Vice City||-496|-541|
+Knife flights|Downtown, Vice City||-359|-555|
+Knife flights|Downtown, Vice City||-307|-609|
+Knife flights|Downtown, Vice City||-615|-616|
+Knife flights|Tequesta, Vice City||-734|-799|
+Knife flights|Tequesta, Vice City||-490|-812|
+Knife flights|Tequesta, Vice City||-921|-820|
+Knife flights|Tequesta||-639|-833|
+Knife flights|Tequesta, Vice City||-521|-844|
+Knife flights|Tequesta, Vice City||-832|-1240|
+Knife flights|Tequesta, Vice City||-693|-1336|
+Knife flights|Tequesta, Vice City||-1057|-1400|
+Knife flights|Peacock Bay, Vice City||-1294|-2017|
+Knife flights|Peacock Bay, Vice City||-1193|-2018|
+Knife flights|Peacock Bay, Vice City||-1180|-2030|
+Knife flights|Peacock Bay, Vice City||-1400|-2068|
+Knife flights|Peacock Bay, Vice City||-1282|-2115|
+Knife flights|Peacock Bay, Vice City||-1386|-2147|
+Drone races|Top Fun Drones (Moreau)|Mount Kalaga National Park|-3504|7552|
+Drone races|Abandoned Mining Pit|Lummox County|-3403|7366|
+Drone races|Tallaloko Lakeside Resort|Lummox County|-1747|7166|
+Drone races|Millport|Millport|-1147|6442|
+Drone races|Rushwood Logging|Millport, Lummox County|-594|6301|
+Drone races|Draper Refinery West||-7100|5509|
+Drone races|Draper Island Terminal|Port Gellhorn|-7386|5367|
+Drone races|Red Apple Orchard|Kelly County|-5830|5359|
+Drone races|Manifest Canyon|Kelly County|-5661|4916|
+Drone races|Power Station South|Port Gellhorn|-7465|4637|
+Drone races|Thundergolf|Waning Sands|-193|4240|
+Drone races|Captain O'Malley Marina|Ambrosia|-2356|4045|
+Drone races|Evergreen Mall|Waning Sands|42|3933|
+Drone races|Allied Crystal|Allied Crystal, Ambrosia|-2920|3847|
+Drone races|Hot Skidz|Waning Sands|-204|3733|
+Drone races|Port Gellhorn|Port Gellhorn|-6345|3282|
+Drone races|Vice Regal Hotel|Washington Beach, Vice Beach|1388|2716|
+Drone races|Waste Transfer Services|Ambrosia|-2474|2698|
+Drone races|Leaf Links|Leaf Links, Vice Beach|823|2385|
+Drone races|Camp Moonflower|Emerald Springs|-4158|1902|
+Drone races|St. Vitus Medical Center|Vice Beach|1271|1830|
+Drone races|Swampy Sal's Safari Park|Emerald Springs|-3250|1490|
+Drone races|Kowaachobee Village|Buckskin|-4116|897|
+Drone races|Apollo Aggregates|Balsero, Vice City|-1923|796|
+Drone races|Tisha-Wocka Flea Market|Tisha-Wocka, Vice City|-2831|658|
+Drone races|Navitrak|Balsero, Vice City|-2258|640|
+Drone races|Future Leonida Art Museum|Bayside, Vice City|-161|593|
+Drone races|Capri Train Station|Capri|-6660|465|
+Drone races|Wildland Zoo|Vice-Dale County|295|324|
+Drone races|Capri Lake|Capri|-6656|250|
+Drone races|Ravella Drive|Capri|-6845|-51|
+Drone races|Shoreline Market|Shoreline, Vice City|-187|-250|
+Drone races|Avarice Petroleum|Dalton Island|1757|-999|
+Drone races|Ivory Towers|Dalton Island|1837|-1070|
+Drone races|The Jamaica|Dalton Island|1974|-1403|
+Drone races|Deep Roots|Bluegrass|-2320|-2012|
+Drone races|Leonida RC Raceway|Mariana County|-3625|-2767|
+Drone races|Leonida RC Raceway|Mariana County|-4041|-2899|
+Drone races|Watson Bay|Watson Bay|-4598|-3238|
+Drone races|Power Station North|Peregrine Bay|-1553|-3670|
+Drone races|Power Station South|Peregrine Bay|-1620|-3880|
+Safes|Lummox County||-3885|8582|
+Safes|Frampton Islands||-2202|7970|
+Safes|Lummox County||-2500|7941|
+Safes|Lummox County||-4047|7172|
+Safes|Lummox County||-1423|7147|
+Safes|Lummox County||-1365|7121|
+Safes|Lummox County||-1910|7060|
+Safes|Lummox County||-2018|7045|
+Safes|Lummox County||-1958|7041|
+Safes|Lummox County||-1926|6994|
+Safes|Lummox County||-1983|6985|
+Safes|Lummox County||-3164|6978|
+Safes|Millport||-719|6924|
+Safes|Lummox County||-4025|6862|
+Safes|Grayson||-5759|6624|
+Safes|Millport||-1127|6483|
+Safes|Millport||-1101|6479|
+Safes|Millport||-1405|6444|
+Safes|Millport||-1433|6366|
+Safes|Millport||-1262|6352|
+Safes|Leonard County||-1157|5335|
+Safes|Leonard County||148|5275|
+Safes|Port Gellhorn||-7659|4686|
+Safes|Waning Sands||295|4678|
+Safes|Port Gellhorn||-7921|4655|
+Safes|Draper Island, Kelly County||-7057|4645|
+Safes|Port Gellhorn||-7670|4554|
+Safes|Ambrosia||-2774|4541|
+Safes|Ambrosia||-2776|4534|
+Safes|Ambrosia||-2780|4518|
+Safes|Ambrosia||-2808|4507|
+Safes|Waning Sands||-346|4502|
+Safes|Leonard County||-1506|4490|
+Safes|Waning Sands||-484|4470|
+Safes|Ambrosia||-2770|4383|
+Safes|Ambrosia||-2766|4383|
+Safes|Ambrosia||-2790|4378|
+Safes|Sundown, Waning Sands||-763|4373|
+Safes|Port Gellhorn||-6098|4369|
+Safes|Ambrosia||-2794|4368|
+Safes|Ambrosia||-2642|4354|
+Safes|Ambrosia||-2629|4353|
+Safes|Ambrosia||-2635|4350|
+Safes|Port Gellhorn||-6561|4320|
+Safes|Port Gellhorn||-6358|4318|
+Safes|Ambrosia||-2691|4306|
+Safes|Ambrosia||-2696|4303|
+Safes|Port Gellhorn||-6583|4298|
+Safes|Port Gellhorn||-7816|4261|
+Safes|Waning Sands||-311|4247|
+Safes|Safes||-4712|4162|
+Safes|Ambrosia||-2654|4155|
+Safes|Ambrosia||-2586|4102|
+Safes|Ambrosia||-2592|4100|
+Safes|Ambrosia||-2579|4099|
+Safes|Ambrosia||-3259|4088|
+Safes|Ambrosia||-3255|4088|
+Safes|Waning Sands||-198|4078|
+Safes|Ambrosia||-3164|4055|
+Safes|Ambrosia||-2779|4051|
+Safes|Waning Sands||-126|3980|
+Safes|Port Gellhorn||-6859|3979|
+Safes|Port Gellhorn||-6534|3974|
+Safes|Ambrosia||-3028|3965|
+Safes|Ambrosia||-2024|3915|
+Safes|Port Gellhorn||-6411|3909|
+Safes|Port Gellhorn||-6380|3848|
+Safes|Port Gellhorn||-6491|3792|
+Safes|Ambrosia||-2049|3791|
+Safes|Leonard County||-1175|3737|
+Safes|Vinewood Beach||710|3691|
+Safes|Waning Sands||-53|3678|
+Safes|Kelly County||-5406|3676|
+Safes|Interstate 404, Port Gellhorn||-6362|3594|
+Safes|Interstate 404, Port Gellhorn||-6383|3591|
+Safes|Port Gellhorn||-6504|3552|
+Safes|Waning Sands||-14|3534|
+Safes|Vinewood Beach||858|3407|
+Safes|Port Gellhorn||-6348|3372|
+Safes|Waning Sands||89|3344|
+Safes|Waning Sands||-82|3295|
+Safes|Port Gellhorn||-6338|3282|
+Safes|Port Gellhorn||-6368|3226|
+Safes|Port Gellhorn||-6423|3053|
+Safes|Belville||-1396|3047|
+Safes|Belville||-1398|3042|
+Safes|Belville||-1002|2965|
+Safes|Kelly County||-3760|2952|
+Safes|Kelly County||-3382|2820|
+Safes|Kelly County||-3385|2816|
+Safes|Belville||-1406|2801|
+Safes|Belville||-1182|2642|
+Safes|Emerald Springs||-4746|2469|
+Safes|Leaf Links, Vice Beach||185|2367|
+Safes|Port Gellhorn||-6770|2355|
+Safes|Vice Beach||1147|2315|
+Safes|Decor District, Vice City||-318|2307|
+Safes|Vice Decor District, Vice City||-333|2278|
+Safes|Leaf Links, Vice Beach||421|2233|
+Safes|Vice Decor District, Vice City||-289|2214|
+Safes|Vice Beach||1472|2164|
+Safes|Decor District, Vice City||-384|2134|
+Safes|Vice Decor District, Vice City||54|2094|
+Safes|Emerald Springs||-4084|2039|
+Safes|Kelly County||-7564|1959|
+Safes|Kelly County||-7551|1951|
+Safes|Stockyard, Vice City||-62|1940|
+Safes|Stockyard, Vice City||-398|1911|
+Safes|Vice Beach||1506|1834|
+Safes|Vice Beach||1515|1823|
+Safes|Stockyard, Vice City||-454|1816|
+Safes|Vice Beach||1514|1811|
+Safes|Stockyard, Vice City||-479|1805|
+Safes|Washington Beach, Vice Beach||1939|1709|
+Safes|La Perle, Vice City||-624|1667|
+Safes|La Perle, Vice City||-623|1636|
+Safes|Crosstown, Vice City||-409|1616|
+Safes|Crosstown, Vice City||-362|1613|
+Safes|La Perle, Vice City||-1044|1611|
+Safes|La Perle, Vice City||-864|1585|
+Safes|La Perle||-666|1544|
+Safes|Crosstown, Vice City||-490|1522|
+Safes|La Perle, Vice City||-979|1495|
+Safes|La Perle, Vice City||-1000|1490|
+Safes|Rialto Islands||425|1418|
+Safes|Leonard County||-2610|1391|
+Safes|Rialto Islands||757|1381|
+Safes|Ocean Beach, Vice Beach||1657|1362|
+Safes|Ocean Beach, Vice Beach||1661|1359|
+Safes|La Perle, Vice City||-1008|1357|
+Safes|Washington Beach, Vice Beach||1958|1352|
+Safes|Rialto Islands||977|1314|
+Safes|Rialto Islands||928|1312|
+Safes|Rialto Islands||933|1310|
+Safes|La Perle, Vice City||-1293|1307|
+Safes|Ocean Beach, Vice Beach||1760|1296|
+Safes|Rialto Islands||890|1285|
+Safes|Rialto Islands||533|1284|
+Safes|Rialto Islands||832|1283|
+Safes|Bayside, Vice City||-399|1273|
+Safes|La Perle||-1010|1266|
+Safes|Rialto Islands||369|1263|
+Safes|Rialto Islands||295|1261|
+Safes|La Perle, Vice City||-1076|1259|
+Safes|Rialto Islands||162|1226|
+Safes|Crosstown, Vice City||-734|1224|
+Safes|Rialto Islands||168|1224|
+Safes|Rialto Islands||482|1217|
+Safes|Rialto Islands||476|1215|
+Safes|La Perle, Vice City||-1265|1201|
+Safes|Crosstown, Vice City||-680|1183|
+Safes|Crosstown, Vice City||-666|1175|
+Safes|Ocean Beach, Vice Beach||1775|1171|
+Safes|Ocean Beach, Vice Beach||1777|1166|
+Safes|Leonard County||-2063|1152|
+Safes|Ocean Beach, Vice Beach||1678|1133|
+Safes|Rialto Islands||529|1132|
+Safes|Crosstown, Vice City||-614|1130|
+Safes|Rialto Islands||630|1115|
+Safes|Rockridge, Vice City||-1183|1111|
+Safes|Rockridge, Vice City||-1176|1110|
+Safes|Crosstown, Vice City||-589|1089|
+Safes|Rockridge, Vice City||-995|1046|
+Safes|Ocean Beach, Vice Beach||1783|1016|
+Safes|Rockridge, Vice City||-1281|1009|
+Safes|Rockridge, Vice City||-1158|1007|
+Safes|Delphino Cir, Bayside, Vice City||-320|969|
+Safes|Delphino Cir, Bayside, Vice City||-314|943|
+Safes|Crosstown, Vice City||-785|898|
+Safes|Crosstown, Vice City||-770|888|
+Safes|Buckskin||-3561|844|
+Safes|Rockridge, Vice City||-1354|814|
+Safes|Rockridge, Vice City||-1449|796|
+Safes|Balsero, Vice City||-1718|763|
+Safes|Rockridge, Vice City||-1058|761|
+Safes|Rockridge, Vice City||-1050|759|
+Safes|Buckskin||-3623|725|
+Safes|Balsero, Vice City||-2310|703|
+Safes|Rockridge, Vice City||-1187|703|
+Safes|Rockridge, Vice City||-1340|700|
+Safes|Capri||-7340|691|
+Safes|Ocean Beach, Vice Beach||1770|677|
+Safes|Ocean Beach, Vice Beach||1775|676|
+Safes|Crosstown, Vice City||-644|659|
+Safes|Balsero, Vice City||-1571|645|
+Safes|Starfish Island||927|627|
+Safes|Rockridge, Vice City||-1354|623|
+Safes|Balsero, Vice City||-2543|622|
+Safes|Ocean Beach, Vice Beach||1805|600|
+Safes|Balsero, Vice City||-1562|596|
+Safes|Balsero, Vice City||-2675|595|
+Safes|Capri||-6843|536|
+Safes|Ocean Beach, Vice Beach||1797|521|
+Safes|Balsero, Vice City||-2370|495|
+Safes|Starfish Island||592|465|
+Safes|Capri||-7081|453|
+Safes|Shoreline, Vice City||-310|453|
+Safes|Little Cuba, Vice City||-1292|450|
+Safes|Balsero, Vice City||-2016|448|
+Safes|Balsero, Vice City||-1923|410|
+Safes|Little Cuba, Vice City||-1139|380|
+Safes|Ocean Beach, Vice Beach||1401|367|
+Safes|Vice-Dale County||116|360|
+Safes|Balsero, Vice City||-2106|316|
+Safes|Ocean Beach, Vice Beach||1792|314|
+Safes|Ocean Beach, Vice Beach||1792|306|
+Safes|Capri||-6940|287|
+Safes|Capri||-7306|260|
+Safes|Ocean Beach, Vice Beach||1622|244|
+Safes|Little Cuba, Vice City||-1171|233|
+Safes|Ocean Beach, Vice Beach||1558|230|
+Safes|Little Cuba, Vice City||-1175|227|
+Safes|Capri||-6838|221|
+Safes|Ocean Beach, Vice Beach||1722|197|
+Safes|Vice City||-1437|179|
+Safes|Salton, Vice City||-1970|174|
+Safes|Vice City||-294|174|
+Safes|Capri||-6825|161|
+Safes|Little Cuba, Vice City||-1042|158|
+Safes|Capri||-6794|142|
+Safes|Capri||-6823|136|
+Safes|Capri||-6858|115|
+Safes|Downtown, Vice City||-900|112|
+Safes|Shoreline, Vice City||-296|94|
+Safes|Little Cuba, Vice City||-1036|83|
+Safes|Capri||-6640|79|
+Safes|Capri||-6637|71|
+Safes|Capri||-6631|69|
+Safes|Ocean Beach, Vice Beach||1710|55|
+Safes|Ocean Beach, Vice Beach||1628|33|
+Safes|Capri||-6746|26|
+Safes|Capri||-6741|24|
+Safes|Ocean Beach, Vice Beach||1805|20|
+Safes|Capri||-6540|10|
+Safes|Vice-Dale County||1084|10|
+Safes|Capri||-6536|3|
+Safes|Capri||-6529|2|
+Safes|Little Cuba, Vice City||-1246|-3|
+Safes|Little Cuba, Vice City||-1208|-40|
+Safes|Vice-Dale County||1092|-58|
+Safes|Downtown, Vice City||-700|-97|
+Safes|Downtown, Vice City||-883|-136|
+Safes|Downtown, Vice City||-720|-154|
+Safes|Downtown, Vice City||-614|-157|
+Safes|Downtown, Vice City||-712|-168|
+Safes|Capri||-6749|-201|
+Safes|Little Cuba, Vice City||-1161|-203|
+Safes|Capri||-6808|-209|
+Safes|Downtown, Vice City||-774|-228|
+Safes|Leonida||-4412|-249|
+Safes|Capri||-6813|-261|
+Safes|Downtown, Vice City||-593|-291|
+Safes|Safes||-8354|-327|
+Safes|Capri||-6676|-363|
+Safes|Vice City||-1734|-498|
+Safes|Ocean Beach, Vice Beach||2035|-500|
+Safes|Vice City||-1735|-510|
+Safes|Port Vice City||1477|-539|
+Safes|Salton, Vice City||-1671|-557|
+Safes|Salton, Vice City||-1636|-562|
+Safes|Salton, Vice City||-1449|-574|
+Safes|Salton, Vice City||-1156|-589|
+Safes|Capri||-6229|-792|
+Safes|Port Vice City||1125|-807|
+Safes|Port Vice City||614|-861|
+Safes|Tequesta, Vice City||-950|-941|
+Safes|Tequesta, Vice City||-1037|-1031|
+Safes|Vice City International Airport||-1809|-1063|
+Safes|Tequesta||-935|-1089|
+Safes|Mariana County||-5425|-1100|
+Safes|Tequesta, Vice City||-977|-1231|
+Safes|Tequesta, Vice City||-952|-1241|
+Safes|Tequesta, Vice City||-975|-1255|
+Safes|Tequesta, Vice City||-965|-1261|
+Safes|Tequesta, Vice City||-1055|-1294|
+Safes|Salton, Vice City||-1437|-1334|
+Safes|Peacock Bay, Vice City||-1283|-1688|
+Safes|Peacock Bay, Vice City||-1264|-1689|
+Safes|Peacock Bay, Vice City||-1204|-1708|
+Safes|Mariana County||-5109|-1786|
+Safes|Peacock Bay, Vice City||-1329|-1788|
+Safes|Southside, Vice City||-1697|-1821|
+Safes|Mariana County||-3522|-2019|
+Safes|Southside, Vice City||-1654|-2035|
+Safes|Southside, Vice City||-2026|-2041|
+Safes|Southside, Vice City||-2025|-2048|
+Safes|Southside, Vice City||-1663|-2073|
+Safes|Southside, Vice City||-1769|-2222|
+Safes|Mariana County||-4111|-2366|
+Safes|Catalan Key||-250|-2548|
+Safes|Mariana County||-4962|-2549|
+Safes|Catalan Key||-363|-2629|
+Safes|Hamlet||-2942|-2659|
+Safes|Vice City||-1046|-2670|
+Safes|Peregrine Bay||-1838|-2879|
+Safes|Mariana County||-4585|-2930|
+Safes|Watson Bay||-4575|-2930|
+Safes|Hamlet||-3288|-2966|
+Safes|Watson Bay||-5389|-3118|
+Safes|Watson Bay||-4758|-3143|
+Safes|Hamlet||-2740|-3166|
+Safes|Hamlet||-2728|-3167|
+Safes|Hamlet||-2651|-3174|
+Safes|Watson Bay||-4942|-3181|
+Safes|Hamlet||-2206|-3194|
+Safes|Watson Bay||-4575|-3235|
+Safes|Hamlet||-3008|-3241|
+Safes|Hamlet||-2225|-3265|
+Safes|Watson Bay||-5065|-3278|
+Safes|Watson Bay||-5063|-3284|
+Safes|Hamlet||-2586|-3284|
+Safes|Hamlet||-2486|-3402|
+Safes|Watson Bay||-4868|-3417|
+Safes|Peregrine Bay||-1919|-3423|
+Safes|Hamlet||-2650|-3519|
+Safes|Hamlet||-2674|-3532|
+Safes|Hamlet||-2542|-3643|
+Safes|Mariana County||-3953|-4097|
+Safes|Grassrivers||-3025|-4107|
+Safes|Grassrivers||-3015|-4112|
+Safes|Safes||-6495|-4400|
+Safes|Mariana County||-3464|-4473|
+Safes|Mariana County||-3495|-4516|
+Safes|Mariana County||-3476|-4564|
+Safes|Mariana County||-3841|-4956|
+Safes|Key Lento||-2241|-5390|
+Safes|Key Lento||-2241|-5395|
+Safes|Key Lento||-1940|-5436|
+Safes|Key Lento||-1935|-5438|
+Safes|Key Lento||-2239|-5639|
+Safes|Key Lento||-2311|-5722|
+Safes|Key Lento||-2468|-5983|
+Safes|Key Lento||-2700|-6137|
+Safes|Key Lento||-2701|-6141|
+Safes|Mariana County||-7408|-6258|
+Safes|Southwind||-6413|-6350|
+Safes|Key Lento||-2950|-6368|
+Safes|Key Lento||-2763|-6495|
+Safes|Key Lento||-2767|-6498|
+Safes|Key Lento||-2905|-6590|
+Safes|Key Lento||-2909|-6592|
+Safes|Safes||-8774|-6755|
+Towable ATMs|ATM (Towable)|Lummox County|-4084|7191|
+Towable ATMs|ATM (Towable)|Lummox County|-4084|7156|
+Towable ATMs|ATM (Towable)|Millport|-1441|6352|
+Towable ATMs|ATM (Towable)|Millport|-1276|6328|
+Towable ATMs|ATM (Towable)|Waning Sands|-465|4782|
+Towable ATMs|ATM (Towable)|Ambrosia|-2766|4372|
+Towable ATMs|ATM (Towable)|Ambrosia|-3146|4267|
+Towable ATMs|ATM (Towable)|Waning Sands|-314|4235|
+Towable ATMs|ATM (Towable)|Leonard County|325|4158|
+Towable ATMs|ATM (Towable)|Waning Sands|-181|4054|
+Towable ATMs|ATM (Towable)|Waning Sands|-75|4028|
+Towable ATMs|ATM (Towable)|Waning Sands|21|4011|
+Towable ATMs|ATM (Towable)|Waning Sands|-198|3932|
+Towable ATMs|ATM (Towable)|Port Gellhorn|-6380|3910|
+Towable ATMs|ATM (Towable)|Ambrosia|-2251|3764|
+Towable ATMs|ATM (Towable)|Port Gellhorn|-6356|3523|
+Towable ATMs|ATM (Towable)|Belville|-1280|2881|
+Towable ATMs|ATM (Towable)|Belville|-815|2839|
+Towable ATMs|ATM (Towable)|Organic Food Market, Belville|-1450|2785|
+Towable ATMs|ATM (Towable)|Port Gellhorn|-6333|2736|
+Towable ATMs|ATM (Towable)|Belville|-1799|2714|
+Towable ATMs|ATM (Towable)|Washington Beach, Vice Beach|1377|2463|
+Towable ATMs|ATM (Towable)|Vice Decor District, Vice City|-112|2332|
+Towable ATMs|ATM (Towable)|Decor District, Vice City|-316|2316|
+Towable ATMs|ATM (Towable)|Vice Decor District, Vice City|-158|2305|
+Towable ATMs|ATM (Towable)|Vice Beach|1506|2170|
+Towable ATMs|ATM (Towable)|Vice Beach|926|2084|
+Towable ATMs|ATM (Towable)|Vice Decor District, Vice City|-186|2066|
+Towable ATMs|ATM (Towable)|Stockyard, Vice City|-73|1922|
+Towable ATMs|ATM (Towable)|Vice Beach|1500|1829|
+Towable ATMs|ATM (Towable)|Vice Beach|1583|1818|
+Towable ATMs|ATM (Towable)|Vice Beach|1513|1809|
+Towable ATMs|ATM (Towable)|Vice Beach|1467|1752|
+Towable ATMs|ATM (Towable)|La Perle, Vice City|-624|1646|
+Towable ATMs|ATM (Towable)|Crosstown, Vice City|-435|1625|
+Towable ATMs|ATM (Towable)|Crosstown, Vice City|-351|1620|
+Towable ATMs|ATM (Towable)|Crosstown, Vice City|-349|1610|
+Towable ATMs|ATM (Towable)|La Perle, Vice City|-976|1585|
+Towable ATMs|ATM (Towable)|Crosstown, Vice City|-500|1506|
+Towable ATMs|ATM (Towable)|Emerald Springs|-3222|1437|
+Towable ATMs|ATM (Towable)|Washington Beach, Vice Beach|1894|1412|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1709|1348|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1714|1348|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1725|1198|
+Towable ATMs|ATM (Towable)|Crosstown, Vice City|-712|1161|
+Towable ATMs|ATM (Towable)|Leonard County|-2049|1146|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1697|1096|
+Towable ATMs|ATM (Towable)|Rockridge, Vice City|-1162|1030|
+Towable ATMs|ATM (Towable)|Rockridge, Vice City|-1360|1011|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|2015|949|
+Towable ATMs|ATM (Towable)|Bayside, Vice City|-414|879|
+Towable ATMs|ATM (Towable)|Rockridge, Vice City|-1369|802|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1649|799|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-584|784|
+Towable ATMs|ATM (Towable)|Crosstown, Vice City|-715|740|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1581|634|
+Towable ATMs|ATM (Towable)|Capri|-6837|554|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1355|505|
+Towable ATMs|ATM (Towable)|Balsero, Vice City|-2414|462|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1595|418|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1410|360|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1404|353|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-508|346|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1798|326|
+Towable ATMs|ATM (Towable)|Capri|-6965|322|
+Towable ATMs|ATM (Towable)|Capri|-7084|318|
+Towable ATMs|ATM (Towable)|Capri|-6932|292|
+Towable ATMs|ATM (Towable)|Shoreline, Vice City|-334|255|
+Towable ATMs|ATM (Towable)|Capri|-6805|251|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1606|200|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-556|197|
+Towable ATMs|ATM (Towable)|Salton, Vice City|-1977|187|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1816|177|
+Towable ATMs|ATM (Towable)|Little Cuba, Vice City|-1219|153|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-838|73|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1730|63|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1722|53|
+Towable ATMs|ATM (Towable)|Capri|-6902|50|
+Towable ATMs|ATM (Towable)|Ocean Beach, Vice Beach|1653|37|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-571|23|
+Towable ATMs|ATM (Towable)|Shoreline, Vice City|-81|-14|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-539|-97|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-904|-108|
+Towable ATMs|ATM (Towable)|Vice City|-202|-110|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-901|-147|
+Towable ATMs|ATM (Towable)|Salton, Vice City|-1485|-163|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-755|-177|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-691|-265|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-547|-336|
+Towable ATMs|ATM (Towable)|Port Vice City|278|-358|
+Towable ATMs|ATM (Towable)|Port Vice City|426|-398|
+Towable ATMs|ATM (Towable)|Port Vice City|677|-477|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-573|-491|
+Towable ATMs|ATM (Towable)|Tequesta, Vice City|-866|-511|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-435|-523|
+Towable ATMs|ATM (Towable)|Tequesta, Vice City|-819|-535|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-436|-599|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-709|-606|
+Towable ATMs|ATM (Towable)|Downtown, Vice City|-814|-638|
+Towable ATMs|ATM (Towable)|Salton, Vice City|-1276|-694|
+Towable ATMs|ATM (Towable)|Tequesta, Vice City|-662|-790|
+Towable ATMs|ATM (Towable)|Salton, Vice City|-1315|-869|
+Towable ATMs|ATM (Towable)|Tequesta, Vice City|-823|-976|
+Towable ATMs|ATM (Towable)|Tequesta, Vice City|-854|-989|
+Towable ATMs|ATM (Towable)|Tequesta Retreat, Vice City|-319|-1024|
+Towable ATMs|ATM (Towable)|Tequesta|-947|-1101|
+Towable ATMs|ATM (Towable)|Tequesta, Vice City|-819|-1247|
+Towable ATMs|ATM (Towable)|Tequesta, Vice City|-855|-1335|
+Towable ATMs|ATM (Towable)|Tequesta, Vice City|-1063|-1473|
+Towable ATMs|ATM (Towable)|Tequesta, Vice City|-1065|-1481|
+Towable ATMs|ATM (Towable)|Southside, Vice City|-1707|-1782|
+Towable ATMs|ATM (Towable)|Peacock Bay, Vice City|-1316|-1796|
+Towable ATMs|ATM (Towable)|Peacock Bay, Vice City|-1237|-1887|
+Towable ATMs|ATM (Towable)|Southside, Vice City|-1668|-2079|
+Towable ATMs|ATM (Towable)|Southside, Vice City|-1772|-2204|
+Towable ATMs|ATM (Towable)|Southside, Vice City|-1956|-2461|
+Towable ATMs|ATM (Towable)|Hamlet|-2596|-3192|
+Towable ATMs|ATM (Towable)|Hamlet|-2222|-3236|
+Towable ATMs|ATM (Towable)|Watson Bay|-5067|-3276|
+Towable ATMs|ATM (Towable)|Hamlet|-2543|-3319|
+Towable ATMs|ATM (Towable)|Watson Bay|-4919|-3359|
+Towable ATMs|ATM (Towable)|Watson Bay|-4837|-3374|
+Towable ATMs|ATM (Towable)|Watson Bay|-4930|-3381|
+Towable ATMs|ATM (Towable)|Watson Bay|-5138|-3521|
+Towable ATMs|ATM (Towable)|Key Lento|-2110|-5468|
+Towable ATMs|ATM (Towable)|Key Lento|-2132|-5519|
+Towable ATMs|ATM (Towable)|Key Lento|-2698|-6149|
+Towable ATMs|ATM (Towable)|Southwind|-6387|-6392|

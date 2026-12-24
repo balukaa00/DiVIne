@@ -275,16 +275,16 @@ const char* setCash(i64 target) {
 namespace {
 bool g_clothesFault = false;
 u64 inventoryOf(const Ent* ped) { __try { const u64 e = fn<u64 (*)(const Ent*)>(0x0526E340)(ped); const u32 h = e ? *reinterpret_cast<u32*>(e + 0x9C) : 0; return h ? fn<u64 (*)(u32)>(0x050AB0D0)(h) : 0; } __except (EXCEPTION_EXECUTE_HANDLER) { return 0; } }
-int bookPieces(u64 query, const u32* ids, int n, const u64* wardrobe, int* added, int* noRoom, int* looked) {   // 1 done, 0 refused, -1 fault
+int bookPieces(u64 query, const u32* ids, int n, const u64* wardrobe, int* added, int* noRoom, int* looked) {   // wardrobe null: any place that takes it. 1 done, 0 refused, -1 fault
     __try {
-        const u32 none = *reinterpret_cast<u32*>(base + 0x0AB3CD80); u32 id = none; const u64 turned[2]{_rotl64(wardrobe[0], 32), _rotl64(wardrobe[1], 32)};   // the slot search writes ids with the halves swapped
+        const u32 none = *reinterpret_cast<u32*>(base + 0x0AB3CD80); u32 id = none; const u64 turned[2]{wardrobe ? _rotl64(wardrobe[0], 32) : 0, wardrobe ? _rotl64(wardrobe[1], 32) : 0};   // the slot search writes ids with the halves swapped
         u64 tx = fn<u64 (*)(u64, u32, u8, u32)>(0x02EC2410)(query, kReason, 0, 0); if (!tx) return 0;
         for (; *looked < n && *looked < 100 && *added < 25; ++*looked) {
             const u32 piece = ids[*looked]; SlotList slots; slots.capacity = 4; slots.count = 0; slots.data = slots.own; alignas(16) u8 slot[0x38]{}; u32 type = 0;
             const bool found = fn<u8 (*)(u64, u32, i64, SlotList*, void*, void*)>(0x008F8C70)(query, piece, 1, &slots, nullptr, nullptr) != 0;
             for (u32 k = 0; found && slots.data && k < slots.count && k < 64 && !type; ++k) {   // only this character's wardrobe, and only where one more fits
                 const u8* s = slots.data + k * 0x38; const u64* o = reinterpret_cast<const u64*>(s);
-                if (*reinterpret_cast<const i64*>(s + 0x20) > 0 && ((o[0] == turned[0] && o[1] == turned[1]) || (o[0] == wardrobe[0] && o[1] == wardrobe[1]))) { type = *reinterpret_cast<const u32*>(s + 0x30); memcpy(slot, s, sizeof slot); }
+                if (*reinterpret_cast<const i64*>(s + 0x20) > 0 && (wardrobe == nullptr ? o[0] && o[1] : (o[0] == turned[0] && o[1] == turned[1]) || (o[0] == wardrobe[0] && o[1] == wardrobe[1]))) { type = *reinterpret_cast<const u32*>(s + 0x30); memcpy(slot, s, sizeof slot); }
             }
             if (slots.data && slots.data != slots.own) fn<void (*)(void*)>(0x04D9C130)(slots.data);
             if (!type) { ++*noRoom; continue; }
@@ -297,14 +297,16 @@ int bookPieces(u64 query, const u32* ids, int n, const u64* wardrobe, int* added
     } __except (EXCEPTION_EXECUTE_HANDLER) { return -1; }
 }
 }  // namespace
-const char* addPieces(Ent ped, const u32* ids, int n, const u64 wardrobe[2], int* added, int* noRoom, int* looked, bool* fatal) {
+static const char* book(Ent ped, const u32* ids, int n, const u64* wardrobe, int* added, int* noRoom, int* looked, bool* fatal) {
     *added = *noRoom = *looked = 0; *fatal = true;
     if (g_clothesFault) return "This is off until restart"; if (!sigsOk()) return "Not available on this build";
     const u64 inv = inventoryOf(&ped), query = rd<u64>(inv + 0x198); *fatal = false; if (!inv || !query) return "No character right now";
     const int r = ready(inv); if (r == 0) return "The inventory isn't ready yet";
     if (r > 0) { const int b = bookPieces(query, ids, n, wardrobe, added, noRoom, looked); if (b > 0) return nullptr; if (b == 0) return "The game refused them"; }
-    *fatal = true; g_clothesFault = true; logf("clothes: fault, switched off until restart"); return "Adding clothes faulted and is off until restart";
+    *fatal = true; g_clothesFault = true; logf("inventory: fault, switched off until restart"); return "That faulted and is off until restart";
 }
+const char* addPieces(Ent ped, const u32* ids, int n, const u64 wardrobe[2], int* added, int* noRoom, int* looked, bool* fatal) { return book(ped, ids, n, wardrobe, added, noRoom, looked, fatal); }
+const char* addItems(Ent ped, const u32* ids, int n, int* added, int* noRoom, bool* fatal) { int looked = 0; return book(ped, ids, n, nullptr, added, noRoom, &looked, fatal); }
 
 // ------------------------------------------------------------------ parts of a weapon (inventory items inside an item)
 // addRequest is Maxello1's add request, as Kerosene carries it (MIT): the game builds and submits its own transaction.

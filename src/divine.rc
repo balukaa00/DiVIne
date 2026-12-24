@@ -7,9 +7,11 @@
 106 RCDATA "..\\data\\modelparts.bin"
 107 RCDATA "..\\data\\locknames.txt"
 108 RCDATA "..\\data\\clothes.txt"
+109 RCDATA "..\\data\\items.txt"
+110 RCDATA "..\\data\\collect.txt"
 1 VERSIONINFO
-FILEVERSION 2,2,0,0
-PRODUCTVERSION 2,2,0,0
+FILEVERSION 2,3,0,0
+PRODUCTVERSION 2,3,0,0
 FILETYPE VFT_DLL
 BEGIN
   BLOCK "StringFileInfo"
@@ -18,8 +20,8 @@ BEGIN
     BEGIN
       VALUE "FileDescription", "DiVIne trainer and mod loader"
       VALUE "ProductName", "DiVIne"
-      VALUE "FileVersion", "2.2"
-      VALUE "ProductVersion", "2.2"
+      VALUE "FileVersion", "2.3"
+      VALUE "ProductVersion", "2.3"
     END
   END
   BLOCK "VarFileInfo"

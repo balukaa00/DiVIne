@@ -1,12 +1,13 @@
 // The overlay. Click-through layered windows drawn in software, so nothing here touches the game's renderer
-// or its frame generation. One idea runs through it: a solid white block that slides to whatever is selected
-// and inverts the text it passes over.
+// or its frame generation. One idea runs through it: a solid block that slides to whatever is selected
+// and inverts the text it passes over. Colours come from the theme: a grey here is a shade between its background and its text.
 #include "ui.h"
 #include "pictures.h"
 #include "game.h"
 #include "menu.h"
 #include "pad.h"
 #include "shortcuts.h"
+#include "theme.h"
 #include <d2d1.h>
 #include <dwrite.h>
 #include <wincodec.h>
@@ -47,8 +48,15 @@ void fonts(float s) {
         ComPtr<IDWriteInlineObject> dots; g_dw->CreateEllipsisTrimmingSign(g_fonts[k].Get(), &dots); const DWRITE_TRIMMING t{DWRITE_TRIMMING_GRANULARITY_CHARACTER, 0, 0}; g_fonts[k]->SetTrimming(&t, dots.Get());
     }
 }
+theme::Colours g_th = theme::Colours{};                             // what this frame is drawn with
+constexpr float kMark = 2, kInk = 3;                             // in place of a grey: the highlight, and what is written on it
 struct Surface {                                                 // a premultiplied bitmap Direct2D can draw on and a layered window can show
-    int w = 0, h = 0; HDC dc = nullptr; HBITMAP bmp = nullptr; HGDIOBJ old = nullptr; void* bits = nullptr; ComPtr<ID2D1DCRenderTarget> rt; ComPtr<ID2D1SolidColorBrush> brush;
+    int w = 0, h = 0; HDC dc = nullptr; HBITMAP bmp = nullptr; HGDIOBJ old = nullptr; void* bits = nullptr; ComPtr<ID2D1DCRenderTarget> rt; ComPtr<ID2D1SolidColorBrush> brush; bool on = false;   // on: drawing over the highlight, so greys run from its text colour to the highlight itself
+    D2D1_COLOR_F shade(float g, float a = 1) const {
+        const uint32_t from = on ? g_th.ink : g_th.back, to = on ? g_th.mark : g_th.text; if (g == kMark) return D2D1::ColorF(g_th.mark, a); if (g == kInk) return D2D1::ColorF(g_th.ink, a);
+        const float k = std::clamp(on ? g : (g - 0.035f) / 0.965f, 0.f, 1.f); auto mix = [&](int s) { return (float(from >> s & 255) * (1 - k) + float(to >> s & 255) * k) / 255; }; return D2D1::ColorF(mix(16), mix(8), mix(0), a);
+    }
+    static float curve(D2D1_RECT_F r, float rad) { return rad * 2 >= std::min(r.right - r.left, r.bottom - r.top) - 1 ? rad : rad * (g_th.corners == 0 ? 1.f : g_th.corners == 1 ? 0.45f : 0.f); }   // circles and pills stay what they are
     bool size(int nw, int nh) {
         if (nw == w && nh == h && rt) return true;
         if (dc) { SelectObject(dc, old); DeleteObject(bmp); DeleteDC(dc); dc = nullptr; }
@@ -61,10 +69,10 @@ struct Surface {                                                 // a premultipl
         rt->SetTextAntialiasMode(D2D1_TEXT_ANTIALIAS_MODE_GRAYSCALE); rt->CreateSolidColorBrush(D2D1::ColorF(1, 1, 1), &brush);
         return true;
     }
-    void fill(D2D1_RECT_F r, float grey, float a = 1) { brush->SetColor(D2D1::ColorF(grey, grey, grey, a)); rt->FillRectangle(r, brush.Get()); }
-    void round(D2D1_RECT_F r, float rad, float grey, float a = 1) { brush->SetColor(D2D1::ColorF(grey, grey, grey, a)); rt->FillRoundedRectangle(D2D1::RoundedRect(r, rad, rad), brush.Get()); }
+    void fill(D2D1_RECT_F r, float grey, float a = 1) { brush->SetColor(shade(grey, a)); rt->FillRectangle(r, brush.Get()); }
+    void round(D2D1_RECT_F r, float rad, float grey, float a = 1) { rad = curve(r, rad); brush->SetColor(shade(grey, a)); rt->FillRoundedRectangle(D2D1::RoundedRect(r, rad, rad), brush.Get()); }
     void swatch(D2D1_RECT_F r, float rad, uint32_t rgb) { brush->SetColor(D2D1::ColorF(rgb)); rt->FillRoundedRectangle(D2D1::RoundedRect(r, rad, rad), brush.Get()); }
-    void ring(D2D1_RECT_F r, float rad, float grey, float t) { brush->SetColor(D2D1::ColorF(grey, grey, grey, 1)); rt->DrawRoundedRectangle(D2D1::RoundedRect(D2D1::RectF(r.left + t / 2, r.top + t / 2, r.right - t / 2, r.bottom - t / 2), rad - t / 2, rad - t / 2), brush.Get(), t); }
+    void ring(D2D1_RECT_F r, float rad, float grey, float t) { rad = std::max(curve(r, rad), t / 2); brush->SetColor(shade(grey)); rt->DrawRoundedRectangle(D2D1::RoundedRect(D2D1::RectF(r.left + t / 2, r.top + t / 2, r.right - t / 2, r.bottom - t / 2), rad - t / 2, rad - t / 2), brush.Get(), t); }
     void icon(wchar_t g, D2D1_RECT_F r, float grey) {
         if (g != kHanger) { text(std::wstring(1, g), Icon, r, grey, DWRITE_TEXT_ALIGNMENT_CENTER); return; }
         static ComPtr<ID2D1PathGeometry> hanger; static ComPtr<ID2D1StrokeStyle> style;   // 20 x 20 units
@@ -75,18 +83,18 @@ struct Surface {                                                 // a premultipl
             g_d2d->CreateStrokeStyle(D2D1::StrokeStyleProperties(D2D1_CAP_STYLE_ROUND, D2D1_CAP_STYLE_ROUND, D2D1_CAP_STYLE_ROUND, D2D1_LINE_JOIN_ROUND), nullptr, 0, &style);
         }
         const float u = g_fontScale * 0.9f; D2D1_MATRIX_3X2_F old; rt->GetTransform(&old); rt->SetTransform(D2D1::Matrix3x2F::Scale(u, u) * D2D1::Matrix3x2F::Translation((r.left + r.right) / 2 - 10 * u, (r.top + r.bottom) / 2 - 10 * u) * *D2D1::Matrix3x2F::ReinterpretBaseType(&old));
-        brush->SetColor(D2D1::ColorF(grey, grey, grey, 1)); rt->DrawGeometry(hanger.Get(), brush.Get(), 1.25f, style.Get()); rt->SetTransform(old);
+        brush->SetColor(shade(grey)); rt->DrawGeometry(hanger.Get(), brush.Get(), 1.25f, style.Get()); rt->SetTransform(old);
     }
     void text(const std::wstring& s, Font f, D2D1_RECT_F r, float grey, DWRITE_TEXT_ALIGNMENT al = DWRITE_TEXT_ALIGNMENT_LEADING) {
         if (s.empty() || r.right <= r.left) return;
-        g_fonts[f]->SetTextAlignment(al); brush->SetColor(D2D1::ColorF(grey, grey, grey, 1)); rt->DrawText(s.c_str(), UINT32(s.size()), g_fonts[f].Get(), r, brush.Get(), D2D1_DRAW_TEXT_OPTIONS_CLIP);
+        g_fonts[f]->SetTextAlignment(al); brush->SetColor(shade(grey)); rt->DrawText(s.c_str(), UINT32(s.size()), g_fonts[f].Get(), r, brush.Get(), D2D1_DRAW_TEXT_OPTIONS_CLIP);
     }
     float button(uint32_t b, float x, float mid, float grey, float hole) {   // a pad button at x, centred on mid; returns its width
         const bool sony = g_padSony; const float u = g_fontScale, d = 20 * u;
         if (b == pad::L1 || b == pad::R1) { const std::wstring t = b == pad::L1 ? (sony ? L"L1" : L"LB") : (sony ? L"R1" : L"RB"); const float w = 28 * u; round(D2D1::RectF(x, mid - 9 * u, x + w, mid + 9 * u), 6 * u, grey); text(t, Tiny, D2D1::RectF(x, mid - 9 * u, x + w, mid + 9 * u), hole, DWRITE_TEXT_ALIGNMENT_CENTER); return w; }
         round(D2D1::RectF(x, mid - d / 2, x + d, mid + d / 2), d / 2, grey); const float cx = x + d / 2, q = 4 * u, t = 1.6f * u;
         if (!sony) { text(b == pad::A ? L"A" : b == pad::B ? L"B" : b == pad::X ? L"X" : L"Y", Tiny, D2D1::RectF(x, mid - d / 2, x + d, mid + d / 2), hole, DWRITE_TEXT_ALIGNMENT_CENTER); return d; }
-        brush->SetColor(D2D1::ColorF(hole, hole, hole, 1)); auto line = [&](float x0, float y0, float x1, float y1) { rt->DrawLine({cx + x0, mid + y0}, {cx + x1, mid + y1}, brush.Get(), t); };
+        brush->SetColor(shade(hole)); auto line = [&](float x0, float y0, float x1, float y1) { rt->DrawLine({cx + x0, mid + y0}, {cx + x1, mid + y1}, brush.Get(), t); };
         if (b == pad::A) { line(-q, -q, q, q); line(-q, q, q, -q); } else if (b == pad::B) rt->DrawEllipse(D2D1::Ellipse({cx, mid}, q * 1.1f, q * 1.1f), brush.Get(), t); else if (b == pad::X) rt->DrawRectangle(D2D1::RectF(cx - q, mid - q, cx + q, mid + q), brush.Get(), t);
         else { const float h = q * 1.15f; line(0, -h - 0.5f * u, h, q * 0.8f); line(h, q * 0.8f, -h, q * 0.8f); line(-h, q * 0.8f, 0, -h - 0.5f * u); }
         return d;
@@ -253,7 +261,7 @@ const Glyph kIcons[] = {
 };
 wchar_t iconFor(const Item& i, const std::wstring& value, bool listed) {   // listed: a long list where names are data, not commands
     if (i.icon) return i.icon;
-    if (value == L"Vehicle") return 0xE804; if (value == L"Person") return 0xE716; if (value == L"Weapon") return 0xF272; if (value == L"Place") return 0xE707;
+    if (value == L"Vehicle") return 0xE804; if (value == L"Person") return 0xE716; if (value == L"Weapon") return 0xF272; if (value == L"Place") return 0xE707; if (value == L"Item") return 0xE719;
     if (!listed) for (const Glyph& g : kIcons) if (!i.label.compare(0, wcslen(g.label), g.label)) return g.g;
     if (!listed) for (size_t k = 0; k < sections().size(); ++k) if (value == sections()[k].title) return kSectionIcon[k];
     return kSectionIcon[g_section];
@@ -271,7 +279,7 @@ void drawRow(Surface& c, const Item& i, float x, float y, float w, float s, bool
     else c.icon(iconFor(i, v, listed), ic, ink ? 0.f : 0.72f);
     if (i.kind == Kind::Toggle) {
         const bool on = *i.on; const float tw = 34 * s, th = 16 * s, t = std::max(1.f, roundf(1.25f * s)); const auto r = R(roundf(right - tw), roundf(midY - th / 2), roundf(tw), roundf(th)); const float in = 3 * s, k = r.bottom - r.top - 2 * in, rad = (r.bottom - r.top) / 2;
-        if (on) { c.round(r, rad, fg); c.round(R(r.right - in - k, r.top + in, k, k), k / 2, ink ? 1.f : 0.05f); } else { c.ring(r, rad, dim, t); c.round(R(r.left + in + s, r.top + in + s, k - 2 * s, k - 2 * s), k / 2 - s, dim); }
+        if (on) { c.round(r, rad, ink ? fg : kMark); c.round(R(r.right - in - k, r.top + in, k, k), k / 2, ink ? 1.f : kInk); } else { c.ring(r, rad, dim, t); c.round(R(r.left + in + s, r.top + in + s, k - 2 * s, k - 2 * s), k / 2 - s, dim); }
         edge = r.left;
     } else if (i.kind == Kind::Slider) {
         const float bw = 104 * s, bx = right - bw, f = std::clamp((*i.num - i.lo) / (i.hi - i.lo), 0.f, 1.f), t = std::max(1.f, roundf(s)), h = 12 * s;
@@ -307,10 +315,10 @@ void drawButtons(Surface& c, float x, float mid, float s, std::initializer_list<
 }
 bool drawMenu(Surface& c, float s, float dt) {                   // true while something is still moving
     fonts(s); const float hair = std::max(1.f, roundf(s)); bool moving = false; const Page& p = page();
-    c.rt->BeginDraw(); c.rt->Clear(D2D1::ColorF(0, 0, 0, 0)); c.round(R(0, 0, kPanelW * s, kPanelH * s), 16 * s, 0.035f, 0.95f);
+    c.rt->BeginDraw(); c.rt->Clear(D2D1::ColorF(0, 0, 0, 0)); c.round(R(0, 0, kPanelW * s, kPanelH * s), 16 * s, 0.035f, g_th.opacity / 100.f);
     // wordmark
     float x = kPad * s; const float mw = c.width(L"Di", Mark), vw = c.width(L"VI", Mark), my = 23 * s, mh = 32 * s, gap = 4 * s;
-    c.text(L"Di", Mark, R(x, my, mw + 2, mh), 1); x += mw + gap / 2; c.round(R(x, my, vw + 2 * gap, mh), 7 * s, 1); c.text(L"VI", Mark, R(x + gap, my, vw + 2, mh), 0); x += vw + 2 * gap + gap / 2; c.text(L"ne", Mark, R(x, my, 60 * s, mh), 1);
+    c.text(L"Di", Mark, R(x, my, mw + 2, mh), 1); x += mw + gap / 2; c.round(R(x, my, vw + 2 * gap, mh), 7 * s, kMark); c.text(L"VI", Mark, R(x + gap, my, vw + 2, mh), kInk); x += vw + 2 * gap + gap / 2; c.text(L"ne", Mark, R(x, my, 60 * s, mh), 1);
     c.fill(R(kNavW * s - hair, 0, hair, kPanelH * s), 0.17f); c.fill(R(kNavW * s, kHead * s - hair, kBodyW * s, hair), 0.17f); c.fill(R(kNavW * s, kEnd * s, kBodyW * s, hair), 0.17f);
     c.ring(R(0, 0, kPanelW * s, kPanelH * s), 16 * s, 0.24f, hair);
     // heading, or what is being typed
@@ -333,8 +341,8 @@ bool drawMenu(Surface& c, float s, float dt) {                   // true while s
     drawLists(c, s, false);
     if (none) c.text(g_mode == Mode::Search && g_typed.empty() ? L"Vehicles, people, weapons, places and settings" : L"Nothing found", Body, R((kNavW + kPad) * s, kList * s, (kBodyW - 48) * s, kRow * s), 0.55f);
     if (!none || keys) {
-        const auto b = R(roundf(g_bx.at * s), roundf(g_by.at * s), roundf(g_bw.at * s), roundf(kRow * s)); c.round(b, 9 * s, 1);
-        c.rt->PushAxisAlignedClip(b, D2D1_ANTIALIAS_MODE_ALIASED); drawLists(c, s, true); c.rt->PopAxisAlignedClip();
+        const auto b = R(roundf(g_bx.at * s), roundf(g_by.at * s), roundf(g_bw.at * s), roundf(kRow * s)); c.round(b, 9 * s, kMark); if (g_th.outline) c.ring(b, 9 * s, 0.7f, hair);
+        c.rt->PushAxisAlignedClip(b, D2D1_ANTIALIAS_MODE_ALIASED); c.on = true; drawLists(c, s, true); c.on = false; c.rt->PopAxisAlignedClip();
     }
     if (count() > kRows && !keys) { const float h = kRow * kRows * s, t = h * kRows / count(); const float bh = std::max(t, 24 * s); c.round(R((kPanelW - 5.5f) * s, kList * s + (h - bh) * g_scroll.at / float(count() - kRows), 3 * s, bh), 1.5f * s, 0.5f); }
     // footer: help for the selected row, otherwise the keys
@@ -361,12 +369,12 @@ bool drawNotes(Surface& c, float s, double t) {
     for (auto it = n.rbegin(); it != n.rend(); ++it) {
         const float age = float(t - it->born), in = 1 - powf(1 - std::min(age / 0.18f, 1.f), 3), out = std::clamp(float(kNoteLife - age) / 0.2f, 0.f, 1.f);
         const float w = std::min(c.width(it->text, Strong) + 34 * s, float(c.w)), vis = w * std::min(in, out), h = 38 * s;
-        const auto r = R(c.w - vis, y, vis, h); c.rt->PushAxisAlignedClip(r, D2D1_ANTIALIAS_MODE_ALIASED); c.round(R(c.w - w, y, w, h), 10 * s, 1); c.text(it->text, Strong, R(c.w - w + 16 * s, y, w - 28 * s, h), 0); c.rt->PopAxisAlignedClip(); y += (h + 6 * s) * in;
+        const auto r = R(c.w - vis, y, vis, h); c.rt->PushAxisAlignedClip(r, D2D1_ANTIALIAS_MODE_ALIASED); c.round(R(c.w - w, y, w, h), 10 * s, kMark); c.text(it->text, Strong, R(c.w - w + 16 * s, y, w - 28 * s, h), kInk); c.rt->PopAxisAlignedClip(); y += (h + 6 * s) * in;
     }
     c.rt->EndDraw(); return !n.empty();
 }
 void drawTelemetry(Surface& c, float s, const Telemetry& t) {
-    fonts(s); c.rt->BeginDraw(); c.rt->Clear(D2D1::ColorF(0, 0, 0, 0)); const float w = float(c.w), hair = std::max(1.f, roundf(s)); c.round(R(0, 0, w, float(c.h)), 14 * s, 0.035f, 0.88f); c.ring(R(0, 0, w, float(c.h)), 14 * s, 0.24f, hair);
+    fonts(s); c.rt->BeginDraw(); c.rt->Clear(D2D1::ColorF(0, 0, 0, 0)); const float w = float(c.w), hair = std::max(1.f, roundf(s)); c.round(R(0, 0, w, float(c.h)), 14 * s, 0.035f, g_th.opacity * 0.0093f); c.ring(R(0, 0, w, float(c.h)), 14 * s, 0.24f, hair);
     wchar_t b[96]; swprintf_s(b, L"%.0f", t.speed * (optMph ? 2.23694f : 3.6f)); const float bw = c.width(b, Big);
     c.text(b, Big, R(16 * s, 6 * s, bw + 4, 52 * s), 1); c.text(optMph ? L"mph" : L"km/h", Small, R(22 * s + bw, 28 * s, 60 * s, 22 * s), 0.6f);
     static const wchar_t* dir[] = {L"N", L"NW", L"W", L"SW", L"S", L"SE", L"E", L"NE"}; const int d = int(std::lround(t.heading / 0.7853982f)) & 7;
@@ -387,10 +395,10 @@ bool chooseCard() {                                              // the vehicle 
 }
 void drawCard(Surface& c, float s, const Card& k) {
     fonts(s); const float hair = std::max(1.f, roundf(s)), rad = 16 * s; const auto all = R(0, 0, float(c.w), float(c.h)), pic = R(0, 0, float(c.w), kCardW / 2 * s);
-    c.rt->BeginDraw(); c.rt->Clear(D2D1::ColorF(0, 0, 0, 0)); c.round(all, rad, 0.035f, 0.95f); ComPtr<ID2D1Bitmap> b; ComPtr<ID2D1BitmapBrush> br; const auto& p = k.shown.pic;
+    c.rt->BeginDraw(); c.rt->Clear(D2D1::ColorF(0, 0, 0, 0)); c.round(all, rad, 0.035f, g_th.opacity / 100.f); ComPtr<ID2D1Bitmap> b; ComPtr<ID2D1BitmapBrush> br; const auto& p = k.shown.pic;
     if (p && SUCCEEDED(c.rt->CreateBitmap(D2D1::SizeU(p->w, p->h), p->bgra.data(), p->w * 4, D2D1::BitmapProperties(D2D1::PixelFormat(DXGI_FORMAT_B8G8R8A8_UNORM, D2D1_ALPHA_MODE_IGNORE)), &b)) && SUCCEEDED(c.rt->CreateBitmapBrush(b.Get(), &br))) {
         const float z = std::max((pic.right - pic.left) / p->w, (pic.bottom - pic.top) / p->h); br->SetTransform(D2D1::Matrix3x2F::Scale(z, z) * D2D1::Matrix3x2F::Translation((pic.right - p->w * z) / 2, (pic.bottom - p->h * z) / 2));
-        c.rt->PushAxisAlignedClip(pic, D2D1_ANTIALIAS_MODE_ALIASED); c.rt->FillRoundedRectangle(D2D1::RoundedRect(all, rad, rad), br.Get()); c.rt->PopAxisAlignedClip();
+        c.rt->PushAxisAlignedClip(pic, D2D1_ANTIALIAS_MODE_ALIASED); c.rt->FillRoundedRectangle(D2D1::RoundedRect(all, c.curve(all, rad), c.curve(all, rad)), br.Get()); c.rt->PopAxisAlignedClip();
     } else c.text(k.shown.state == pics::State::NoStore ? L"The game's picture file wasn't found" : k.shown.state == pics::State::Loading ? L"Loading" : L"The game has no picture of this one", Small, pic, 0.55f, DWRITE_TEXT_ALIGNMENT_CENTER);
     c.fill(R(0, pic.bottom - hair, float(c.w), hair), 0.17f); const float in = 20 * s, y = pic.bottom, h = c.h - pic.bottom; float right = c.w - in;
     if (!k.more.empty()) { const float w = std::min(c.width(k.more, Small) + 2 * s, 150 * s); c.text(k.more, Small, R(right - w, y, w, h), 0.58f, DWRITE_TEXT_ALIGNMENT_TRAILING); right -= w + 12 * s; }
@@ -487,28 +495,30 @@ void uiThread() {
     WNDCLASSEXW wc{sizeof wc}; wc.lpfnWndProc = proc; wc.hInstance = GetModuleHandleW(nullptr); wc.lpszClassName = L"DiVIneOverlay"; RegisterClassExW(&wc);
     g_menuLayer.create(); g_noteLayer.create(); g_teleLayer.create(); g_cardLayer.create(); pics::wake = [] { if (HWND h = g_host) PostMessageW(h, kWakeMsg, 0, 0); }; g_host = g_menuLayer.hwnd;
     if (!g_menuLayer.hwnd) { logf("ui: window creation failed: %lu", GetLastError()); return; }
-    bool greeted = false; double last = nowSec(); Card drawn;
+    bool greeted = false; double last = nowSec(); Card drawn; theme::Colours drawnWith;
     for (;;) {
         MSG m; while (PeekMessageW(&m, nullptr, 0, 0, PM_REMOVE)) { TranslateMessage(&m); DispatchMessageW(&m); }
         const double t = nowSec(); const float dt = std::min(float(t - last), 0.05f); last = t; RECT r; const bool view = gameRect(&r); bool busy = false; int nap = 250;
         if (view && !greeted && game::state == game::State::Running) { greeted = true; toast(std::wstring(L"DiVIne is ready. Press ") + (optMenuKey == 2 ? L"Insert" : optMenuKey == 3 ? L"F11" : L"F3") + (optPad && pad::now().connected ? L" or D-pad left + R1" : L"")); }
         if (g_dirtyOptions && t - g_dirtyOptions > 1) { g_dirtyOptions = 0; saveOptions(); }
         const float s = view ? std::clamp((r.bottom - r.top) / 1080.f * optScale, 0.5f, 3.f) : 1; const int gap = int(40 * s);
+        theme::frame();
         if (view && g_menuOpen) {
             if (g_mode != Mode::Input && t - g_built > 0.25) rebuild();
             if (g_mode == Mode::Browse && !g_inNav && count() && page().items[page().sel].hover) page().items[page().sel].hover();
+            g_th = theme::now();
             const float fit = std::min(s, (r.bottom - r.top - 32) / kPanelH);
             if (g_menuLayer.s.size(int(ceilf(kPanelW * fit)), int(ceilf(kPanelH * fit)))) {
                 busy |= drawMenu(g_menuLayer.s, fit, dt); const float in = std::min(1.f, float(t - g_openedAt) / 0.12f); busy |= in < 1;
                 g_menuLayer.present(optSide ? r.right - gap - g_menuLayer.s.w : r.left + gap, r.top + std::min(gap, int(r.bottom - r.top - g_menuLayer.s.h) / 2), BYTE(255 * in));
                 const int cw = int(ceilf(kCardW * fit)), ch = int(ceilf(kCardH * fit)), next = int(12 * fit), cx = optSide ? r.right - gap - g_menuLayer.s.w - next - cw : r.left + gap + g_menuLayer.s.w + next;
                 if (chooseCard() && cx >= r.left && cx + cw <= r.right) {
-                    const bool same = drawn == g_card && g_cardLayer.s.w == cw && g_cardLayer.s.h == ch && g_cardLayer.shown;
-                    if (g_cardLayer.s.size(cw, ch)) { if (!same) { drawCard(g_cardLayer.s, fit, g_card); drawn = g_card; } g_cardLayer.present(cx, r.top + std::min(gap, int(r.bottom - r.top - g_menuLayer.s.h) / 2), BYTE(255 * in)); }
+                    const bool same = drawn == g_card && drawnWith == g_th && g_cardLayer.s.w == cw && g_cardLayer.s.h == ch && g_cardLayer.shown;
+                    if (g_cardLayer.s.size(cw, ch)) { if (!same) { drawCard(g_cardLayer.s, fit, g_card); drawn = g_card; drawnWith = g_th; } g_cardLayer.present(cx, r.top + std::min(gap, int(r.bottom - r.top - g_menuLayer.s.h) / 2), BYTE(255 * in)); }
                 } else g_cardLayer.hide();
             }
             nap = 60;
-        } else { g_menuLayer.hide(); g_cardLayer.hide(); }
+        } else { g_th = theme::now(); g_menuLayer.hide(); g_cardLayer.hide(); }
         bool notes; { std::lock_guard l(g_noteLock); notes = !g_notes.empty(); }
         if (view && notes && g_noteLayer.s.size(int(520 * s), int(230 * s))) { const bool left = g_menuOpen && optSide; busy |= drawNotes(g_noteLayer.s, s, t); g_noteLayer.present(left ? r.left + gap : r.right - gap - g_noteLayer.s.w, r.top + gap); nap = std::min(nap, 30); } else g_noteLayer.hide();
         const Telemetry tele = telemetry();
@@ -530,6 +540,7 @@ bool uiSnapshot(const std::wstring& png, int section, int row, const std::wstrin
     g_mode = Mode::Browse; g_inNav = row < 0; openSection(section); g_bx.fresh = g_by.fresh = g_bw.fresh = true;
     if (row >= 0) { page().sel = row; clampSel(); }
     for (int d = 0; d < depth; ++d) enter();
+    g_th = theme::now();
     if (g_useTestPage) { g_pages.push_back(g_testPage); g_scroll.fresh = true; rebuild(); }
     if (!typed.empty()) { startSearch(); for (wchar_t ch : typed) onKey(0, ch); }
     if (row == -2) { for (auto t : {L"God mode on", L"Sit back", L"Couldn't spawn Emerus: timed out"}) toast(t); if (!c.size(int(520 * s), int(230 * s))) return false; drawNotes(c, s, nowSec() + 1); }

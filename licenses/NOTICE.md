@@ -10,6 +10,10 @@ DiVIne contains no game code or assets. It builds on this published work:
 - **Save Garage** (NotHGM) and **VIce Studio** (Loomirr): which paint material each part number stands for. No code from either is included.
 - **GTA VI NativeDB / ScriptHook VI** (https://github.com/modpapi/scripthook-vi), CC BY 4.0. Native names and ids.
 - **gtadb.org**, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Map locations, reformatted.
+- **GTAVIMap** by jeanropke (https://jeanropke.github.io/GTAVIMap/). Most positions of collectables and activities in `data/collect.txt`. Its terms: "You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners."
+- **GTA6Help** (https://gta6help.com/map/data/), CC BY 4.0. Published those positions as game coordinates, and some spots of its own.
+- **Open GTA 6 Map** by fbritoferreira (https://github.com/fbritoferreira/gta6), CC BY 4.0. Hidden packages, yellow loot boxes, messages in bottles and clothing pickups. Selected, renamed and matched to items for DiVIne, like the others.
+- **Items** follow Kerosene: its item catalogue (categories renamed) and the way items are given (ReSerendipity, Gamen0ut, badswine, Maxello1, realKarasu, AC-Storm-YT). **Map markers** follow VISE and ViceHook.
 
 `THIRD-PARTY.txt` is Kerosene's own list of third-party notices.
 

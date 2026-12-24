@@ -55,7 +55,7 @@ static void run() {
     g_dir = std::filesystem::path(path).parent_path().wstring(); g_data = g_dir + L"\\DiVIne";
     std::error_code ec; std::filesystem::create_directories(g_data + L"\\plugins", ec);
     if (HANDLE once = CreateMutexW(nullptr, FALSE, (L"DiVIne." + std::to_wstring(GetCurrentProcessId())).c_str()); !once || GetLastError() == ERROR_ALREADY_EXISTS) return;  // loaded twice
-    logf("DiVIne 2.2"); loadOptions(); initFeatures(); game::onTick(runPluginTicks); rescanPlugins();
+    logf("DiVIne 2.3"); loadOptions(); initFeatures(); game::onTick(runPluginTicks); rescanPlugins();
     std::thread(uiThread).detach(); std::thread(keyThread).detach(); std::thread(pad::thread).detach(); game::boot();
 }
 BOOL WINAPI DllMain(HMODULE m, DWORD why, LPVOID) {

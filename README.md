@@ -1,11 +1,11 @@
 <p align="center"><img src="docs/banner.png" alt="DiVIne: a trainer for GTA VI story mode"></p>
 
-DiVIne is a mod menu for GTA VI story mode. It's one file, `DiVIne.asi`, with its own mod loader, so you don't need ViceHook. The menu is black and white, works with a keyboard or a controller, and can search everything in it.
+DiVIne is a mod menu for GTA VI story mode. It's one file, `DiVIne.asi`, with its own mod loader, so you don't need ViceHook. The menu is black and white until you pick another theme, works with a keyboard or a controller, and can search everything in it.
 
 [**Download DiVIne.asi**](https://github.com/balukaa00/DiVIne/releases/latest) · [Install](#install) · [Features](#features) · [Keys](#keys) · [Build it yourself](#build)
 
 > [!IMPORTANT]
-> Version 2.2, made for game version **1.0.2.1** only. On any other version it shows "Unsupported version" and does nothing. Its automated tests pass, but many features haven't been confirmed in the game yet. **Back up your save first.** Story mode only: DiVIne has nothing for online play.
+> Version 2.3, made for game version **1.0.2.1** only. On any other version it shows "Unsupported version" and does nothing. Its automated tests pass, but many features haven't been confirmed in the game yet. **Back up your save first.** Story mode only: DiVIne has nothing for online play.
 
 ## A few favourites
 
@@ -14,6 +14,7 @@ DiVIne is a mod menu for GTA VI story mode. It's one file, `DiVIne.asi`, with it
 - **Work on your guns.** Attachments, camo and colours, then save everything you carry as a loadout.
 - **Unlock the shops.** Buy what normally needs races or missions first, and get the collectable watches.
 - **Wear anything.** Every piece of clothing, hairstyle and tattoo, and whole outfits saved by name.
+- **Find every card.** Collectables you don't have yet show on the map. Or take any item straight from the menu.
 - **Hold U to rewind** the last 20 seconds, or Z for bullet time.
 
 <p align="center"><img src="docs/vehicles.png" alt="The Vehicles page and the mod shop" width="800"></p>
@@ -35,6 +36,7 @@ To uninstall, delete `DiVIne.asi` and the `DiVIne` folder next to it.
   - *Police and criminal record*: wanted level, never wanted, witnesses, the police search and each Criminal Profile
   - *Movement*: run speed, super jump, noclip
   - *Play as someone else*: any person or animal in the game
+  - *Items*: 1,627 cards, collectables, magazines, snacks, tools and more
 - **Wardrobe**: saved outfits, put on any single piece, own more clothes, clean or dirty clothes
 - **Vehicles**: 327 to spawn, always without a tracker; garage; mod shop; and pages for spawning, repairs, keys and fuel, power, and autopilot
 - **Weapons**: every weapon this version accepts, the gun workshop, saved loadouts, unlimited ammo, explosive rounds
@@ -42,8 +44,9 @@ To uninstall, delete `DiVIne.asi` and the `DiVIne` folder next to it.
   - *Time and weather*, *Camera and slow motion* (free camera, bullet time, game speed, rewind), *Chaos and fun*
   - *People*: 2,535 to spawn, as bystanders, bodyguards or enemies, and what everyone nearby does
 - **Teleport**: waypoint, 1,414 places, saved places, coordinates, go back
+  - *Collectables on the map*: 3,139 spots, nearest first
 - **Story**: *Money*, *Relationship*, *Missions* (skip an open one, or jump to any of 60) and *Unlocks*
-- **Settings**: menu, controller, pictures, telemetry, hotkeys, plugins
+- **Settings**: menu, theme, controller, pictures, telemetry, hotkeys, plugins
 
 Favourites and hotkeys made before 2.2 move to the new places by themselves.
 
@@ -85,6 +88,37 @@ Player > Play as someone else puts you in another body where you stand. Jason or
 - You also change back when you die or a mission starts.
 - The game's autosaves wait until you're back. **Don't save from the pause menu while you're somebody else**: that save could start as the other character.
 - Animals walk and run, but most can't jump, attack or fly. Fish need deep water.
+
+</details>
+
+<details>
+<summary><b>Items</b></summary>
+
+Player > Items puts any item in the pockets of whoever you're playing: trading cards, treasures, magazines, notes, memberships, food, health, tools and more. The game keeps what you get in your save, and DiVIne can't take it out again, so make a separate save first.
+
+- **Get what I'm missing**, at the top of most kinds, gets one of each you don't have.
+- **Count as found** also counts a collectable as found, as if you had picked it up.
+- If something doesn't fit, the menu says so. Story items may do nothing, or confuse a mission.
+
+</details>
+
+<details>
+<summary><b>Collectables on the map</b></summary>
+
+Teleport > Collectables on the map puts coloured dots on the map and minimap for what you haven't found yet. The nearest 50 show, and they move on as you do. **What to show** has 34 kinds: cards, meteorites, watches, doubloons, magazines, stunt jumps, safes and more.
+
+- Cards, relics and most magazines are checked in your save, and disappear once you have them.
+- The game doesn't say which of the others you have. Stand on one for a second or two and it's ticked off, or do it by hand under **Nearest to you**. These ticks are kept in `DiVIne\found.txt`, for all your saves together.
+- Positions come from players' maps and don't include height, so one can be on a roof or in a room below.
+
+</details>
+
+<details>
+<summary><b>Themes</b></summary>
+
+Settings > Theme has 14 themes, and the menu shows each one while it's selected. **Make your own** sets the background, text and highlight from a list, with sliders or by typing a code like #FF5FA8, plus opacity and corners. Save as many as you like; they are kept in `DiVIne\themes.txt`. Text that couldn't be read on your background turns black or white by itself.
+
+<img src="docs/themes.png" alt="Four of the themes" width="800">
 
 </details>
 
@@ -185,7 +219,7 @@ The pictures are read from your own game (`data\ttdb\ui\ttdb_ui.ttpf`); none com
 | Arrows or numpad | Move, change a value |
 | Enter | Use |
 | Backspace | Back, then close |
-| Tab | Search everything: vehicles, people, weapons, places, settings |
+| Tab | Search everything: vehicles, people, weapons, items, places, settings |
 | F4 | Options for the selected row: add it to Favourites, or give it a hotkey |
 | Hold Z | Bullet time |
 | Hold U | Rewind up to 20 seconds |
@@ -237,10 +271,10 @@ Run `build.cmd` (Visual Studio with C++). `build.cmd test` builds the engine tes
 
 ## Credits
 
-DiVIne stands on the published work of **Kerosene**, **ViceHook**, **VISE**, the **GTA VI NativeDB** and **gtadb.org**. [licenses/NOTICE.md](licenses/NOTICE.md) says who did what.
+DiVIne stands on the published work of **Kerosene**, **ViceHook**, **VISE**, the **GTA VI NativeDB**, **gtadb.org** and **GTAVIMap**. [licenses/NOTICE.md](licenses/NOTICE.md) says who did what.
 
 ## License
 
-DiVIne's own code is under the [MIT License](LICENSE). The parts that come from other projects keep their own licences, listed in [licenses/NOTICE.md](licenses/NOTICE.md); the map locations and native names are CC BY 4.0.
+DiVIne's own code is under the [MIT License](LICENSE). The parts that come from other projects keep their own licences, listed in [licenses/NOTICE.md](licenses/NOTICE.md); the map locations and native names are CC BY 4.0, and most collectable positions are used on GTAVIMap's own terms.
 
 DiVIne contains no game code or assets. It is not affiliated with Rockstar Games or Take-Two.
