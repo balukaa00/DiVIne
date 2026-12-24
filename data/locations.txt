@@ -1,0 +1,1414 @@
+Kelly County|Ambrosia Hill|-3450.3|5626.2|0
+Kelly County|Bridge Ridge|-4182.4|3961.5|0
+Kelly County|Carousell Hill|-5650.9|2617.3|0
+Kelly County|Easy Hill|-5691.9|3966.9|0
+Kelly County|Kelly Hill|-5549.4|2985.6|0
+Kelly County|Lollipop Ridge|-4315.8|3220.5|0
+Kelly County|Mount Mountain|-4476.2|5312.8|0
+Kelly County|Mount Waffles|-5263.4|5579.0|0
+Kelly County|Starlet Hill|-5709.8|3553.4|0
+Kelly County|Thrillbilly Hill|-3644.0|4661.2|0
+Kelly County|Abandoned Observatory|-4425.9|5357.0|0
+Kelly County|Airfield|-4257.0|5549.9|0
+Kelly County|Avery Allen & Co. Aviation Services|-4398.4|5579.6|0
+Kelly County|Berth|-7610.0|1943.3|0
+Kelly County|Borrachero Sound|-8061.9|2734.6|0
+Kelly County|Crude Islands|-8389.9|2292.5|0
+Kelly County|Edge Canal|-2639.0|4276.6|0
+Kelly County|Emerald River|-4435.1|1967.1|0
+Kelly County|Farmer Scrumpy's Petting Zoo|-5800.2|5290.6|0
+Kelly County|Fort Acid|-6761.8|835.4|0
+Kelly County|Hillside Winery|-3869.2|5316.9|0
+Kelly County|Hog House|-5403.5|1158.0|0
+Kelly County|Kelly River|-4152.6|3566.6|0
+Kelly County|Leonida State Prison|-5045.4|1822.2|0
+Kelly County|Manifest Canyon|-4990.3|5126.7|0
+Kelly County|Manifest Creek|-5478.7|4875.9|0
+Kelly County|McKittrick Farm|-3984.8|4023.8|0
+Kelly County|National Coast Guard|-7555.3|1948.4|0
+Kelly County|Paradise Wines Vineyards|-3378.0|5357.3|0
+Kelly County|Red Apple Orchard|-5831.1|5269.0|0
+Kelly County|Sandbars|-9256.0|3212.9|0
+Kelly County|Saputka River|-4055.8|4964.8|0
+Kelly County|Starlet Motel Sign|-5313.2|3513.0|0
+Kelly County|Taco Bomb|-5250.7|3522.2|0
+Kelly County|The Monument of Leonidan Supremacy|-5869.4|5539.0|0
+Kelly County|Three Needles Recreational Area|-4753.1|5471.9|0
+Kelly County|Thrillbilly Mud Club|-4006.6|4756.3|0
+Kelly County|Transformer Station|-6499.3|778.5|0
+Kelly County|Tucker's Farmshop|-3760.0|2952.4|0
+Kelly County|Wild Hog Point|-7562.9|3276.6|0
+Leonard County|August Hill Farm|-347.3|2584.2|0
+Leonard County|Belville Canal|-1972.2|2611.8|0
+Leonard County|Broadcast Tower|-1265.8|3898.1|0
+Leonard County|Crys|-424.7|3054.9|0
+Leonard County|Lake Leonida|-1975.2|4731.9|0
+Leonard County|Leith River|257.2|4140.5|0
+Leonard County|Private Airfield|-1572.9|3338.7|0
+Leonard County|Sharktooth Island|155.9|5289.8|0
+Leonard County|The Free State of Henry Perculay|-2410.6|5962.2|0
+Leonard County|Tybee Canal|-557.3|3883.8|0
+Leonida (unspecified)|Escher Bridge|-2730.4|5624.3|0
+Leonida (unspecified)|Abandoned Hovercraft|-9113.8|1791.5|0
+Leonida (unspecified)|Abandoned Radar Station|-2635.5|-4168.6|0
+Leonida (unspecified)|Adler Creek|-4336.7|7392.1|0
+Leonida (unspecified)|Akery Inn|-6269.3|3634.3|0
+Leonida (unspecified)|Atlantic Ocean|3147.4|1206.8|0
+Leonida (unspecified)|Buckskin Swamp|-3845.4|1432.1|0
+Leonida (unspecified)|Capri Sound|-8048.5|890.5|0
+Leonida (unspecified)|Caprice City Canal|-4330.9|-482.6|0
+Leonida (unspecified)|Containers|-1937.0|5604.7|0
+Leonida (unspecified)|Giles Hunt Creative Arts Center|-138.1|2265.1|0
+Leonida (unspecified)|Gino's Nitrogen Ice Cream|-991.0|-1022.6|0
+Leonida (unspecified)|Greedy Gary's|1765.9|863.1|0
+Leonida (unspecified)|Gulf of Leonida|-9832.1|1219.1|0
+Leonida (unspecified)|Jackson's Barber Shop|-6714.9|-111.6|0
+Leonida (unspecified)|Leonida Straits|-2609.0|-8000|0
+Leonida (unspecified)|Leonisa Canal|-2769.9|2347.4|0
+Leonida (unspecified)|Motorcycle Memorial|-4832.6|7048.9|0
+Leonida (unspecified)|Muspachee River|-4933.8|201.3|0
+Leonida (unspecified)|One Eyed Willie|-1842.7|5649.9|0
+Leonida (unspecified)|Peregrine Bay|-1199.8|-4093.9|0
+Leonida (unspecified)|Perfect Bling|1737.6|537.3|0
+Leonida (unspecified)|Phil's Ammu-Nation|-1812.0|-2462.6|0
+Leonida (unspecified)|S-17 Canal|-1137.1|1650.9|0
+Leonida (unspecified)|Santo Capra|-315.9|2225.8|0
+Leonida (unspecified)|Secret Stash Cigar & Smoke Shop|1769.3|912.2|0
+Leonida (unspecified)|Spaceship House|-5680.6|6857.6|0
+Leonida (unspecified)|Tallaloko Lakeside Resort|-2022.9|7286.0|0
+Leonida (unspecified)|Underwater Ruins|529.7|-2650.1|0
+Lummox County|Maple Syrup Hill|-5298.0|6315.9|0
+Lummox County|Mount Leonida|-2560.8|6297.3|0
+Lummox County|Mount Redhill|-3020.6|7061.1|0
+Lummox County|Airfield|-3606.7|7822.9|0
+Lummox County|Boulder Cabin|-2817.4|6156.4|0
+Lummox County|Carter Mining Co.|-3892.8|8590.5|0
+Lummox County|Colton Garage|-3651.8|7212.8|0
+Lummox County|Dam?|-1398.3|6969.4|0
+Lummox County|Dawson Dam|-2877.7|6824.3|0
+Lummox County|Domed Hills|-4515.2|6258.3|0
+Lummox County|Elm Cabin|-3706.0|6916.8|0
+Lummox County|Fig Cabin|-3774.8|7089.3|0
+Lummox County|Flathead Cabin|-2772.8|6163.4|0
+Lummox County|Grady's Store|-3611.0|8026.8|0
+Lummox County|Grayson Motel|-4256.9|7351.6|0
+Lummox County|Grayson Train Station|-5493.5|6774.1|0
+Lummox County|High Point Cabin|-2776.1|6130.1|0
+Lummox County|Kalaga Reservoir|-2902.0|6720.9|0
+Lummox County|Kalaga River|-2436.4|7531.2|0
+Lummox County|Kalaga Watch Tower|-3054.1|7101.2|0
+Lummox County|Killtelligence Provisions|-2788.5|7370.5|0
+Lummox County|Lake Tallaloko|-1718.3|7122.4|0
+Lummox County|Land of Plenty Farms|-2438.8|6484.3|0
+Lummox County|Lighthouse|-3988.3|8616.2|0
+Lummox County|Lonely Creek|-2282.6|6255.9|0
+Lummox County|Mangrove Cabin|-3720.3|7118.5|0
+Lummox County|Manifest Reservoir|-4577.5|5826.2|0
+Lummox County|Millport Basin|-199.4|6840.5|0
+Lummox County|Moreau River|-2619.2|8236.4|0
+Lummox County|Mount Kalaga|-3430.5|6370.6|0
+Lummox County|Mount Kalaga National Park Visitor Center|-3233.6|6844.6|0
+Lummox County|Oak Cabin|-3774.8|7062.3|0
+Lummox County|Okchiloha Bay|-4520.8|8752.9|0
+Lummox County|Overkeel Boatyard & Marina|-1174.5|7619.5|0
+Lummox County|Partridge Bay|-2161.4|8929.4|0
+Lummox County|Pike River|-3746.7|6955.7|0
+Lummox County|Pine Cabin|-3687.8|7045.0|0
+Lummox County|Public Restrooms|-2800.1|6233.1|0
+Lummox County|Purkiss Pool|-4023.1|5939.5|0
+Lummox County|Redshaw's Gas & General Store|-3162.4|6973.1|0
+Lummox County|Redshaw's Gas Station|-3144.0|6979.9|0
+Lummox County|Richard Barebone State Park|-99.8|5941.3|0
+Lummox County|Rusty Willis Jr. Hunting Supplies|-3162.1|6954.3|0
+Lummox County|Saint Attaway Islands|-3157.0|8508.4|0
+Lummox County|San Malo Bay|-5782.7|7101.8|0
+Lummox County|Side Hill Cabin|-2806.2|6181.1|0
+Lummox County|Stone Hills Sawmill|-4052.9|6911.5|0
+Lummox County|Stone Hills Watch Tower|-4251.4|6544.3|0
+Lummox County|Sumac Cabin|-3660.8|7026.0|0
+Lummox County|Switchback Watch Tower|-2555.1|6287.4|0
+Lummox County|Tallaloko River|-1180.1|6827.3|0
+Lummox County|The Steel Drop|-1875.7|7993.7|0
+Lummox County|Trailhead Cabin|-2826.4|6102.8|0
+Lummox County|Waterfall|-2838.3|5997.7|0
+Lummox County|Woodlands Store|-3712.8|6971.0|0
+Lummox County|Wreck of the Meerwunder|-5282.9|8117.8|0
+Mariana County|Mariana Island|-7282.0|-3915.0|0
+Mariana County|Stiltsville Bridge|-645.9|-3249.7|0
+Mariana County|Vake Island|-3605.9|-7928.2|0
+Mariana County|Airfield|-4106.5|-2917.1|0
+Mariana County|Atlee River|-3283.3|-3865.7|0
+Mariana County|Big Pine|-5332.8|-1699.8|0
+Mariana County|Big Pine Creek|-4573.7|-2161.8|0
+Mariana County|Bobcat Bight|-7239.6|-1321.6|0
+Mariana County|Bobcat Creek|-5877.4|-2667.5|0
+Mariana County|Cannon Sound|-2714.0|-4534.7|0
+Mariana County|Cone Castle|-4116.3|-2472.4|0
+Mariana County|Control Tower|-6981.8|-6593.9|0
+Mariana County|Corsair Key|-1254.0|-4532.5|0
+Mariana County|Cottonmouth Lake|-3480.2|-4788.0|0
+Mariana County|Fracking Site|-4454.7|-3747.7|0
+Mariana County|Gambit Bay|-2779.3|-5237.1|0
+Mariana County|Gavin's Creek|-4771.8|-3263.8|0
+Mariana County|Goliath|-3733.3|-968.6|0
+Mariana County|Grassrivers Information & Chamber of Commerce|-4040.8|-2461.4|0
+Mariana County|Grassrivers Visitor Center|-2670.7|-4756.1|0
+Mariana County|Gullet Marsh|-3679.1|-3600.7|0
+Mariana County|Leonida Industrial Services|-4831.6|-1396.4|0
+Mariana County|Lighthouse|-6054.3|-4910.2|0
+Mariana County|Marshland Animal Park|-3584.2|-2789.9|0
+Mariana County|Nehrling River|-6193.7|-442.2|0
+Mariana County|North Heron River|-4803.3|-2795.7|0
+Mariana County|Paradise Garage|-3989.9|-2999.2|0
+Mariana County|Paradise Motel|-3983.4|-3061.8|0
+Mariana County|Pelican River|-3716.4|-3085.2|0
+Mariana County|Permit Keys|-5773.6|-6359.9|0
+Mariana County|Radar Tower|-6630.1|-6611.9|0
+Mariana County|Riquezas Keys|-8082.5|-5418.8|0
+Mariana County|Shell Bayou|-4695.2|-3505.3|0
+Mariana County|Shoeless Keys|-2413.8|-4859.3|0
+Mariana County|Southpoint Airfield|-2776.2|-4421.3|0
+Mariana County|Sunrise RV Park|-3476.7|-4496.5|0
+Mariana County|The Cherry Popper|-4078.5|-2516.5|0
+Mariana County|Thorpe Adventures|-3709.8|-3155.3|0
+Mariana County|Tola Bay|-5841.2|-2023.1|0
+Mariana County|Turkey Creek|-2971.6|-3748.0|0
+Mariana County|Underwater Research Station|-1999|-6666|0
+Mariana County|Weather Radar|-6711.0|-6292.2|0
+Mariana County|Wetman Bay|-4381.2|-4770.4|0
+Vice-Dale County|Billie Bob's|-279.0|2809.3|0
+Vice-Dale County|Blanco Memorial|791.8|928.9|0
+Vice-Dale County|Bright Maw Pass|-2320.7|-3956.0|0
+Vice-Dale County|Catalan Bay|556.0|-139.6|0
+Vice-Dale County|Fuzzard Drain Canal|-2053.3|-2650.3|0
+Vice-Dale County|Leaf Links Golf Club|577.8|2486.7|0
+Vice-Dale County|National Coast Guard|1094.9|-23.8|0
+Vice-Dale County|Peregrine Pass|-1250.5|-3516.1|0
+Vice-Dale County|Piano|110.9|1561.7|0
+Vice-Dale County|Port VC Tunnel|336.1|-90.0|0
+Vice-Dale County|Star Island Bridge|677.2|186.1|0
+Vice-Dale County|Submerged Tank|2558.8|2094.8|0
+Vice-Dale County|The Savannah|445.2|197.6|0
+Vice-Dale County|Underwater Ruins|529.7|-2650.1|0
+Vice-Dale County|Vice City Casino|-173.1|3108.8|0
+Vice-Dale County|Vice City Casino Racetrack|-162.1|2988.0|0
+Abismo Key|Boat Ramp|-4904.5|-7184.4|0
+Bobcat Key|Cove|-6408.3|-2478.5|0
+Catalan Key|Courtland Park Tennis Complex|-309.2|-1865.8|0
+Catalan Key|Vice City Oceanarium|0.3|-1754.0|0
+Draper Island|Train Station|-7318.6|4847.1|0
+Gloriana Key|Mojito Mae's|409.1|-1962.3|0
+Gloriana Key|Public Restrooms|629.6|-2078.8|0
+Goose Key|Mile Zero Air Station|-6956.5|-6402.9|0
+Little Hardin Island|St. Lucia Lighthouse|663.9|6330.8|0
+Maroon Key|Air Force Radar Station|-4276.9|-6805.3|0
+Maroon Key|Thicc Herbie|-4427.0|-6810.3|0
+Permit Keys|Beach Party Site|-5909.9|-6169.3|0
+Permit Keys|Fingerpost|-5965.1|-6243.7|0
+Rialto Islands|Rivo Bridge|-106.5|1067.1|0
+Rialto Islands|Vice Pass|116.0|1140.3|0
+Sharktooth Island|Presidential Bunker|131.8|5297.0|0
+Starfish Island|Vercetti Estate|906.3|661.1|0
+Ambrosia|Adams-Olsen Medical Center|-2958.1|4498.4|0
+Ambrosia|Airfield|-4237.6|4070.9|0
+Ambrosia|Allied Crystal Stadium|-2735.3|4693.6|0
+Ambrosia|Ambrosia Fire District Mason Porter Station|-2272.6|3862.6|0
+Ambrosia|Ambrosia Police Department|-2838.8|4266.2|0
+Ambrosia|Ambrosia Raceway Park|-2978.1|4644.7|0
+Ambrosia|Ambrosia Rodeo|-3156.1|4367.6|0
+Ambrosia|Ambrosia Station|-2269.0|3749.7|0
+Ambrosia|Baseball Field?|-3321.5|4152.8|0
+Ambrosia|Big Day Motel|-2782.1|4526.5|0
+Ambrosia|Boat Ramp|-2554.7|5068.8|0
+Ambrosia|Eden Hospice|-2670.0|3984.7|0
+Ambrosia|Office Building|-2778.2|3972.9|0
+Ambrosia|Silo|-2693.8|3880.5|0
+Ambrosia|Sugar Fields|-1988.1|3437.8|0
+Ambrosia|Sugar Mill|-3016.5|3346.7|0
+Ambrosia|The Thirsty Wolf|-2024.6|3904.4|0
+Ambrosia|W. Blanco's Cuban Foods|-2740.7|4271.9|0
+Ambrosia|Waste Transfer Services|-2351.5|2633.6|0
+Ambrosia|Xero Gas Station|-2698.4|4179.4|0
+Belville|A Better You|-1236.3|2894.8|0
+Belville|Anise Kohl Nutritionist|-1376.6|2753.5|0
+Belville|Arrow Gas Station|-772.3|2840.7|0
+Belville|Belville Baseball Field|-1107.1|2741.9|0
+Belville|Belville Community Recreation Center|-1139.3|2872.3|0
+Belville|Belville Police|-1451.8|2860.5|0
+Belville|Between the Lines Bookstore|-1531.2|2777.1|0
+Belville|Breathing Room|-1247.9|2895.3|0
+Belville|Brilliant Cuts|-1225.9|2895.3|0
+Belville|Business or Pleasure|-1214.1|2894.5|0
+Belville|Cecilia Richardson Public Library|-1378.8|2696.5|0
+Belville|Cecilia Richardson's Mansion|-1421.9|3365.6|0
+Belville|Cellerica Conference Hall|-1272.5|2775.6|0
+Belville|Cellerica Empowerment Center|-1273.8|2681.6|0
+Belville|Chariot Grand Forum Hotel|-1280.9|2588.5|0
+Belville|Cool Beans-Sweet Thrills|-1520.4|2778.9|0
+Belville|CORA Technology|-1153.1|2804.2|0
+Belville|Donald West Medical Center|-1418.0|2873.2|0
+Belville|Druthers State Bank|-1392.9|2791.9|0
+Belville|Empowered|-1307.5|2893.5|0
+Belville|Executive Threads|-1273.7|2881.5|0
+Belville|First Flush|-1258.6|2894.0|0
+Belville|Genesis Motel|-1571.4|2835.7|0
+Belville|Gilded Lilies|-1330.7|2894.2|0
+Belville|Goode & Wilde Wine Warehouse|-1391.3|2726.9|0
+Belville|Health, Self & Happiness|-1318.9|2894.3|0
+Belville|Leonard County Sheriff's Office|-1568.0|2538.1|0
+Belville|Long Stretch|-1263.0|2880.7|0
+Belville|Melinda Goode Divorce Lawyer|-1541.9|2774.3|0
+Belville|Palm Deluxe Motel|-1104.5|2888.5|0
+Belville|Paper Boys Paper Company|-1066.5|2892.1|0
+Belville|Paper Boys Paper Company Warehouse|-1014.4|2946.4|0
+Belville|Peewees|-1385.3|2879.8|0
+Belville|Richard Reynolds DDS|-916.6|2840.2|0
+Belville|Sit Tight|-1287.6|2893.7|0
+Belville|The Grain of Truth|-1468.6|2788.3|0
+Belville|The Outen Inn|-1390.2|2616.2|0
+Belville|Trash & Burn|-1297.3|2893.9|0
+Belville|U.S. National Mail Service|-1533.0|2842.7|0
+Buck Creek|Derelict Gas Station|-3315.2|7999.7|0
+Buckskin|King Gator Adventure Golf|-3830.2|722.3|0
+Buckskin|Kowaachobee Hotel & Casino|-4061.6|683.2|0
+Buckskin|Xero Gas Station|-3634.4|746.3|0
+Capri|Amalgam Thermoplastic|-6994.8|124.0|0
+Capri|Anna Eckles|-6909.6|7.5|0
+Capri|Antiques-Captain Bean-??? Realty|-6862.2|183.2|0
+Capri|Aurelie Harden Chocolatier|-6868.7|28.3|0
+Capri|Beacon Circle Park|-6912.5|224.2|0
+Capri|Breakwater|-6933.3|-297.6|0
+Capri|Broken Spines-Hobart Gallery-Eve Tanner|-6927.7|105.5|0
+Capri|Capri Brasserie|-6865.3|13.9|0
+Capri|Capri City Jackals Stadium|-6409.2|-210.7|0
+Capri|Capri Classic|-6633.5|-136.5|0
+Capri|Capri Concert Hall|-6953.4|275.5|0
+Capri|Capri Country Club|-7226.1|151.1|0
+Capri|Capri Fire Rescue Station 20|-6476.0|112.4|0
+Capri|Capri Insurance Agency|-6694.6|348.9|0
+Capri|Capri Lodge|-6991.5|289.9|0
+Capri|Capri Police Station|-7041.9|192.6|0
+Capri|Capri Regional Medical Center|-6876.5|-123.4|0
+Capri|Capri's Corked Wines|-6864.3|2.6|0
+Capri|Chariot Capri|-7010.2|-86.1|0
+Capri|Charlie's Kitchen|-6847.1|220.5|0
+Capri|Church|-7142.3|304.0|0
+Capri|Cosmetic Surgeon of Capri|-6738.8|404.0|0
+Capri|Daydream Designs|-6878.5|272.3|0
+Capri|Dean Taylor & Associates Attorneys|-6971.6|230.4|0
+Capri|Dr Etna Stewart Optician-Capricorn Cafe-Tarot Gallery-Picturesque|-6880.3|122.4|0
+Capri|Drawbridge|-7131.0|571.5|0
+Capri|Elegance|-6887.4|145.8|0
+Capri|Florist-Chang Thai & Sushi|-6702.1|-115.5|0
+Capri|Flying Whale Seaplane Adventures|-6573.2|-460.1|0
+Capri|Fontana Motorsports|-6320.0|275.8|0
+Capri|Gazebo|-6839.1|-64.2|0
+Capri|Gibson Brothers Bank|-6935.2|281.5|0
+Capri|Groovy Nautical Sports|-6862.9|-11.6|0
+Capri|Hardin Building|-6905.1|284.3|0
+Capri|King's Crown Hotel|-6655.4|280.8|0
+Capri|La Costa|-7142.9|55.7|0
+Capri|La Grenouille|-6417.0|278.1|0
+Capri|Leonida Brewing Company|-6405.4|484.3|0
+Capri|Leonida Credit Union|-6882.7|461.4|0
+Capri|Leonida Credit Union Car Park|-6840.8|450.9|0
+Capri|Madewell Lumber|-6777.0|484.9|0
+Capri|Mary's Books|-6870.8|49.8|0
+Capri|Miller & Sons Tailor-Victoria Lee Jeweler|-6851.9|234.0|0
+Capri|Montoya Jewelers|-6976.9|215.0|0
+Capri|Nellie's Diner-Mulberry Antiques-Chassé|-7016.3|288.6|0
+Capri|NOLA|-6888.9|280.7|0
+Capri|Old Liberty Pizzeria|-6659.2|-125.4|0
+Capri|Rusty Town|-6890.7|602.4|0
+Capri|Sacred Cow Ice Cream|-6918.6|141.7|0
+Capri|Splattered House|-7191.9|608.8|0
+Capri|Still Waters|-6616.6|245.2|0
+Capri|Temner Technologies|-6619.3|502.1|0
+Capri|Top Score Sports Bar & Grill|-6675.7|-125.2|0
+Capri|Tortoise Lake|-6508.3|341.0|0
+Capri|Train Station|-6524.3|507.7|0
+Capri|Vivi's Vegan Deli & Bakery-Bobbie's Hobbies|-6887.0|171.6|0
+Capri|Water Tank|-6442.0|-55.9|0
+Capri|Welcome Sign|-6466.5|-341.2|0
+Capri|Whitehart|-6855.7|248.3|0
+Capri|Wild Goat Tavern|-6869.7|39.6|0
+Capri|Wilma White Center|-6454.3|214.9|0
+Capri|Woodhatch Gunsmith|-6759.7|-94.4|0
+Capri|Xero Gas Station|-6234.5|-763.0|0
+Emerald Springs|Cave|-4529.2|2691.2|0
+Emerald Springs|Emerald Springs Country Store|-3997.5|2123.7|0
+Emerald Springs|Emerald Springs Ranch|-3728.2|2393.4|0
+Emerald Springs|Kudzu House|-4080.9|2034.2|0
+Grayson|Abandoned Church|-5508.7|6866.8|0
+Grayson|Huck's Pump & Go|-5755.9|6618.1|0
+Grayson|Jojo's Bait Shop|-5773.3|6704.8|0
+Grayson|Seance|-5758.1|6728.0|0
+Grayson|Stone Hill Cafe Shop (abandoned)|-5706.2|6789.2|0
+Grayson|U.S. National Mail Service|-5649.4|6788.1|0
+Grayson|Williams Guest House|-5603.9|6865.1|0
+Hamlet|Welcome to Hamlet" Sign|-2221.1|-3214.9|0
+Hamlet|Abandoned Gas Station|-3274.6|-2936.5|0
+Hamlet|Al's Food Store|-2594.0|-3152.5|0
+Hamlet|Beacon|-2613.0|-3460|0
+Hamlet|Binco|-2224.9|-3298.5|0
+Hamlet|Bite|-2223.7|-3243.9|0
+Hamlet|Boone Speedway|-3097.1|-3362.1|0
+Hamlet|Burger Shot|-2551.0|-3380|0
+Hamlet|Caminos Associates|-2595.6|-3173.7|0
+Hamlet|Cash...|-2235.2|-3305.4|0
+Hamlet|Church|-2856.0|-3208.2|0
+Hamlet|Deandra's Beauty Salon & Spa|-2584.3|-3186.5|0
+Hamlet|Fleeca|-2224.2|-3274.4|0
+Hamlet|Gate Building|-2668.6|-2816.8|0
+Hamlet|Hamlet City Fire Rescue Department|-3224.7|-3080.9|0
+Hamlet|Hamlet Police Department|-2645.9|-3531.3|0
+Hamlet|Hamlet Shopping Plaza|-2247.7|-3241.4|0
+Hamlet|Hamlet Water Tower|-2981.6|-3083.7|0
+Hamlet|Hangout Dry Cleaners|-2590.6|-3186.0|0
+Hamlet|Joyería Empeños|-2594.7|-3159.7|0
+Hamlet|Kurt's Barber Shop|-2573|-3556.5|0
+Hamlet|LTD Gas Station|-2568.2|-3616.9|0
+Hamlet|Main Gate|-2680.9|-2938.9|0
+Hamlet|Main Prison Building|-2976.0|-2860.5|0
+Hamlet|Mariana's Cafeteria|-2595.7|-3180.0|0
+Hamlet|Mexican Restaurant|-2558.5|-3460|0
+Hamlet|Mio|-2224.0|-3254.3|0
+Hamlet|Paperclips|-2224.1|-3264.4|0
+Hamlet|Rattlers|-2546.0|-3326|0
+Hamlet|Sara's Unisex Salon|-2554.0|-3414.5|0
+Hamlet|Sewage Treatment Plant|-3154.2|-2772.9|0
+Hamlet|Skeeter's|-2591.7|-3879.9|0
+Hamlet|Te Invito|-2569.5|-3532.5|0
+Hamlet|Vinylism|-2549.7|-3365.4|0
+Hamlet|Whiz|-2224.0|-3286.3|0
+Hamlet|Xero Gas Station|-3280.1|-2993.5|0
+Hamlet|Zekes Gadgets|-2595.1|-3166.9|0
+Key Lento|House B|-2321.1|-5528.8|0
+Key Lento|House D|-2302.7|-5468.0|0
+Key Lento|White House|-2200.7|-5443.1|0
+Key Lento|24/7 Supermarket|-1992.7|-5344.9|0
+Key Lento|Arrow Gas Station|-2151.5|-5219.0|0
+Key Lento|Bert's House|-2214.8|-5467.3|0
+Key Lento|Billie's Key Lento Gift Shop|-2378.7|-5861.9|0
+Key Lento|Brian's Boat Works & Marina|-2538.6|-5858.3|0
+Key Lento|Brian's Lockup|-3256.8|-6557.1|0
+Key Lento|Brian's Marina Boat Racks|-2484.2|-5856.4|0
+Key Lento|Brian's Marina Workshop|-2555.9|-5922.0|0
+Key Lento|Cal's House|-2974.8|-6654.6|0
+Key Lento|Chip's Body Shop|-2975.6|-6461.5|0
+Key Lento|Donovan Roeder Jr. Community Center|-2123.9|-5359.9|0
+Key Lento|Fatal Incursion Plaque|-3400.0|-6839.4|0
+Key Lento|Fleeca Bank|-2694.1|-6147.9|0
+Key Lento|Flip Flop House|-2414.8|-5896.6|0
+Key Lento|Hamilton Private Health Clinic|-2004.1|-5189.8|0
+Key Lento|Heder's Residence|-1906.0|-5389.6|0
+Key Lento|Intersection|-2295.6|-5552.6|0
+Key Lento|Island Dreams Boat Charters|-2005.8|-5709.9|0
+Key Lento|Jason's House|-2351.5|-5530.0|0
+Key Lento|Key Lento Fire Dept|-1968.4|-5220.7|0
+Key Lento|Key Lento Marina Club|-2582.2|-5782.2|0
+Key Lento|Mandy's House|-2207.4|-5453.9|0
+Key Lento|Marbles|-2015.6|-5348.7|0
+Key Lento|Nudist Bar|-2476.5|-5653.0|0
+Key Lento|Pawn|-2639.6|-6252.0|0
+Key Lento|Peggy's House|-2318.4|-5488.8|0
+Key Lento|Shirley's House|-2298.7|-5527|0
+Key Lento|Strip Mall|-3106.4|-6519.8|0
+Key Lento|Sunshine Sports Bait & Tackle|-2853.7|-6448.2|0
+Key Lento|The Captain's Cabins|-2154.3|-5267.1|0
+Key Lento|The Rusty Anchor|-2271.6|-5256.9|0
+Key Lento|Wonder Whale|-2935.6|-6420.5|0
+Key Lento|Wonder Whale?|-2940.9|-6437.8|0
+Millport|Church|-1064.9|6440.4|0
+Millport|Groceries Lotto Beer|-1122.0|6446.1|0
+Millport|Jacob's Tavern Bar|-1103.4|6481.4|0
+Millport|Port|-787.5|6949.4|0
+Millport|Ranchers|-1465.1|6521.5|0
+Millport|Reynold's Pharmacy|-1093.7|6483.6|0
+Millport|Rushwood Logging|-763.8|6511.7|0
+Millport|The Old Mill Barber Shop|-1132.8|6471.9|0
+Millport|Train Station|-756.4|6196.2|0
+Millport|Trotman's Super Market|-1124.5|6474.9|0
+Moreau|Mount Lummox|-3844.6|7754.3|0
+Moreau|Moreau Watch Tower|-3792.2|7781.7|0
+Peregrine Bay|Apollo Aggregates|-1837.4|-2876.1|0
+Peregrine Bay|Tortoise Head Power Plant (1)|-1513.7|-3731.6|0
+Peregrine Bay|Tortoise Head Power Plant (2)|-1514.0|-3772.3|0
+Peregrine Bay|Tortoise Head Power Plant (3)|-1513.9|-3814.6|0
+Peregrine Bay|Tortoise Head Power Plant (N)|-1589.2|-3512.3|0
+Peregrine Bay|Tortoise Head Power Plant (S)|-1589.2|-3577.0|0
+Port Gellhorn|Corkscrew Hill|-5986.9|2207.4|0
+Port Gellhorn|Bocamar Bay|-6938.2|4476.4|0
+Port Gellhorn|Bocamar Bridge|-6729.4|4563.3|0
+Port Gellhorn|C. Vargo Commercial Glass Services|-6326.4|4159.0|0
+Port Gellhorn|Car Wash|-6213.7|4372.8|0
+Port Gellhorn|Complete Tools|-6347.6|3784.8|0
+Port Gellhorn|Covered Grandstands|-6769.4|2104.7|0
+Port Gellhorn|Delights|-6373.0|3576.8|0
+Port Gellhorn|Dry Dock|-7751.0|4659.1|0
+Port Gellhorn|Dunk's Trailer|-6442.8|3712.4|0
+Port Gellhorn|Easy Inn Motel|-6113.6|4345.8|0
+Port Gellhorn|Factory?|-7152.0|4980.4|0
+Port Gellhorn|Fotheringham Inlet|-6856.1|3823.3|0
+Port Gellhorn|Freedom Tattoo|-6390.0|3632.8|0
+Port Gellhorn|Gellhorn Drive-In Theatre|-6562.5|3976.6|0
+Port Gellhorn|Gellhorn International Raceway|-6733.3|2325.4|0
+Port Gellhorn|Gellhorn Outfitters|-6747.5|4031.3|0
+Port Gellhorn|Gellhorn Roadhouse|-6263.4|3892.5|0
+Port Gellhorn|Gellhorn Roadhouse Sign|-6288.0|3921.9|0
+Port Gellhorn|Gellhorn Taxi|-6292.5|4225.0|0
+Port Gellhorn|Golf Carts|-6683.2|2465.3|0
+Port Gellhorn|Grandstands|-6972.5|1960.7|0
+Port Gellhorn|Guardhouse|-6381.0|2587.8|0
+Port Gellhorn|Hank's Waffles|-6187.6|4527.3|0
+Port Gellhorn|Juice Fruit Sign|-6562.1|3613.2|0
+Port Gellhorn|La Cascara Motel|-6866.5|3958.5|0
+Port Gellhorn|La Cascara Motel|-6866.5|3958.5|0
+Port Gellhorn|Mason's Shrimp Shack|-6558.1|4331.4|0
+Port Gellhorn|Patty's Oysters|-6695.7|3772.6|0
+Port Gellhorn|Pawn & Gun|-6345.0|3366.5|0
+Port Gellhorn|Port Gellhorn Center of Praise & Purpose|-6293.3|4061.4|0
+Port Gellhorn|Port Gellhorn Smokestack|-6351.3|3405.7|0
+Port Gellhorn|Port Gellhorn Train Station|-6604.8|3593.3|0
+Port Gellhorn|Qwick-Fix Autocare|-6279.7|4255.8|0
+Port Gellhorn|Red Raccoon Diner|-6477|3139|0
+Port Gellhorn|Refinery?|-7516.8|5226.6|0
+Port Gellhorn|Repair & Salvage|-6713.6|3706.9|0
+Port Gellhorn|Rodgers & Evans|-6319.4|4170.4|0
+Port Gellhorn|Schlott Construction|-6202.6|4451.6|0
+Port Gellhorn|Seal Solutions Co.|-6523.9|4210.2|0
+Port Gellhorn|Soccer Field|-6851.2|3651.5|0
+Port Gellhorn|The Copperhead|-6331.3|3059.4|0
+Port Gellhorn|Traders Union|-6312.9|4520.8|0
+Port Gellhorn|Trailer Park|-6799.5|3947.2|0
+Port Gellhorn|Transformer Station|-6485.0|3509.1|0
+Port Gellhorn|Water Tank|-6693.5|3812.2|0
+Port Gellhorn|Welcome to Port Gellhorn Sign|-6293.0|2851.5|0
+Port Gellhorn|Wild Hog Airfield|-7335.1|3252.5|0
+Port Gellhorn|Wild Hog Point Radar Base|-7514.5|3241.3|0
+Southwind|Ammu Nation|-6410.6|-6345.5|0
+Southwind|Bushy-Tails-Linda's Coffee Shop|-6353.1|-6474.8|0
+Southwind|Fanny's Liquor Barn|-6360.5|-6458.5|0
+Southwind|Marque Hopper Hobby Store|-6297.0|-6582.6|0
+Southwind|Shoreman Shipbuilding & Boatyard|-6380.7|-6268.4|0
+Southwind|Shoreman Ships|-6390.0|-6237.1|0
+Southwind|Shoreman's Ship Co.|-6363.7|-6313.6|0
+Southwind|Strip Mall|-6425.9|-6308.5|0
+Southwind|The Chow Mart|-6455.0|-6396.8|0
+Southwind|Tiki Bar|-6322.6|-6543.9|0
+Southwind|Xero Gas Station|-6378.2|-6399.7|0
+Waning Sands|Arrow Gas Station|-303.9|4201.5|0
+Waning Sands|Billie Bob's|130.9|4160.5|0
+Waning Sands|Chariot Hotel and Resort|-502.4|4867.8|0
+Waning Sands|Dwindle Wood|448.8|4194.6|0
+Waning Sands|Evergreen Mall|-333.5|4052.1|0
+Waning Sands|Evergreen Mall Sign|-556.1|4068.9|0
+Waning Sands|Galaxy Mall|-462.4|4790.1|0
+Waning Sands|Lake Bonner|47.6|3511.9|0
+Waning Sands|Leonard County Sheriff's Office|-26.3|4260.8|0
+Waning Sands|Sundown Private Airfield|-817.3|4359.7|0
+Waning Sands|Thundergolf (under construction)|-129.1|4242.1|0
+Waning Sands|Train Station|-26.5|3923.6|0
+Waning Sands|Waning Sands Police Department|144.2|4109.0|0
+Waning Sands|Xero Gas Station|171.2|4020.9|0
+Watson Bay|Angel Wings Emporium-Deshay's Classic Cutz|-4913.3|-3389.0|0
+Watson Bay|Antiques|-4960.1|-3396.3|0
+Watson Bay|Antiqui-Tease|-4898.4|-3398.0|0
+Watson Bay|Arts & Antiques|-4950.9|-3342.5|0
+Watson Bay|Back Paddlers Raw Bar|-5186.4|-3223.4|0
+Watson Bay|Bassrivers Seafood Market|-5213.0|-3124.9|0
+Watson Bay|Bayside Fashion|-4920.7|-3381.8|0
+Watson Bay|Beachie's Bar|-4999.4|-3295.1|0
+Watson Bay|Bitehouse|-5255.1|-3389.6|0
+Watson Bay|Captain's Pier|-5236.7|-3447.4|0
+Watson Bay|City Hall & Police Dept|-4989.0|-3375.9|0
+Watson Bay|Donnie's Auto Repair|-4953.5|-3459.8|0
+Watson Bay|Eberstark Inn & Eatery|-5253.9|-2951.3|0
+Watson Bay|Go Postal|-4950.6|-3417.4|0
+Watson Bay|Hardware Store|-5070.2|-3343.7|0
+Watson Bay|Henry J Edwards Airport|-5905.5|-2468.1|0
+Watson Bay|Lori Scott Hair & Beauty|-4941.4|-3347.2|0
+Watson Bay|Mini Mart|-5154.2|-3197.5|0
+Watson Bay|Ol' Smokey's Seafood Market|-4989.9|-3435.8|0
+Watson Bay|Outdoor Movie Screen?|-4758.3|-3444.2|0
+Watson Bay|Paradise Garage|-4088.0|-2424.2|0
+Watson Bay|Paul Fisher & Sons Seafood|-5168.6|-3168.6|0
+Watson Bay|Pearl Hotel & Restaurant|-5025.5|-3255.3|0
+Watson Bay|Plaza Island Motel|-5133.6|-3145.2|0
+Watson Bay|Poppers Convenience Store|-4930.0|-3429.9|0
+Watson Bay|Randy's Big Gas Mart|-4835.9|-3388.8|0
+Watson Bay|Royal Bay Marina|-4568.6|-3299.9|0
+Watson Bay|Sandy's Scoops-???-Birchers Medical Center|-4872.5|-3423.2|0
+Watson Bay|Seabreeze Building Supplies & Hardware|-4807.6|-3453.8|0
+Watson Bay|Shorefront|-5057.9|-3281.3|0
+Watson Bay|Sloppy Molly's|-5270.6|-2959.2|0
+Watson Bay|Stiff Tips Pizzeria|-4518.3|-3303.1|0
+Watson Bay|The Beat|-5049.7|-3363.9|0
+Watson Bay|The Flying Fish Cafe|-4717.3|-3380.2|0
+Watson Bay|The Good Place|-4973.3|-3322.6|0
+Watson Bay|The Parker's Law Firm of Watson Bay|-4891.0|-3406.6|0
+Watson Bay|Tiptop Seafood|-4753.5|-3401.6|0
+Watson Bay|Watson Bay Antiques|-4996.3|-3361.3|0
+Watson Bay|Watson Bay Emporium|-5006.5|-3284.9|0
+Watson Bay|Watson Bay Motel|-5033.3|-3320.9|0
+Watson Bay|Watson Bay Visitor Center|-5009.3|-3344.7|0
+Watson Bay|Watson Bay Volunteer Fire Rescue|-5019.5|-3398.9|0
+Watson Bay|Watson Bay Water Tower|-4914.7|-3241.4|0
+Wild Hog Point|Wild Hog Airfield ATC Tower|-7238.2|3412.5|0
+Yorktown|Peninsula|-5668.1|6871.4|0
+Catalan Island|Redwood Suites|22.8|1198.5|0
+Leaf Links|Leaf Links Golf Club?|729.7|2318.0|0
+Ocean Beach|AC PC Computer Repair|1768.9|905.8|0
+Ocean Beach|Acai Dreams|1965.9|-292.3|0
+Ocean Beach|Adelphila? Jewelry|1763.5|-155.9|0
+Ocean Beach|Al Dente's Cucina italiana|1645.7|194.9|0
+Ocean Beach|Alpha|1713.8|-148.6|0
+Ocean Beach|Alpha Sports|1813.8|1305.5|0
+Ocean Beach|Alpha Sports|1720.7|1181.1|0
+Ocean Beach|Amber's Beauty Salon|1681.2|485.7|0
+Ocean Beach|Annabelle Hotel|1845.3|-245.4|0
+Ocean Beach|Annabelle Tower|1752.0|-199.9|0
+Ocean Beach|Atlantis Hotel|1910.5|395.6|0
+Ocean Beach|Aural Expert|1564.3|511.9|0
+Ocean Beach|Ayoka Jewelers|1657.8|1344.8|0
+Ocean Beach|Barilotti Cucina Italiana|1641.3|942.8|0
+Ocean Beach|Bayfront Heights|2053.0|1042.9|0
+Ocean Beach|Beach Fashion|1751.9|1264.8|0
+Ocean Beach|Beach Please|1572.0|1304.8|0
+Ocean Beach|Beach Style|1764.3|842.2|0
+Ocean Beach|Beach Volleyball|2023.9|337.8|0
+Ocean Beach|Bean Machine|1632.6|469.9|0
+Ocean Beach|Beta Audio and Electronics|1788.6|1306.4|0
+Ocean Beach|Big Smoke Cigar Co.|1686.4|1216.3|0
+Ocean Beach|Boardwalk|1935.0|564.9|0
+Ocean Beach|Bobby Hurricane's|1926.9|421.0|0
+Ocean Beach|Borrachas|1836.2|1179.3|0
+Ocean Beach|Bull & Buck|1936.6|958.6|0
+Ocean Beach|Bunditos|1774.6|1007.2|0
+Ocean Beach|Cafe Doppio|1827.0|1395.9|0
+Ocean Beach|Cafe Orquídea Cuban Restaurant|1703.9|1128.9|0
+Ocean Beach|Cart Blanche 24 Hour Convenience|1780.9|658.1|0
+Ocean Beach|Casa de Empeño|1774.7|1016.1|0
+Ocean Beach|Cassava Cuban Cuisine|1600.5|1368.3|0
+Ocean Beach|Cazzotto|1759.9|754.2|0
+Ocean Beach|Che Cavolo|1642.8|909.2|0
+Ocean Beach|Chido!|1647.4|1343.4|0
+Ocean Beach|Chihuahua Hotdogs|1724.4|845.6|0
+Ocean Beach|Chou Chou|1702.6|-30.7|0
+Ocean Beach|Cirque de Cuisine|1976.5|806.2|0
+Ocean Beach|City Digital|1753.3|1257.0|0
+Ocean Beach|City Hall|1684.6|603.5|0
+Ocean Beach|City Picnic Market|1761.3|1216.8|0
+Ocean Beach|Cluckin' Bell|1720.1|1201.3|0
+Ocean Beach|Colette French Bakery|1734.8|412.5|0
+Ocean Beach|Condatis|1613.7|-180.6|0
+Ocean Beach|Copy Shop|1689.8|457.1|0
+Ocean Beach|Cordelia|1914.8|352.8|0
+Ocean Beach|Corked Wine Bank|1729.0|1013.0|0
+Ocean Beach|Coronet Beauty Salon|1683.4|387.0|0
+Ocean Beach|Cortado Cuban Cuisine|1600.8|636.5|0
+Ocean Beach|Cortez Hotel|1915.0|435.3|0
+Ocean Beach|Crikey Steakhouse|1634.8|1352.0|0
+Ocean Beach|Culture Skateboarding|1775.8|990.7|0
+Ocean Beach|Currency Exchange|1688.8|441.3|0
+Ocean Beach|Daily Grind Coffee House|1774.9|1060.2|0
+Ocean Beach|Deliziosa|1765.4|857.8|0
+Ocean Beach|Dentist|1718.4|1259.4|0
+Ocean Beach|Diamond Sands Hotel|1896.4|277.9|0
+Ocean Beach|Diangelo Italian Bakery|1895.3|1159.6|0
+Ocean Beach|Digital Den|1725.3|1153.9|0
+Ocean Beach|Dimension on Ocean Beach|1963.9|-193.5|0
+Ocean Beach|DIV Hicksonian|1734.2|384.8|0
+Ocean Beach|Dix|1600.2|1244.3|0
+Ocean Beach|Dominion Hotel|2001.1|908.2|0
+Ocean Beach|Doodads|1724.1|1170.8|0
+Ocean Beach|Dream Shoes|1640.6|967.7|0
+Ocean Beach|Dream Shoes|1718.3|1249.5|0
+Ocean Beach|Dribble|1729.0|1035.5|0
+Ocean Beach|Dystopia Gallery|1814.5|1394.6|0
+Ocean Beach|Easy Electronics|1836.7|1199.5|0
+Ocean Beach|Ed's Pizza|1798.4|1352.9|0
+Ocean Beach|Eden Grove|1983.5|1091.5|0
+Ocean Beach|Effluvia|1480.5|1337.2|0
+Ocean Beach|El Cubano Café|1758.3|1386.5|0
+Ocean Beach|El Poblano Mexican Street Food|1723.7|880.1|0
+Ocean Beach|Electrical|1678.8|732.9|0
+Ocean Beach|Electrotoke|1754.8|1248.5|0
+Ocean Beach|Electrotoke|1754.8|1248.5|0
+Ocean Beach|Elements Bar & Lounge|1685.4|402.2|0
+Ocean Beach|Elliott Design Museum|2010.0|605.3|0
+Ocean Beach|Endzone|1734.8|429.3|0
+Ocean Beach|Escalera Rent-a-Car|1690.2|196.9|0
+Ocean Beach|EVR Pharmacy|1764.9|852.6|0
+Ocean Beach|Faba Falafel|1756.2|1371.5|0
+Ocean Beach|Fahringer Building|1718.6|1133.2|0
+Ocean Beach|Fairbanks Pharmacy|1878.8|958.6|0
+Ocean Beach|Fancy That|1728.9|1023.2|0
+Ocean Beach|Fashion Flare|1756.1|1241.7|0
+Ocean Beach|Fate's Brew Coffee House|1723.6|-148.7|0
+Ocean Beach|Ferruccio Tucci|1585.4|1305.9|0
+Ocean Beach|Flamingo's Ice Cream|1725.9|868.1|0
+Ocean Beach|Fleeca|1704.2|58.0|0
+Ocean Beach|Food Mart|1612.1|113.5|0
+Ocean Beach|Forno Italiano Italian Bakery|1687.3|184.3|0
+Ocean Beach|Friars Cafe|1636.2|1307.5|0
+Ocean Beach|Frills & Fancy Costume Shop|1593.3|548.0|0
+Ocean Beach|Fro Yo & Mo'|1725.4|863.8|0
+Ocean Beach|Fruitshots|1932.5|454.8|0
+Ocean Beach|Fuji Kitchen|1840.9|1137.3|0
+Ocean Beach|Fuki Japanese Buffet|1774.6|1021.7|0
+Ocean Beach|Glamis|1957.9|715.8|0
+Ocean Beach|Glasshouse|1612.0|1453.5|0
+Ocean Beach|Glazed & Confused Artisanal Baked Goods|1740.2|608.7|0
+Ocean Beach|Global Travel Agency|1580.0|606.4|0
+Ocean Beach|Go Postal Office|1431.5|1208.3|0
+Ocean Beach|Green Bowl|1728.9|1041.9|0
+Ocean Beach|Grubbies|1744.8|-147.9|0
+Ocean Beach|Happy Juice Juice Bar|1769.9|919.3|0
+Ocean Beach|Happy Patties|1728.2|998.1|0
+Ocean Beach|Harlequin|1951.6|697.0|0
+Ocean Beach|Hathaway Apartments|1970.8|110.5|0
+Ocean Beach|Heavenly Holes|1643.6|982.3|0
+Ocean Beach|Heavenly Holes Coffee & Donuts|1639.3|869.3|0
+Ocean Beach|Hens Pecs Cahun Chicken Restaurant|1638.8|1289.2|0
+Ocean Beach|High Life Hotel|1982.3|-328.7|0
+Ocean Beach|Holden Food Store|1597.6|604.9|0
+Ocean Beach|Home Slice|1729.0|1047.4|0
+Ocean Beach|Homeslice|1418.8|1267.0|0
+Ocean Beach|Honfleur Restaurant Français|1650.9|-45.8|0
+Ocean Beach|Hotel Dixon|1960.2|742.4|0
+Ocean Beach|Hotel Lewinsky|1754.7|560.1|0
+Ocean Beach|Iguana|1887.2|242.3|0
+Ocean Beach|Imperial|1876.1|218.2|0
+Ocean Beach|Ink Again Tattoo Studio|1687.1|420.3|0
+Ocean Beach|Janus|1929.6|-269.7|0
+Ocean Beach|JiffiRent|1836.7|1169.7|0
+Ocean Beach|Jollies|1748.5|661.4|0
+Ocean Beach|Josefina|1641.1|957.8|0
+Ocean Beach|Josefina|1775.2|997.7|0
+Ocean Beach|Juxta Gallery|1556.3|1279.8|0
+Ocean Beach|Kaimana Surf & Skate Shop|1708.4|1219.0|0
+Ocean Beach|Kimberley|1954.4|972.4|0
+Ocean Beach|Kington Hotel|1899.5|655.7|0
+Ocean Beach|Knockout|1775.7|975.1|0
+Ocean Beach|Korma Koma|1728.9|1006.4|0
+Ocean Beach|La Dama Pintada Mexican Restaurant|1592.6|543.7|0
+Ocean Beach|Lantau Chinese Restaurant|1775.5|983.1|0
+Ocean Beach|Larry's Lagoon|1840.8|1303.6|0
+Ocean Beach|Laurie's Cocktail Lounge|1626.8|1367.8|0
+Ocean Beach|Leonida National Bank|1706.7|1360.8|0
+Ocean Beach|Lickety Split|1558.3|1265.6|0
+Ocean Beach|Life's a Beach Gift Store|1687.8|427.6|0
+Ocean Beach|Lombank|1751.0|1308.8|0
+Ocean Beach|Lou's Diner|1744.8|477.8|0
+Ocean Beach|LTD Gas Station|1628.0|130.2|0
+Ocean Beach|Luna|1566.1|1245.3|0
+Ocean Beach|Malecón|1728.5|909.5|0
+Ocean Beach|Malibu|1808.5|-105.3|0
+Ocean Beach|Mamma Cita's Cafe|1677.5|1346.5|0
+Ocean Beach|Mantra Tattoo|1774.5|1027.6|0
+Ocean Beach|Marian's Fashion|1707.2|1093.8|0
+Ocean Beach|Mart Nouveau|1790|1074.5|0
+Ocean Beach|Marzoli Italian Cafe|1675.5|1316.8|0
+Ocean Beach|Massimo's Fine Italian|1728.2|918.8|0
+Ocean Beach|Master Jeweler|1763.6|-147.4|0
+Ocean Beach|McNeil's Cafe & Deli|1602.6|1356.3|0
+Ocean Beach|Mezzasega Espresso|1596.8|1309.8|0
+Ocean Beach|Miasma Vape & Smoke Shop|1737.3|528.6|0
+Ocean Beach|Milk King|1822.5|1353.3|0
+Ocean Beach|Misty's Boutique|1666.9|489.5|0
+Ocean Beach|Mrs B's|1767.8|799.1|0
+Ocean Beach|Muscle Sands|2021.7|388.1|0
+Ocean Beach|Nail Bar|1561.8|608.1|0
+Ocean Beach|Nery's Taqueria Mexican Food|1639.1|859.3|0
+Ocean Beach|Ningyo Authentic American Sushi|1729.5|928.2|0
+Ocean Beach|Nola|1754.6|-147.7|0
+Ocean Beach|OB Cleaners|1561.2|625.5|0
+Ocean Beach|Ocala Court Apartments|1867.2|-113.7|0
+Ocean Beach|Ocean Bay Apartments|2038.2|973.5|0
+Ocean Beach|Ocean Beach Apartments|1584.3|522.0|0
+Ocean Beach|Ocean Beach Convenience Store|1730.5|956.2|0
+Ocean Beach|Ocean Beach Liquor|1684.3|392.8|0
+Ocean Beach|Ocean Beach Offices|1649.8|1280.1|0
+Ocean Beach|Ocean Beach Pharmacy|1749.8|1292.0|0
+Ocean Beach|Ocean Beach Souvenirs & Gifts|1774.5|1052.9|0
+Ocean Beach|Ocean View Hotel|1945.8|649.1|0
+Ocean Beach|Oceanside Style|1755.7|1355.2|0
+Ocean Beach|OG Sports|1750.7|678.7|0
+Ocean Beach|One Stop Liquor|1781.2|1392.0|0
+Ocean Beach|Out of Towners|1726.6|1127.8|0
+Ocean Beach|Overboard Board Game Cafe|1802.0|1307.5|0
+Ocean Beach|Pablo's Tacos|1690.2|465.2|0
+Ocean Beach|Pagonis|1775.5|1308.5|0
+Ocean Beach|Palm Leaf Cafe|1761.6|772.3|0
+Ocean Beach|Palometa Seafood Restaurant|1626.7|62.9|0
+Ocean Beach|Palometa Seafood Restaurant|1651.6|46.8|0
+Ocean Beach|Pan Nuestro|1760.7|762.4|0
+Ocean Beach|Papa Pretzels|1603.8|1344.3|0
+Ocean Beach|Paper Trail|1740.3|613.6|0
+Ocean Beach|Paragon Tattoo|1724.5|1165.4|0
+Ocean Beach|Paramour Hotel|1947.9|680.4|0
+Ocean Beach|Pawn Shop|1774.6|1035.0|0
+Ocean Beach|Paño Rojo Tapas|1642.7|883.4|0
+Ocean Beach|Pharaoh|1765.4|1354.6|0
+Ocean Beach|Pharmacy|1450.1|488.8|0
+Ocean Beach|Phuket Palace|1642.3|924.0|0
+Ocean Beach|Pizza|1730.2|941.8|0
+Ocean Beach|Pizza Stop|1737.1|518.6|0
+Ocean Beach|Pizza This|1751.5|688.8|0
+Ocean Beach|Pizza This|1751.5|688.8|0
+Ocean Beach|Play|1805.6|1353.4|0
+Ocean Beach|Pleasure Parlor|1766.3|873.7|0
+Ocean Beach|Plex Studios|1603.2|1350.6|0
+Ocean Beach|Promenade Bistro|1743.9|544.2|0
+Ocean Beach|Psychic Readings|1730.4|951.6|0
+Ocean Beach|Quick Pawn|1588.2|605.9|0
+Ocean Beach|Quick Stop Convenience Store|1690.3|473.1|0
+Ocean Beach|Ramen Sushi Bar & Hot Meals|1723.5|841.0|0
+Ocean Beach|Rice City|1923.8|525.8|0
+Ocean Beach|Rimmers|1604.5|1338.4|0
+Ocean Beach|Rinkydink|1792.4|1392.7|0
+Ocean Beach|Rococo Rich|1767.9|659.6|0
+Ocean Beach|Romeo Cole|1998.7|-64.5|0
+Ocean Beach|Rosa Luna|1942.9|-8.5|0
+Ocean Beach|Royal Hair|1570.9|606.8|0
+Ocean Beach|Royals|1556.6|1297.4|0
+Ocean Beach|Rusty Brown's Ring Donuts|1601.7|1362.2|0
+Ocean Beach|Sage Mango|1598.7|1254.1|0
+Ocean Beach|Saint Ink Tattoo Studio|1737.2|523.7|0
+Ocean Beach|Salon Celosa Hair & Nail|1701.6|1092.9|0
+Ocean Beach|Sandeep Plaza|1771.0|1370.2|0
+Ocean Beach|Savoy Faire|1710.8|-31.5|0
+Ocean Beach|Seahorse|1910.4|372.7|0
+Ocean Beach|Seashell Hotel|1916.9|452.5|0
+Ocean Beach|Seaway Café|1770.7|931.1|0
+Ocean Beach|Seven Seas Seafood|1946.9|597.9|0
+Ocean Beach|ShadeShack|1836.2|1188.9|0
+Ocean Beach|Shameless Plugs|1717.8|1282.4|0
+Ocean Beach|Sherman|1932.3|594.0|0
+Ocean Beach|Shoe Box Outlet|1573.1|515.7|0
+Ocean Beach|Shoe Box Outlet|1752.3|695.4|0
+Ocean Beach|ShoreFront|1769.5|1147.6|0
+Ocean Beach|Sixth & Harper|1623.8|258.4|0
+Ocean Beach|Skin Sin Tattoo|1766.2|878.8|0
+Ocean Beach|Slice City|1757.0|731.8|0
+Ocean Beach|Slinger|1666.9|1346.2|0
+Ocean Beach|Smoker's Paradise|1688.2|434.2|0
+Ocean Beach|Sneaker Vault|1837.2|1209.1|0
+Ocean Beach|Steal the Style|1833.9|1223.5|0
+Ocean Beach|Steal the Style|1736.4|443.7|0
+Ocean Beach|Sunlite Motel|1926.1|413.5|0
+Ocean Beach|Sunsetters|1803.7|1393.4|0
+Ocean Beach|Sunshine Coffee|1554.8|507.4|0
+Ocean Beach|Taco Jonudo Mexican Cafe|1728.7|1052.6|0
+Ocean Beach|Tamarro|2162.1|-30.3|0
+Ocean Beach|The Alvaro|1985.0|856.2|0
+Ocean Beach|The Amalfi|1997.7|1016.8|0
+Ocean Beach|The Anderson|1707.0|12.9|0
+Ocean Beach|The Atoll|1957.4|1136.6|0
+Ocean Beach|The Atoll Bar & Grill|2093.2|1153.5|0
+Ocean Beach|The Banana Hole|1924.2|492.5|0
+Ocean Beach|The Buckingham|1866.5|180.4|0
+Ocean Beach|The Calique|1930.2|813.9|0
+Ocean Beach|The Dock|1812.5|1352.3|0
+Ocean Beach|The Emerald|1728.7|1058.8|0
+Ocean Beach|The Fitz-Gerald|1945.4|67.0|0
+Ocean Beach|The Fitz-Gerald|1956.8|35.4|0
+Ocean Beach|The Garnet Hotel|1693.8|211.8|0
+Ocean Beach|The Happy Hippy|1774.7|1046.4|0
+Ocean Beach|The Neptune|1929.5|539.4|0
+Ocean Beach|The Prawn Shop|1726.0|1095.9|0
+Ocean Beach|The Sandbox Souvenir Shop|1770.5|925.2|0
+Ocean Beach|The Shores|1991.3|878.8|0
+Ocean Beach|The Snowbird|1982.3|838.5|0
+Ocean Beach|The Sumerian Hotel|1970.2|8.1|0
+Ocean Beach|Thigh Pit|1726.4|1140.3|0
+Ocean Beach|Third Eye|1428.5|1233.3|0
+Ocean Beach|This / That|1748.9|577.6|0
+Ocean Beach|Timber Key|1566.4|134.2|0
+Ocean Beach|Tingle Ocean Beach|1738.2|464.5|0
+Ocean Beach|Tootsie Katz Gift Shop|1602.2|1234.3|0
+Ocean Beach|Torreri Bread|1417.4|1274.7|0
+Ocean Beach|Tortelli's Italian|1729.7|961.7|0
+Ocean Beach|Touch Wood Skate Store|1686.3|411.8|0
+Ocean Beach|Trinity Theater|1602.7|1288.4|0
+Ocean Beach|Tropical Detours|1737.3|454.6|0
+Ocean Beach|Tropical Tan|1561.2|616.2|0
+Ocean Beach|U.S. National Mail Service|1665.7|542.3|0
+Ocean Beach|Vapeamin|1724.8|853.7|0
+Ocean Beach|VC Bartending School|1561.2|634.4|0
+Ocean Beach|VC Gifts|1766.0|869.0|0
+Ocean Beach|Vespers|1727.9|1067.5|0
+Ocean Beach|Vice Beach Marina|1356.7|-111.9|0
+Ocean Beach|Vice Beach Police Department|1494.9|400.2|0
+Ocean Beach|Vice City Travel & Tours|1730.5|947.0|0
+Ocean Beach|Vice Fried Chicken|1717.8|1271.8|0
+Ocean Beach|Vice Gifts|1774.5|1040.6|0
+Ocean Beach|Vice Ices|1591.3|538.6|0
+Ocean Beach|Vice Ink Tattoos|1588.3|527.9|0
+Ocean Beach|Vineology Wine Merchants|1776.1|-147.5|0
+Ocean Beach|Visionary Slacks|1737.4|532.2|0
+Ocean Beach|Viva Spanish Cuisine|1639.3|864.2|0
+Ocean Beach|Void|1567.2|1231.9|0
+Ocean Beach|Waves|1838.9|1390.8|0
+Ocean Beach|Wendy Hart Liberty City|1748.4|619.9|0
+Ocean Beach|William's Sportswear|1666.3|369.1|0
+Ocean Beach|Wipeout Surf Store|1687.2|481.5|0
+Ocean Beach|WOFL|1772.3|941.7|0
+Ocean Beach|X|1750.1|594.9|0
+Ocean Beach|Yoyo|1794.8|1099.2|0
+Ocean Beach|Yuma Taco|1758.8|746.4|0
+Ocean Beach|Zakaya Authentic Japanese Cuisine|1544.8|502.7|0
+Ocean Beach|Zoom Burger|1722.7|836.1|0
+Ocean Beach|Zun Zún|1878.2|163.0|0
+Ocean Beach|Üder Milkén|1689.0|-148.7|0
+Oldby Island|Grand View|1439.1|1662.3|0
+Oldby Island|Hotel Sapphire|1659.7|1832.6|0
+Other|Ajax Gym|1420.2|1766.1|0
+Other|Catalyst Realty|1446.2|1765.9|0
+Other|Diamond Dawgs|1511.3|1759.3|0
+Other|Doigt d'Or|1929.9|1147.2|0
+Other|Expanse Building|1477.1|2099.8|0
+Other|Eye & Dry|1494.7|1761.7|0
+Other|Firefly Plaza|1698.8|1672.9|0
+Other|Fleeca|1506.0|1812.0|0
+Other|Glazin' Glory|1473.0|1807.5|0
+Other|Hobbs Milford|1463.0|1764.4|0
+Other|Hotel Valetta|1795.9|1613.4|0
+Other|Injury Attorney|1647.6|1713.6|0
+Other|Large Lure|1562.3|-309.0|0
+Other|Lombank|1629.8|36.8|0
+Other|Lulu|1432.2|1766.4|0
+Other|Papasco's|1495.2|1743.6|0
+Other|Paradiso|1816.6|1562.5|0
+Other|Parlor WO13?|1527.5|1757.6|0
+Other|Piesces Fish Restaurant|1653.3|1704.9|0
+Other|St. Vitus Medical Center|1036.6|2105.6|0
+Other|Washington Beach Welcome Mural|1408.3|1764.9|0
+Washington Beach|101 Atlantic Ave|1821.0|1746.3|0
+Washington Beach|201 Atlantic Ave|1842.3|1763.8|0
+Washington Beach|Aichi|1491.6|2633.3|0
+Washington Beach|Albany Hotel|1964.6|1815.0|0
+Washington Beach|Amphitrite Apartments|1881.5|1752.9|0
+Washington Beach|Bean Machine|1884.6|1351.5|0
+Washington Beach|Brandy Carmine|1541.9|2562.9|0
+Washington Beach|Canale Apts|1835.4|1826.3|0
+Washington Beach|Crayshaw Park|1828.4|1477.0|0
+Washington Beach|Crimson Palms Condominiums|1621.9|2511.4|0
+Washington Beach|Crystal Beach Club|1985.1|1361.3|0
+Washington Beach|Dollar Pills|1888.2|1299.9|0
+Washington Beach|Endzone|1883.2|1372.2|0
+Washington Beach|Fifty Fifty|1572.3|2226.5|0
+Washington Beach|High Tide Hotel|1964.6|1865.1|0
+Washington Beach|In Bread|1888.2|1281.9|0
+Washington Beach|Jiā|1763.6|2161.1|0
+Washington Beach|La Vilette|1879.0|1935.6|0
+Washington Beach|Lampedusa|1979.5|1926.5|0
+Washington Beach|Maison Estaque|1673.9|2402.8|0
+Washington Beach|Neptune Rises|1292.0|2739.4|0
+Washington Beach|Palus Apartments|1529.3|2361.2|0
+Washington Beach|Public Restrooms|2033.9|1436.2|0
+Washington Beach|Sachem|1953.5|1283.3|0
+Washington Beach|Seville Tower|1866.6|1679.4|0
+Washington Beach|Shoreside Chic|1887.8|1265.7|0
+Washington Beach|The Azure|1801.2|2120.8|0
+Washington Beach|The Edwardian|1956.4|1223.5|0
+Washington Beach|The Egret Hotel|1871.2|1804.4|0
+Washington Beach|The Wash Haus|1722.0|2186.0|0
+Washington Beach|The Zaffre|1850.6|2053.8|0
+Washington Beach|Vice Beach Police|1383.1|2579.0|0
+Washington Beach|Vice Museum of Art|1792|1474|0
+Washington Beach|Vice Museum of Art Sculpture|1830.5|1446.2|0
+Washington Beach|Vice Regal Hotel|1409.4|2803.2|0
+Washington Beach|Y Vice City|1958.1|1590.8|0
+Washington Island|Caliber Watches & Jewelry|1535.9|2085.7|0
+Washington Island|Dr. John Shunk M.D. Cosmetic Surgeon|1540.9|2088.7|0
+Washington Island|Void Gallery|1530.7|2082.7|0
+Airport|Allied Air Hangar|-2147.0|-475.7|0
+Airport|Autograph|-2682.1|-83.9|0
+Airport|Autograph Flight Support Building|-2426.1|-111.4|0
+Airport|Autograph Hangar 1|-2604.3|-74.8|0
+Airport|Autograph Hangar 2|-2508.1|-92.2|0
+Airport|Electric Substation|-1884.3|-1524.1|0
+Airport|Hangars|-2896.3|-1325.9|0
+Airport|Runway|-2860.3|-273.3|0
+Airport|Service Gate|-1895.8|-1555.3|0
+Airport|VCAR|-2881.7|-18.7|0
+Airport|VCIA Control Tower|-2382.9|-775.3|0
+Airport|Vice City Sign|-3767.2|-462.0|0
+Balsero|Buddy's Auto Scrap|-2525.6|610.2|0
+Balsero|Docks|-1923.0|730.3|0
+Balsero|Lowballers Customs|-2243.9|287.8|0
+Balsero|Merlin's Palace Casino|-2447.2|385.5|0
+Balsero|Railyard|-2206.4|668.1|0
+Bayside|Aida Towers|-448.6|868.9|0
+Bayside|Archipelago Apartments (N)|-467.1|1145.3|0
+Bayside|Archipelago Apartments (S)|-435.9|1118.3|0
+Bayside|Bus Loop?|-585.6|748.2|0
+Bayside|Cospace|-517.1|812.3|0
+Bayside|Crescent Apartments|-396.9|1266.8|0
+Bayside|Filo Kitchen|-398.6|1304.0|0
+Bayside|Galina Ballet Opera House|-513.9|724.4|0
+Bayside|Gemini Tower|-307.5|950.7|0
+Bayside|Genesis Harlan Concert Hall|-381.8|717.3|0
+Bayside|Ortega Architects|-416.7|1334.3|0
+Bayside|Palaestra Tower|-464.9|687.4|0
+Bayside|Panos Plaza|-242.5|687.0|0
+Bayside|The Shore Club|-390.0|1066.8|0
+Bayside|The Sumerian|-290.1|833.8|0
+Bayside|Uncle Jack's Liquor|-399.9|1254.8|0
+Crosstown|247 Supermarket|-428.4|1636.1|0
+Crosstown|Al Dentes|-391.4|1622.1|0
+Crosstown|Allure Resort Services|-446.7|1604.0|0
+Crosstown|Bean Machine|-411.1|1639.7|0
+Crosstown|Big House|-624.2|718.1|0
+Crosstown|Bruiser? Skate Shop|-358.5|1571.4|0
+Crosstown|Cappo Appliances|-634.4|1294.9|0
+Crosstown|Carnicero|-827.6|932.6|0
+Crosstown|Going Spare|-639.4|1490.0|0
+Crosstown|Goliath?|-511.7|1622.5|0
+Crosstown|J.C. Anglin United States Courthouse|-705.1|778.2|0
+Crosstown|Josefina|-363.6|1560.6|0
+Crosstown|Kirkwood Distribution|-671.1|1372.1|0
+Crosstown|Kirkwood Distribution|-670.3|1347.1|0
+Crosstown|Liquor Store|-658.9|1209.7|0
+Crosstown|Marbelle Hotel|-648.3|664.6|0
+Crosstown|Melody Theater|-699.8|717.5|0
+Crosstown|Metro Station|-699.2|991.5|0
+Crosstown|Neveah's Bakery & Cafe|-612.5|1033.6|0
+Crosstown|Nirvana Spa|-494.7|1541.5|0
+Crosstown|Orion K?|-458.2|1583.0|0
+Crosstown|Ozius Hotel|-498.2|1520.1|0
+Crosstown|Perkins Deli|-370.3|1549.4|0
+Crosstown|Pfister Design|-440.1|1521.2|0
+Crosstown|Rideout Customs|-870.0|972.5|0
+Crosstown|Shunters|-661.6|1431.1|0
+Crosstown|Status Auto Imports|-561.9|1467.3|0
+Crosstown|The Flamingrill|-829.6|963.3|0
+Crosstown|Vice City Pawn|-660|1162.5|0
+Crosstown|Vice City Shopping Plaza|-424.0|1593.3|0
+Crosstown|What's Cooking|-659.8|1273.5|0
+Crosstown|Xero Gas Station|-699.0|1143|0
+Decor District|Aiongold|-223.3|2211.6|0
+Decor District|Andrius|-246.0|2318.5|0
+Decor District|Anna Ackles|-184.2|2268.8|0
+Decor District|Bargueño|-341.1|2110.8|0
+Decor District|Blaguers|-194.1|2121.4|0
+Decor District|Blanc & Giroud|-284.5|2229.6|0
+Decor District|Brandwagon|-261.0|2171.4|0
+Decor District|Broker|-236.0|2066.2|0
+Decor District|Bull|-325.3|2225.4|0
+Decor District|Ca Ca|-275.8|2303.4|0
+Decor District|Callus Footwear|-210.2|2234.8|0
+Decor District|Cazzotto Espresso Bar|-284.5|2183.7|0
+Decor District|Cimicino|-216.8|2321.7|0
+Decor District|Coil|-170.2|2118.5|0
+Decor District|Coiro|-323.2|2309.7|0
+Decor District|Creative Market|-320.0|2169.0|0
+Decor District|Crespi Italia|-173.8|2160.0|0
+Decor District|Crowex|-212.6|2201.1|0
+Decor District|de Koch|-322.0|2253.4|0
+Decor District|Del Perro|-178.2|2068.4|0
+Decor District|Didiersachs|-188.2|2236.1|0
+Decor District|Dimlit Designer Lighting|-132.2|2130.0|0
+Decor District|Doodlesack Graphic Design|-228.8|2039.4|0
+Decor District|Effete|-385.6|2175.0|0
+Decor District|Enema|-346.3|2223.7|0
+Decor District|Etna Gallery|-424.9|2174.7|0
+Decor District|Eve Tanner|-189.0|2319.3|0
+Decor District|Fake Tunnel Mural|-355.0|2061.9|0
+Decor District|Ferruccio Tucci|-244.9|2211.5|0
+Decor District|Floozi|-328.9|2116.4|0
+Decor District|Flying Bravo|-225.7|2234.1|0
+Decor District|Fufu|-336.2|2224.1|0
+Decor District|Gaulle|-234.0|2210.4|0
+Decor District|Gimme All Your Oil|-115.1|2025.8|0
+Decor District|Guido Zenitalia|-300.7|2228.2|0
+Decor District|Gussét|-199.7|2322.4|0
+Decor District|Hello Vice City|-153.7|2309.9|0
+Decor District|Hivemind Behavioral Center|-264.1|2032.5|0
+Decor District|Immaginazione Customized Italian Interiors|-384.5|2127.3|0
+Decor District|Imogen's Whisper|-148.5|2274.6|0
+Decor District|In House|-235.4|2033.8|0
+Decor District|Infinity Tower|-388.0|2201.7|0
+Decor District|Irradiate|-125.6|2181.6|0
+Decor District|Judith Mantovani|-210.2|2265.4|0
+Decor District|Kanu Kanu Furniture|-135.8|2201.8|0
+Decor District|Kronos|-296.8|2256.7|0
+Decor District|Le Chien|-270.3|2230.4|0
+Decor District|Mangia Italian Dining|-156.8|2325.6|0
+Decor District|Mezzasega|-337.6|2082.6|0
+Decor District|Moretti Homes|-377.1|2104.2|0
+Decor District|Mural|-202.9|2158.1|0
+Decor District|Naxos|-352.8|2304.3|0
+Decor District|Nola|-240.2|2172.3|0
+Decor District|Novella|-136.9|2213.7|0
+Decor District|Opulence|32.1|2224.0|0
+Decor District|Palazzo|-118.9|2075.6|0
+Decor District|Pendulus|-331.9|2252.3|0
+Decor District|Perseus|-309.8|2255.8|0
+Decor District|Porcelain Boutique Bathrooms|-115.2|2103.6|0
+Decor District|Quincy Biro|-286.0|2259.5|0
+Decor District|Rimmers|-295.1|2307.7|0
+Decor District|Ripley|-246.4|2066.0|0
+Decor District|Rossi|-226.2|2271.5|0
+Decor District|Roval|-342.1|2251.6|0
+Decor District|Sand Castle|-256.7|2066.3|0
+Decor District|Sebastian Dix|-348.9|2212.7|0
+Decor District|Sessanta Nove|-179.8|2236.5|0
+Decor District|Sipster|-331.8|2308.9|0
+Decor District|Slab|-263.6|2074.3|0
+Decor District|Slinger|-339.3|2093.7|0
+Decor District|State Gallery|-40.0|2019.9|0
+Decor District|Süperfluous Store|-155.7|2347.3|0
+Decor District|This / That|-236.1|2320.1|0
+Decor District|Tim Vapid|-198.1|2235.5|0
+Decor District|TSLC|-207.6|2322.8|0
+Decor District|Têtes à Claques|-246.2|2228.7|0
+Decor District|U.S. National Mail Service|-236.5|2117.8|0
+Decor District|Ushero|-249.9|2265.9|0
+Decor District|Val-de-Grace|-352.4|2254.9|0
+Decor District|Vangelico|-276.1|2260.3|0
+Decor District|Vice Decor District Optometrist|-427.8|2121.4|0
+Decor District|Vice Fine Art|-284.8|2307.0|0
+Decor District|Vice Noveltease|-193.9|2030.3|0
+Decor District|Vontasha Cherie|-293.8|2102.5|0
+Decor District|Wags to Riches|-312.0|2307.4|0
+Decor District|Wendy Hart Liberty City|-338.4|2088.0|0
+Decor District|Williams + Whittaker|-380.9|2092.0|0
+Decor District|Winfrey Castiglione|-249.1|2172.5|0
+Decor District|WYWH Craft and Bakery|-256.7|2318.4|0
+Decor District|Yeti|-157.2|2080.6|0
+Decor District|Île de Stylo|-220.5|2191.5|0
+Downtown|Arcadia Towers (N)|-561.4|123.0|0
+Downtown|Arcadia Towers (S)|-620.7|78.6|0
+Downtown|bam1 Condominiums|-660.2|-601.9|0
+Downtown|Bartons Department Store|-568.9|-174.8|0
+Downtown|Break Inn|-475.8|316.0|0
+Downtown|CBA Independent|-851.0|-115.5|0
+Downtown|Chariot Empire Suites|-488.6|-84.4|0
+Downtown|Charles J. Trowell Center|-895.5|57.1|0
+Downtown|Clarissa Hotel|-271.8|-500.7|0
+Downtown|Copyshop|-458.5|-340.2|0
+Downtown|Diangelo|-524.8|-339.2|0
+Downtown|Downtown Metro Station|-626.0|353.3|0
+Downtown|Driscoll Tower|-696.1|-164.2|0
+Downtown|Eclipse House|-418.8|-619.3|0
+Downtown|Excavator Parking Lot|-912.9|-247.6|0
+Downtown|Guilty|-652.6|-614.5|0
+Downtown|Hamlet Renaissance|-823.0|-664.7|0
+Downtown|Harrelson Building|-886.3|313.3|0
+Downtown|Heath Tower|-801.1|-433.7|0
+Downtown|Kensinger Tower|-744.0|264.3|0
+Downtown|Leonida National Bank|-525.8|-292.9|0
+Downtown|Leonida Point|-469.4|-242.3|0
+Downtown|Lexicon Center|-870.8|-630.5|0
+Downtown|Limit HQ|-887.3|-138.1|0
+Downtown|Lucretia Law Group|-537.5|198.2|0
+Downtown|Mammacita's|-515.3|-470.2|0
+Downtown|Megamundo|-470.3|-303.3|0
+Downtown|Metro Station|-410.8|-239.9|0
+Downtown|Metro Station|-519.3|-4.4|0
+Downtown|Moon|-850.8|-538.2|0
+Downtown|New Quay Plaza|-474.7|-167.7|0
+Downtown|NINE1NINE|-679.5|482.7|0
+Downtown|Piker Financial Center|-491.2|-475.3|0
+Downtown|PJ Putlin Baron|-640.3|-458.5|0
+Downtown|Rico Huxley Hotels|-572.6|-560.3|0
+Downtown|Roasters Coffee Cafe|-506.8|-489.3|0
+Downtown|ShoreFront|-398.9|-513.5|0
+Downtown|Shoreline Park?|-323.9|-152.4|0
+Downtown|Spicy Mermaid|-459.1|-218.1|0
+Downtown|Suburban|-547|-25.1|0
+Downtown|Sun International Mall|-649.1|-111.8|0
+Downtown|The Celtica Hotel?|-485.2|545.1|0
+Downtown|The Edgy Veggie|-911.2|137.9|0
+Downtown|The Grain of Truth|-468.8|-339.4|0
+Downtown|The Vault|-774.3|467.3|0
+Downtown|Vice City Arts Center Metro Station|-557.2|768.6|0
+La Perle|Aline's Thrift Store|-1012.5|1421.7|0
+La Perle|Auntie's Place|-989.3|1405.1|0
+La Perle|Auto Shop|-1129.6|1199.3|0
+La Perle|Barbers Cut & Shave|-1010.9|1363.4|0
+La Perle|Blessed Food Market|-1097.6|1202.8|0
+La Perle|Calypso's Crab House|-1046.6|1603.3|0
+La Perle|Conch King|-952.2|1554.2|0
+La Perle|Defeeted-Fashion Boutik|-1303.6|1183.7|0
+La Perle|Emmanuel's Auto Body Shop|-1125.5|1266.4|0
+La Perle|Fire Station|-782.7|1739.7|0
+La Perle|Fwo A Botanica|-843.4|1712.6|0
+La Perle|Janjak's Garage|-1262.5|1197.9|0
+La Perle|Jenniflore Bags-La Perle Coin Laundry|-1171.4|1176.2|0
+La Perle|Jeudy's Food Depot|-941.8|1545|0
+La Perle|Junior's Storage & Shipping|-879.2|1678.7|0
+La Perle|Keekah's Furniture Store|-1060.4|1382.6|0
+La Perle|Kerven's Building & Home Supply|-1249.2|1228.7|0
+La Perle|Leon's Wholesale Shoes-???-Keziah's Beauty Salon-Darnell's-Chez Lovelie Restaurant|-1264.1|1172.9|0
+La Perle|Lokal Market|-1060.8|1420.9|0
+La Perle|Marie Jewelry Shop|-1212.6|1177.5|0
+La Perle|Meli Melo Mini Market|-1077.3|1239.7|0
+La Perle|Oma Ponya Tattoo-Matheo's Jewelry-Variety Store|-1058.7|1401.9|0
+La Perle|Palmis Liquor|-1079.1|1264.2|0
+La Perle|Patrice Legal Service|-1011.0|1373.7|0
+La Perle|Peterson's Autoshop|-1077.5|1136.8|0
+La Perle|Prince Mini Market|-1010.8|1355.7|0
+La Perle|RES TRADE PAINT|-959.2|1216.9|0
+La Perle|Restaurant Anel & Farah Market|-1066.4|1354.1|0
+La Perle|Ricardo's Tires|-999.4|1311.6|0
+La Perle|Ronald's Auto Repair & Body Shop|-1126.5|1220.9|0
+La Perle|Ruth & Tamar's Market-Ewo A Botanica|-616.7|1916.3|0
+La Perle|Saul's Transmission Specialist|-1031.8|1225.2|0
+La Perle|Simon's Tires|-1054.3|1165.7|0
+La Perle|Ti Bibliyotek Bookstore|-1067.1|1336.9|0
+La Perle|Tropical Thrift|-1009.1|1347.9|0
+La Perle|Vetiver Minimarket|-1007.1|1496.9|0
+La Perle|Vice City 99c Store|-1112.2|1176.9|0
+La Perle|Victor's Autocare|-1042.2|1190.2|0
+La Perle|Vivaneau Seafood|-939.7|1268.1|0
+La Perle|Woz Kayen Botanica|-1079.4|1226.4|0
+La Perle|Zenon's Pawn Shop|-1119.1|1320.3|0
+La Perle|Ziggy's Auto Body Shop|-1021.1|1272.7|0
+Little Cuba|Ajeja's Cafe|-1233.5|216.5|0
+Little Cuba|Backyard Barbers|-1216.5|89.0|0
+Little Cuba|Café Coyote|-1220.3|-4.4|0
+Little Cuba|Calle Creativa|-1163.5|110.7|0
+Little Cuba|El Gabeto Center|-1131.9|-39.2|0
+Little Cuba|El Gato|-1182.2|118.3|0
+Little Cuba|El Lado Soleado Condominiums|-1144.3|214.2|0
+Little Cuba|El Lienzo Art Supplies|-1182.7|102.8|0
+Little Cuba|El Rincón Notorio|-1166.9|16.9|0
+Little Cuba|Euroform Automotive|-1164.0|-119.0|0
+Little Cuba|Farmacia|-1207.8|-41.7|0
+Little Cuba|La Vaca Sabrush|-1216.1|24.2|0
+Little Cuba|Las Palomas Restaurant|-1017.0|148.7|0
+Little Cuba|Little Cuba Souvenir Shop|-1219.3|14.9|0
+Little Cuba|Little Cuba Visitors Center|-1216.1|148.1|0
+Little Cuba|Matador Park|-1214.6|36.1|0
+Little Cuba|Riverbank|-1210.2|-128.5|0
+Little Cuba|Rosita's Cuban Cafe|-1283.9|394.3|0
+Little Cuba|Sliders & Sneakers|-1216.6|97.4|0
+Little Cuba|Solana Beauty Salon|-1182.5|107.3|0
+Little Cuba|Spire Theatre|-1225.6|65.5|0
+Little Cuba|The Bandana|-1182.5|63.8|0
+Little Cuba|Yuma's Restaurant|-1216.5|105.5|0
+Other|Banner Hotel & Spa|-1705.4|-816.8|0
+Other|Bus Parking Lot|-1575.5|-653.0|0
+Other|Catalan Boulevard Bridge|-505.7|-675.1|0
+Other|Elysian Creek|-1725.7|-1687.4|0
+Other|Gator's Piano Bar?|-1793.9|-506.9|0
+Other|Judith's?|-1787.4|-483.8|0
+Other|Parlor Apartments Rockridge|-1325.4|712.8|0
+Other|Pavo Canal|-1363.1|-2404.9|0
+Other|Port Vice City Tunnel|284.7|246.5|0
+Other|Shoreline Market|-284.1|158.7|0
+Other|Three Toe Lake|-3935.8|-360.5|0
+Other|Vape & Smoke Shop|-1216.5|82.4|0
+Other|Vice City River|-1265.6|-224.0|0
+Other|X Hotel|-1753.8|-506.5|0
+Other|X Hotel Parking Lot|-1737.0|-461.0|0
+Peacock Bay|Au Courant Unisex Hair Salon|-1193.9|-1742.1|0
+Peacock Bay|Bayview Apartments|-1102.0|-1600.0|0
+Peacock Bay|Bull & Buck Steakhouse|-844.1|-2069.7|0
+Peacock Bay|Convincing Korean BBQ|-1187.6|-1752.6|0
+Peacock Bay|Dark & Stormy|-1199.1|-1692.4|0
+Peacock Bay|Donovan Banks & Co.|-1204.2|-1723.5|0
+Peacock Bay|Metro Station|-1253.4|-1506.0|0
+Peacock Bay|Peacock Bay Luxury Condominiums|-1360.1|-2172.7|0
+Peacock Bay|Pompano Bistro|-1317.6|-1910.5|0
+Peacock Bay|Vice City Hall|-958.5|-2187.7|0
+Peacock Estates|Gil Reynold's Residence|-1026.4|-2676.2|0
+Port|Tunnel Entrance|511.3|-649.4|0
+Rockridge|3 Alta Street Apartments|-1077.2|1086.4|0
+Rockridge|Ammu-Nation?|-1246.3|636.6|0
+Rockridge|Andre's Auto Repairs|-1202.9|1120.2|0
+Rockridge|Aniela Fashions|-1260.4|1118.0|0
+Rockridge|Bailey's Bail Bonds|-1083.7|796.6|0
+Rockridge|Bite|-1376.9|782.4|0
+Rockridge|Bump & Grind|-1378.7|795.6|0
+Rockridge|Cipher Mall|-1356.8|784.5|0
+Rockridge|Core Software|-1359.7|801.6|0
+Rockridge|Cornerback Sports Bar & Grill|-1248.6|1003.8|0
+Rockridge|Dannel Bakery & Cafe-Lisette's Food Store|-1275.2|1052.0|0
+Rockridge|Diaz Dollar Store-J&M Multi Services-Liquor|-1390.4|835.8|0
+Rockridge|Discount Pharmacy|-1217.0|1053.1|0
+Rockridge|Double Cross Rehabilitation Center|-1084.7|1027.2|0
+Rockridge|Drift Auto Parts|-1257.4|627.1|0
+Rockridge|Duke's Iron Boxing Gym|-1126.4|1116.5|0
+Rockridge|Emilio's Auto Center|-1100.8|724.0|0
+Rockridge|Fabiola's|-1219.5|1117.8|0
+Rockridge|Fleeca Field|-1605.6|1038.3|0
+Rockridge|Fleeca Field Metro Station|-1531.5|1178.1|0
+Rockridge|Fleeca Field Parking Garage|-1393.0|1082.2|0
+Rockridge|Fuentes Travel|-1242.1|630.9|0
+Rockridge|Go Postal|-1290.6|603.0|0
+Rockridge|Grasshook Tattoo|-1216.5|678.0|0
+Rockridge|Harmon & Fenix|-1370.9|802.4|0
+Rockridge|Harper Simmons Legal Services|-1504.7|890.8|0
+Rockridge|Hookah Lounge-Cell Center-Tattoo-Money Shift|-1182.4|1121.5|0
+Rockridge|Joyeria Empenos|-1154.9|1015.4|0
+Rockridge|La Madre Cafeteria|-1208.2|685.9|0
+Rockridge|Lou's Restaurant|-1312.0|918.9|0
+Rockridge|Paraiso de los Jugos|-1165.6|1123.9|0
+Rockridge|Pawn Shop White Sand Jewelry|-1165.4|1108.0|0
+Rockridge|Peewees|-1339.0|521.7|0
+Rockridge|quokka|-1197.5|1065.3|0
+Rockridge|Rewind Video|-1409.0|833.8|0
+Rockridge|Rockridge Blood Center|-1385.8|740.2|0
+Rockridge|Shoot-Out Recording Studio|-1109.6|1121.8|0
+Rockridge|ShoreFront|-1347.4|801.4|0
+Rockridge|Smoke Records|-1115.4|1081.0|0
+Rockridge|Sunrise|-1276.8|1119.8|0
+Rockridge|Superior Auto Parts|-1133.7|736.6|0
+Rockridge|Synergy Plaza|-1190.2|989.5|0
+Rockridge|The All American Thrift Store|-1292.9|911.9|0
+Rockridge|The Juice Jam-El Chavalo|-1260.7|1057.7|0
+Rockridge|Ticket Time|-1246.9|971.0|0
+Rockridge|Vanaro Shipping Terminal|-1420.4|589.7|0
+Rockridge|VCA Motorsports|-1237.9|601.9|0
+Rockridge|Venture Apartments|-1323.0|636.9|0
+Rockridge|Vice Business Solutions|-1245.8|1116.9|0
+Rockridge|Vice City Community Arts Project|-1278.5|913.6|0
+Rockridge|Vice City Gun & Pawn|-1252.1|641.9|0
+Rockridge|Vice City Hospital|-1052.9|912.1|0
+Rockridge|Video Forever|-1151.9|1003.9|0
+Rockridge|Wellbeing Medical Center|-1176.5|1070.5|0
+Rockridge|Xero Gas Station|-1305.1|993.9|0
+Rockridge|Zeke's Gadgets|-1153.8|1010.1|0
+Salton|Banner Parking Garage|-1680.1|-695.5|0
+Salton|Betsy's Laundry Service|-1260.5|-747.1|0
+Salton|Break Inn|-1922.5|29.7|0
+Salton|Bus Station|-1472.5|-153.3|0
+Salton|Car Park|-1400.2|-1107.5|0
+Salton|Church|-1382.8|-990.0|0
+Salton|City of Vice Fire Rescue Station|-1550.5|98.8|0
+Salton|Coconut Thrift Store|-1490.0|-1325.3|0
+Salton|Congress Inn|-2108.2|4.0|0
+Salton|DJB Shipyard|-1510.8|154.6|0
+Salton|Food Mart|-1565.0|-90.6|0
+Salton|G. Hanson|-1609.9|-994.3|0
+Salton|Hoodwinks Bar|-645.0|1173.4|0
+Salton|Lucky Plucker|-1284.2|-883.0|0
+Salton|Metro Mover Station|-2212.0|141.0|0
+Salton|Partytown USA|-1357.6|-685.7|0
+Salton|Pawn Shop|-1448.1|-606.2|0
+Salton|Ride & Glide|-1762.3|101.4|0
+Salton|SR International Warehouse|-1214.3|-482.8|0
+Salton|Superior Rent-A-Car|-1713.2|-104.9|0
+Salton|VCIA Metro Mover Station|-1555.4|-291.0|0
+Salton|VCIA Metro Station|-1531.3|-238.9|0
+Salton|VCIA Train Station|-1506.5|-222.6|0
+Salton|Vice City Megamart|-1275.3|-712.8|0
+Salton|Xero Gas Station|-1558.4|-65.3|0
+Shoreline|Dock Ring|23.7|128.0|0
+Shoreline|Sahara Arena|-306.9|451.0|0
+Shoreline|Sculpture|-332.7|-328.4|0
+Shoreline|V-Rock Café|-106.1|-9.6|0
+Shoreline|Vice City Marina|-132.5|153.5|0
+Southside|A1 Fashions|-1679.7|-2092.4|0
+Southside|Brooks Health Care|-1716.5|-2289.4|0
+Southside|Cash For Scrap Scrapyard|-1968.5|-1929.3|0
+Southside|Chacey's|-1762.9|-2514.4|0
+Southside|Church|-1921.9|-1982.9|0
+Southside|Gator Plaza|-1828.7|-2443.2|0
+Southside|Gator Plaza Sign|-1953.1|-2581.5|0
+Southside|Juicy Joes|-1963.6|-2256.1|0
+Southside|Mami's Grocery Market|-1685.2|-2099.9|0
+Southside|Marlin Motors|-1631.7|-1750.6|0
+Southside|Mattress Madness|-2037.1|-2207.7|0
+Southside|Motorcycle Customs Shop?|-2064.1|-2109.7|0
+Southside|Peewees|-1652.2|-2373.1|0
+Southside|PTT YOUNGIN$ Illegal Goods Store|-1714.1|-1826.0|0
+Southside|Schlott Construction|-2021.8|-2055.0|0
+Southside|Spender's|-1943.6|-2482.6|0
+Southside|Strip Mall|-1662.5|-2085.6|0
+Southside|Ubermacht Dealership|-1606.4|-1873.5|0
+Southside|Vapid Dealership|-1987.5|-2339.1|0
+Southside|Wholesale Furniture Outlet|-1558.5|-1630.9|0
+Southside|WLC Community Centre|-2099.1|-2004.0|0
+Stockyard|Archez|-480.2|1716.8|0
+Stockyard|Arrest Records|-343.8|1894.8|0
+Stockyard|Avis|-324.9|1657.4|0
+Stockyard|Bao Hound|-349.8|1776.9|0
+Stockyard|Behind Bars|-338.1|1907.3|0
+Stockyard|Block Books|-356.4|1839.0|0
+Stockyard|Bohemia|-369.9|1742.9|0
+Stockyard|Creps Inc.|-288.4|1966.9|0
+Stockyard|Deadzombie|-419.1|1723.0|0
+Stockyard|Electric Fang Tattoo|-378.6|1839.6|0
+Stockyard|Evoke|-425.6|1709.5|0
+Stockyard|Fresco|-348.8|1715.8|0
+Stockyard|Glamour Clothing|-436.6|1695.7|0
+Stockyard|Hurricane|-339.2|1901.4|0
+Stockyard|Iron & Oak|-270.1|1831.6|0
+Stockyard|Lârss & Elbö|-356.4|1881.6|0
+Stockyard|Marco Wholesale Footwear|-468.9|1709.6|0
+Stockyard|Meltdown Grilled Cheese|-359.2|1657.6|0
+Stockyard|Palate Events Catering|-333.9|1923.8|0
+Stockyard|Redford Gallery|-367.6|1839.7|0
+Stockyard|Rosa's Cocktail Bar|-337.7|1914.4|0
+Stockyard|Rulo|-387.3|1722.0|0
+Stockyard|Spiral Cafe|-309.5|1838.5|0
+Stockyard|Stock 305|-343.3|1770.6|0
+Stockyard|Stockyard Speedshop|-241.5|1953.8|0
+Stockyard|Stockyard Walls|-294.6|1757.8|0
+Stockyard|The Hub Gallery|-386.3|1840.0|0
+Stockyard|The Stockyard Collective|-283.5|1743.1|0
+Stockyard|Vice Vinyl|-381.0|1669.1|0
+Stockyard|Wonderland|-348.7|1654.9|0
+Tequesta|Aurum Condominiums|-650.2|-804.1|0
+Tequesta|Basix|-1039.1|-963.4|0
+Tequesta|Bed Head|-812.7|-899.8|0
+Tequesta|Cafe Carraway|-902.3|-1060.0|0
+Tequesta|Cafe Sorrento|-934.4|-1169.4|0
+Tequesta|Café Figaroa|-674.5|-791.6|0
+Tequesta|Eternity Apartments|-1194.2|-1410.4|0
+Tequesta|Extremadura|-981.7|-1321.8|0
+Tequesta|Fenestra Plaza|-628.7|-929.9|0
+Tequesta|Fenestra Plaza?|-613.4|-878.9|0
+Tequesta|Fircroft Capital Garage|-803.4|-1218.1|0
+Tequesta|Fleeca|-945.5|-1088.0|0
+Tequesta|Full Plate Brasserie|-1073.8|-1358.0|0
+Tequesta|Grand Majestic Aparthotel|-1060.5|-1312.5|0
+Tequesta|Harrison B. Copeland Community Center|-955.1|-1510.5|0
+Tequesta|Hobbs Milford|-1013.0|-887.2|0
+Tequesta|International Online Unlimited|-1000.9|-1383.6|0
+Tequesta|Lombank|-1111.8|-1461.7|0
+Tequesta|Mending Touch|-862.3|-511.1|0
+Tequesta|Metro Station|-825.8|-811.2|0
+Tequesta|Mezzasega Espresso|-901.9|-1089.2|0
+Tequesta|Mugaku|-1176.5|-1441.7|0
+Tequesta|Neo Paloma Apartments|-867.3|-812.3|0
+Tequesta|Neptune Garden Restaurant|-841.5|-983.8|0
+Tequesta|One Stracathro Tower|-837.9|-1298.1|0
+Tequesta|Opium Nights Hotel|-880.9|-1305.6|0
+Tequesta|Penny Haus|-757.9|-1257.9|0
+Tequesta|Pixel Fountain|-755.3|-876.6|0
+Tequesta|Plush|-919.0|-1040.0|0
+Tequesta|Podium Sports|-912.0|-1017.0|0
+Tequesta|Sahara|-797.6|-1125.9|0
+Tequesta|Saul's Dry Cleaning|-848.6|-892.3|0
+Tequesta|Shaw Community Hall|-558.7|-865.5|0
+Tequesta|Slinger|-886.6|-1033.8|0
+Tequesta|Slippery Tipple|-640.2|-775.5|0
+Tequesta|Tasty Temaki|-918.5|-1067.9|0
+Tequesta|Tech Point|-681.9|-839.8|0
+Tequesta|Temple Parks Offices|-962.1|-841.0|0
+Tequesta|Tequesta Community Outreach Project|-913.8|-1517.3|0
+Tequesta|Tequesta East|-833.1|-1465.0|0
+Tequesta|Tequesta on the Water|-732.7|-779.1|0
+Tequesta|Tequesta Station|-898.5|-1213.7|0
+Tequesta|Tequesta Tides Hotel & Spa|-466.3|-824.1|0
+Tequesta|The Borough Condominiums|-841.6|-1545.7|0
+Tequesta|The Moorhouse Gallery|-850.8|-513.3|0
+Tequesta|The Place|-567.8|-728.7|0
+Tequesta|Velvet Palm Executive Motel|-1152.9|-928.5|0
+Tequesta|Vice City Police Department|-1252.6|-1412.4|0
+Tequesta|Vice Framers|-858.6|-935.0|0
+Tequesta|Vice Seven Condominiums|-1039.9|-1009.0|0
+Tequesta|Vice Seven Condominiums Gym|-1015.7|-999.7|0
+Tequesta|Vice Tower?|-752.7|-991.3|0
+Tequesta Retreat|Pegassi Residences North Tower|-5.0|-958.3|0
+Tequesta Retreat|Pegassi Residences South Tower|48.5|-1081.4|0
+Tequesta Retreat|Pegassi Residences West Tower|-144.0|-906.1|0
+Tequesta Retreat|Tequesta Retreat Bridge|-459.8|-1097.4|0
+Tequesta Retreat|Tequesta Retreat Park|-352.3|-1302.5|0

@@ -1,0 +1,6 @@
+build/
+dist/README.md
+dist/licenses/
+*.obj
+*.pdb
+*.map
