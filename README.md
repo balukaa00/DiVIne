@@ -2,7 +2,7 @@
 
 DiVIne is a mod menu for GTA VI story mode. It's one file, `DiVIne.asi`, with its own mod loader, so you don't need ViceHook. The menu is black and white, works with a keyboard or a controller, and can search everything in it.
 
-[**Download DiVIne.asi**](dist/DiVIne.asi) · [Install](#install) · [Features](#features) · [Keys](#keys) · [Build it yourself](#build)
+[**Download DiVIne.asi**](https://github.com/balukaa00/DiVIne/releases/latest) · [Install](#install) · [Features](#features) · [Keys](#keys) · [Build it yourself](#build)
 
 > [!IMPORTANT]
 > Version 2.2, made for game version **1.0.2.1** only. On any other version it shows "Unsupported version" and does nothing. Its automated tests pass, but many features haven't been confirmed in the game yet. **Back up your save first.** Story mode only: DiVIne has nothing for online play.
