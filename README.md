@@ -239,4 +239,8 @@ Run `build.cmd` (Visual Studio with C++). `build.cmd test` builds the engine tes
 
 DiVIne stands on the published work of **Kerosene**, **ViceHook**, **VISE**, the **GTA VI NativeDB** and **gtadb.org**. [licenses/NOTICE.md](licenses/NOTICE.md) says who did what.
 
+## License
+
+DiVIne's own code is under the [MIT License](LICENSE). The parts that come from other projects keep their own licences, listed in [licenses/NOTICE.md](licenses/NOTICE.md); the map locations and native names are CC BY 4.0.
+
 DiVIne contains no game code or assets. It is not affiliated with Rockstar Games or Take-Two.
